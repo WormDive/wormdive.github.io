@@ -16,15 +16,14 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/icon-64.png">
   <link rel="apple-touch-icon" href="assets/icon-180.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap">
+  <link rel="preload" href="assets/fonts/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="base.css">
   <link rel="stylesheet" href="styles.css">
-  <noscript><style>.bar-area, .tries, .skip, #clock { display: none !important; }</style></noscript>
+  <noscript><style>.bar-area, .tries, .strip-buttons, .replay, #clock { display: none !important; } .desk .pitch { padding-top: 0; }</style></noscript>
   <script src="app.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#say">Skip the demo</a>
+<a class="skip" href="#features">Skip the demo</a>
 
 <main>
   <section class="desk" id="top" aria-labelledby="headline">
@@ -38,17 +37,21 @@
           <button type="button" id="stop" aria-label="Stop the demo" title="Stop the demo" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.500" y="6.500" width="11" height="11" rx="1.500" fill="currentColor"/></svg></button>
         </span>
       </form>
-      <div class="reply" id="reply" role="status" hidden><p id="reply-text"></p><p class="doing" id="doing"></p></div>
+      <div class="reply" id="reply" hidden>
+        <div role="status"><p id="reply-text"></p><p class="doing" id="doing"></p></div>
+        <p class="approve" id="approve" hidden><button type="button" id="decline">Decline</button><button type="button" id="allow" class="yes">Allow</button></p>
+      </div>
     </div>
 
     <div class="pitch">
       <h1 id="headline">Tell your PC what to do.</h1>
       <p>WormDive gives the AI you choose a mouse, a keyboard, and a view of your Windows desktop. Ask out loud or type, and it does the task while you watch.</p>
-      <p class="actions"><a class="button light" href="#download">Get WormDive</a><span class="for">For Windows 10 and 11</span></p>
+      <p class="actions"><a class="button light" href="#download">Get WormDive</a><span class="for">Free for personal and educational use.<br>Windows 10 and 11.</span></p>
       <div class="tries" role="group" aria-label="Try a demo">
         <button type="button" data-try="Open Paint and draw a house">Draw a house</button>
-        <button type="button" data-try="Write a shopping list for tacos">Write a taco list</button>
-        <button type="button" data-try="Put my photos in the Photos folder">Sort my photos</button>
+        <button type="button" data-try="Write a shopping list for tacos">Write a list</button>
+        <button type="button" data-try="Put my photos in the Photos folder">Sort photos</button>
+        <button type="button" data-try="Tell Sam I’m running late">Message Sam</button>
       </div>
     </div>
 
@@ -63,9 +66,55 @@
       <div class="win" id="paint" hidden><div class="win-title"><span class="win-name">Untitled - Paint</span><span class="wc" aria-hidden="true"><i class="min"></i><i class="max"></i><i class="x"></i></span></div><div class="paint-tools" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><canvas id="canvas" width="1040" height="560" role="img" aria-label="The drawing"></canvas></div>
       <div class="win" id="notepad" hidden><div class="win-title"><span class="win-name">Untitled - Notepad</span><span class="wc" aria-hidden="true"><i class="min"></i><i class="max"></i><i class="x"></i></span></div><div class="menu" aria-hidden="true"><span id="menu-file">File</span><span>Edit</span><span>Format</span><span>View</span></div><pre id="note"></pre></div>
       <div class="win" id="files" hidden><div class="win-title"><span class="win-name">Downloads</span><span class="wc" aria-hidden="true"><i class="min"></i><i class="max"></i><i class="x"></i></span></div><div class="files" id="file-list"><div class="file" data-photo><i class="photo a"></i>beach.jpg</div><div class="file" data-photo><i class="photo b"></i>hike.jpg</div><div class="file" data-photo><i class="photo c"></i>birthday.jpg</div><div class="file folder" id="folder"><i></i><span>Photos</span></div></div></div>
+      <div class="win" id="chat" hidden><div class="win-title"><span class="win-name">Sam - Messages</span><span class="wc" aria-hidden="true"><i class="min"></i><i class="max"></i><i class="x"></i></span></div><div class="chat"><p>Table’s booked for seven. See you there!</p><p class="mine" id="sent" hidden>Running 10 minutes late, sorry!</p><div class="chat-line"><span id="chat-text"></span><b id="chat-send">Send</b></div></div></div>
       <canvas class="trail" id="trail" aria-hidden="true"></canvas>
       <svg class="hand" id="hand" viewBox="0 0 24 30" aria-hidden="true" hidden><path d="M2 2v21l5.500-5 3.700 8.600 3.900-1.700-3.700-8.400H19Z"/></svg>
+      <i class="yours" id="yours" aria-hidden="true" hidden></i>
     </div>
+  </section>
+
+  <section class="features" id="features" aria-labelledby="features-title">
+    <div class="wrap strip-head">
+      <h2 id="features-title">What you get</h2>
+      <p class="strip-buttons"><button type="button" id="back" aria-label="Show earlier pictures"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="forward" aria-label="Show more pictures"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></p>
+    </div>
+    <ul class="strip" id="strip" tabindex="0" aria-label="Pictures of the app. Scroll sideways for more.">
+      <li>
+        <a class="shot" href="assets/shots/panel.webp"><img src="assets/shots/panel.webp" width="1400" height="952" alt="The WormDive window. It shows the desktop with a house being drawn in Paint, and next to it what was asked and answered."></a>
+        <h3>Watch it work</h3>
+        <p>The WormDive window shows the screen it works on and what it says about it. Its <a href="docs/privacy.html#history">history</a> keeps what each task did.</p>
+      </li>
+      <li>
+        <a class="shot" href="assets/shots/meeting.webp"><picture><source media="(max-width: 600px)" srcset="assets/shots/s-meeting.webp" width="760" height="1122"><img src="assets/shots/meeting.webp" width="1216" height="1024" loading="lazy" alt="A meeting being written down. Each line has the name of the person who said it and the time."></picture></a>
+        <h3>Calls that write themselves down</h3>
+        <p>One button turns any call or video on your PC into a <a href="docs/meetings.html">transcript with names</a>. It is made on your PC and stays there. Tell the others in the call that you’re doing this.</p>
+      </li>
+      <li>
+        <a class="shot" href="assets/shots/compare.webp"><img src="assets/shots/compare.webp" width="1233" height="779" loading="lazy" alt="Two charts in Settings. One compares the ratings of models, and one compares their prices."></a>
+        <h3>Prices next to ratings</h3>
+        <p>Not sure which AI model to use? <a href="docs/connect-ai.html#compare">Compare them</a> by price and rating, and pick one with a click.</p>
+      </li>
+      <li>
+        <a class="shot" href="assets/shots/personality.webp"><img src="assets/shots/personality.webp" width="1248" height="903" loading="lazy" alt="The Personality page, with lines such as Call me Sam, and Talk like a surfer"></a>
+        <h3>Talks the way you like</h3>
+        <p>Say “call me Sam” or “talk like a surfer”. Your wishes land in <a href="docs/personality.html">a text file</a> you can edit.</p>
+      </li>
+      <li>
+        <a class="shot" href="assets/shots/memory.webp"><img src="assets/shots/memory.webp" width="1248" height="796" loading="lazy" alt="The Memory page, a list of remembered things with a Remove button beside each"></a>
+        <h3>Remembers what helps</h3>
+        <p>Tell it where your notes are once. It also picks up how you like things done, and you can <a href="docs/memory.html">see and remove</a> every item.</p>
+      </li>
+      <li>
+        <a class="shot" href="assets/shots/settings-macro.webp"><img src="assets/shots/settings-macro.webp" width="1300" height="916" loading="lazy" alt="The macro editor, with two steps in plain words, set to run at nine on weekdays"></a>
+        <h3>Repeats what you repeat</h3>
+        <p>A <a href="docs/macros.html">macro</a> is a list of steps in your own words. Run it by name, or at a set time while you’re away from the PC.</p>
+      </li>
+      <li>
+        <a class="shot" href="assets/shots/plugins.webp"><img src="assets/shots/plugins.webp" width="1233" height="334" loading="lazy" alt="A plugin called Dice that is still off. WormDive lists what it can do above the button Allow and turn on."></a>
+        <h3>Plugins that ask first</h3>
+        <p>You see what a plugin can do before any of it runs. You can <a href="docs/write-a-plugin.html">write your own</a>, even without code.</p>
+      </li>
+    </ul>
   </section>
 
   <section class="say pale" id="say" aria-labelledby="say-title">
@@ -76,17 +125,18 @@
         <li><q>Find the budget spreadsheet I changed last week and open it.</q><p>It searches your files, so half a name and a rough date are enough.</p></li>
         <li><q>Open Discord and join the voice channel in my server.</q><p>Any app works the same way, because it uses the same buttons you do.</p></li>
         <li><q>Look up the three best rated air fryers and write me a comparison.</q><p>It searches the web and saves a real file you can keep.</p></li>
-        <li><q>Run my morning setup.</q><p>Save steps you repeat as a macro. Run it by name, or on a schedule when you’re away from the PC.</p></li>
+        <li><q>Draw a fox in the snow in Paint.</q><p>It plans the picture as shapes, mixes the colors, and paints with the mouse, usually in a minute or two.</p></li>
+        <li><q>Show me how to add page numbers.</q><p>In Guide mode it points at the right buttons and leaves the clicking to you.</p></li>
       </ul>
-      <p class="aside">Simple requests such as “open Notepad” run on your PC without any AI. WormDive often opens the app before you finish the sentence.</p>
+      <p class="aside">Simple requests such as “open Notepad” run on your PC without any AI. <a href="docs/asking.html">See everything you can ask</a></p>
     </div>
   </section>
 
   <section class="control steel" id="control" aria-labelledby="control-title">
     <div class="wrap">
       <h2 id="control-title">Touch the mouse and it lets go</h2>
-      <p class="lead">You never have to fight it for the cursor. Use the PC whenever you like, and WormDive waits, then goes back to its own window and carries on. A soft glow and a short trail follow the cursor while WormDive can move it.</p>
-      <figure class="tracks" aria-label="WormDive works. You use the mouse, and it pauses. Two seconds after you stop, it continues.">
+      <p class="lead">You never have to fight it for the cursor. Use the PC whenever you like. WormDive waits, then goes back to its own window and carries on. The glow at the cursor turns blue while the mouse is yours.</p>
+      <figure class="tracks" role="img" aria-label="WormDive works. You use the mouse, and it pauses. About two seconds after you stop, it continues.">
         <div class="track"><span class="who">WormDive</span><span class="line"><i class="on" style="--a:0;--b:36">Typing your list</i><i class="off" style="--a:36;--b:76">Paused</i><i class="on" style="--a:76;--b:100">Continues</i></span></div>
         <div class="track"><span class="who">You</span><span class="line"><i class="you" style="--a:36;--b:54">Your turn</i><i class="gap" style="--a:54;--b:76">2 seconds</i></span></div>
       </figure>
@@ -95,19 +145,16 @@
           <h3>Or just tell it</h3>
           <dl class="words">
             <div><dt>“Hold on”</dt><dd>It stops at once, even in the middle of a word.</dd></div>
-            <div><dt>“Go ahead”</dt><dd>It picks up exactly where it stopped.</dd></div>
+            <div><dt>“Go ahead”</dt><dd>It picks up where it stopped.</dd></div>
             <div><dt>“Also, add limes”</dt><dd>It finishes what it’s doing, then does that too.</dd></div>
             <div><dt>“Stop”</dt><dd>The task ends. <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>Esc</kbd> does the same from any app.</dd></div>
           </dl>
         </div>
         <div>
           <h3>It asks before it matters</h3>
-          <div class="ask-card">
-            <p class="ask-head"><img src="assets/icon-64.png" alt="" width="34" height="34" loading="lazy">WormDive</p>
-            <p>Send “Running 10 minutes late” to Sam?</p>
-            <p class="ask-buttons" aria-hidden="true"><span>Decline</span><span class="yes">Allow</span></p>
-          </div>
+          <img class="asks" src="assets/shots/hud-ask.webp" width="1040" height="352" loading="lazy" alt="WormDive’s bar asks: This will press “Send”, which may send or publish. Allow it? The buttons are Decline and Allow.">
           <p>WormDive checks with you before it sends, posts, buys, deletes, or accepts terms. This relies on what an app says about its buttons, so stay close for anything sensitive.</p>
+          <p class="replay"><button type="button" class="button line-button" data-try="Tell Sam I’m running late">Try it in the demo</button></p>
         </div>
       </div>
     </div>
@@ -116,8 +163,7 @@
   <section class="ai pale" id="ai" aria-labelledby="ai-title">
     <div class="wrap">
       <h2 id="ai-title">Bring your own AI</h2>
-      <p class="lead">WormDive is the hands. You pick the brain, and you can name a second one to take over when the first runs out.</p>
-      <div class="table-scroll" tabindex="0" role="region" aria-label="Supported AI">
+      <p class="lead">WormDive is the hands. You pick the brain, and you can name a second one to take over when the first runs out or is down.</p>
       <table>
         <thead><tr><th scope="col">AI</th><th scope="col">Connect with</th><th scope="col">What you pay</th></tr></thead>
         <tbody>
@@ -125,75 +171,103 @@
           <tr><th scope="row">Claude</th><td>Your Claude Code, or an API key</td><td>Your own plan, or per use</td></tr>
           <tr><th scope="row">Google</th><td>An API key</td><td>Per use, with a limited free tier</td></tr>
           <tr><th scope="row">Grok</th><td>An API key</td><td>Per use</td></tr>
-          <tr><th scope="row">Nous Portal</th><td>An API key</td><td>Per use, with a free model</td></tr>
+          <tr><th scope="row">Nous Portal</th><td>An API key</td><td>Per use. Some models are free</td></tr>
           <tr><th scope="row">On your PC</th><td>Ollama, LM Studio, and similar. WormDive finds them for you</td><td>Nothing</td></tr>
         </tbody>
       </table>
-      </div>
-      <figure class="shot">
-        <img src="assets/settings-compare.webp" alt="The Compare models page in WormDive’s settings, with a rating and a price for each model" loading="lazy">
-        <figcaption>Not sure which model? Settings compares the price and rating of each one, and marks the free and best value choices.</figcaption>
-      </figure>
+      <p class="after"><a href="docs/connect-ai.html">How to connect each one</a></p>
     </div>
   </section>
 
   <section class="privacy pale" id="privacy" aria-labelledby="privacy-title">
     <div class="wrap">
       <h2 id="privacy-title">What leaves your PC</h2>
-      <div class="two ledger">
+      <div class="ledger">
         <div class="stays">
           <h3>Stays with you</h3>
           <ul>
             <li>Your voice. Speech becomes text on your PC, and the recording is dropped.</li>
-            <li>Everything it overhears. Hands-free ignores talk that isn’t meant for it.</li>
+            <li>What hands-free overhears. Talk that isn’t meant for WormDive is ignored.</li>
+            <li>Meetings, from the sound to the finished transcript.</li>
             <li>Your API keys, encrypted by Windows.</li>
-            <li>Your task history. It holds text only, and you can clear it or turn it off.</li>
-            <li>What you told it to remember. You can remove any of it in Settings.</li>
+            <li>Your history. It holds text only, and you can clear it or turn it off.</li>
           </ul>
         </div>
         <div class="goes">
           <h3>Goes to the AI you picked</h3>
           <ul>
             <li>What you asked for, and the names and text WormDive reads on screen for it.</li>
-            <li>What you told it to remember, unless you turn memory off.</li>
-            <li>Pictures of the screen, while a task needs them. WormDive never saves them to disk.</li>
-            <li>You can tell when a task can see the screen, because its edge glows softly.</li>
-            <li>With a model on your own PC, all of this stays on your PC.</li>
+            <li>Pictures of the screen while a task needs them. WormDive never saves them. The edge of the screen glows when a task can see it.</li>
+            <li>Your personality file, and what WormDive remembers unless you turn that off.</li>
           </ul>
+          <p>With a model on your own PC, this stays with you too.</p>
         </div>
       </div>
-      <p class="also">WormDive also asks GitHub for new versions, which you can turn off, and looks up model prices once a day.</p>
-      <h3 class="limits-title">What it can’t do</h3>
-      <p class="limits">Windows keeps every app away from sign-in screens, permission prompts, and programs that run as administrator. An AI also takes a few seconds to decide things, so WormDive isn’t for fast competitive games.</p>
+      <p class="after">WormDive has no account and no server of its own. It asks GitHub for new versions, which you can turn off, and looks up public model prices at most once a day. <a href="docs/privacy.html">See every file and connection</a></p>
     </div>
   </section>
 
   <section class="download steel" id="download" aria-labelledby="download-title">
-    <div class="wrap download-grid">
-      <div>
-        <h2 id="download-title">Get WormDive</h2>
-        <p class="lead" id="release-note">The first Windows download isn’t up yet. It will appear on GitHub, and this button will change to a download.</p>
-        <p class="actions"><a class="button light" id="release" href="https://github.com/WormDive/WormDive">Follow it on GitHub</a></p>
-        <p class="license">Free for personal and educational use. Businesses and other organizations <a href="https://github.com/WormDive/WormDive/blob/main/LICENSE">need a license</a>.</p>
+    <div class="wrap">
+      <div class="download-grid">
+        <div>
+          <h2 id="download-title">Get WormDive</h2>
+          <p class="lead" id="release-note">The first Windows download isn’t up yet. It will appear on GitHub, and this button will change to a download.</p>
+          <p class="actions"><a class="button light" id="release" href="https://github.com/WormDive/WormDive">Follow it on GitHub</a></p>
+          <p class="license">Businesses and other organizations <a href="https://github.com/WormDive/WormDive/blob/main/LICENSE">need a license</a> for real work. Anyone may try it out.</p>
+        </div>
+        <ol class="steps">
+          <li><h3>Unzip and open it</h3><p>Keep the files together and run WormDive.exe. A bar appears at the top of your screen.</p></li>
+          <li><h3>Pick your AI</h3><p>Choose the gear, then Settings. “Save and test” checks that the model works.</p></li>
+          <li><h3>Ask for something</h3><p>Click the microphone and talk, or type in the bar.</p></li>
+        </ol>
       </div>
-      <ol class="steps">
-        <li><h3>Unzip and open it</h3><p>Keep the files together and run WormDive.exe. A bar appears at the top of your screen. Later versions install from Settings.</p></li>
-        <li><h3>Pick your AI</h3><p>Choose the gear, open Settings, and choose a company and a model. “Save and test” checks that they work.</p></li>
-        <li><h3>Ask for something</h3><p>Hold the microphone and speak, or type in the bar.</p></li>
-      </ol>
+      <div class="download-grid lower">
+        <div>
+          <h3>What it needs</h3>
+          <dl class="needs">
+            <div><dt>Windows</dt><dd>10 or 11, 64-bit</dd></div>
+            <div><dt>An AI</dt><dd>A plan, an API key, or a model on your PC</dd></div>
+            <div><dt>Space</dt><dd>A little over 1 GB. The voices and speech recognition are included</dd></div>
+            <div><dt>Microphone</dt><dd>Only if you want to talk. It understands English</dd></div>
+          </dl>
+          <p class="cant">Windows keeps every app away from sign-in screens, permission prompts, and programs that run as administrator. An AI also takes seconds to decide things, so WormDive isn’t for fast competitive games.</p>
+        </div>
+        <div id="news">
+          <h3 id="news-title">Newest in the app</h3>
+          <ul class="news" id="news-list">
+            <li>Meetings: who said what in a call, written down on your PC.</li>
+            <li>Choose your microphone and speakers, and test both.</li>
+            <li>A personality file, and a memory that notices what will help later.</li>
+            <li>Whole web pages and long documents, also the part you’d have to scroll to.</li>
+            <li>A notice with the right Windows page when your sound is off or blocked.</li>
+          </ul>
+        </div>
+      </div>
+      <footer><span>© <span id="year">2026</span> WormDive</span><a href="docs/">Guides</a><a href="https://github.com/WormDive/WormDive">Source code</a><a href="https://github.com/WormDive/WormDive/issues">Report a problem</a></footer>
     </div>
-    <footer class="wrap"><span>© <span id="year">2026</span> WormDive</span><a href="https://github.com/WormDive">GitHub</a></footer>
   </section>
 </main>
 
 <nav class="taskbar" aria-label="Page">
   <a class="start" href="#top" aria-label="Back to the top"><img src="assets/icon-64.png" alt="" width="30" height="30"><span>WormDive</span></a>
-  <a href="#say">What it does</a>
-  <a href="#control">Staying in control</a>
-  <a href="#ai">Your AI</a>
-  <a href="#privacy">Privacy</a>
+  <button type="button" class="menu-button" popovertarget="menu">Menu</button>
+  <a class="wide" href="#features">What you get</a>
+  <a class="wide" href="#say">What to ask</a>
+  <a class="wide" href="#control">Staying in control</a>
+  <a class="wide" href="#ai">Your AI</a>
+  <a class="wide" href="#privacy">Privacy</a>
+  <a href="docs/">Guides</a>
   <a class="get" href="#download">Download</a>
   <time id="clock" aria-hidden="true"></time>
 </nav>
+<div class="start-menu" id="menu" popover>
+  <a href="#features">What you get</a>
+  <a href="#say">What to ask</a>
+  <a href="#control">Staying in control</a>
+  <a href="#ai">Your AI</a>
+  <a href="#privacy">Privacy</a>
+  <a href="#download">Download</a>
+</div>
 </body>
 </html>

@@ -1,0 +1,55 @@
+/* Shared by the home page and the guides. Charcoal and steel come from the mascot's glass.
+   Red appears only where WormDive acts, and blue only where the person at the PC does. */
+@font-face { font-family: "Dela Gothic One"; src: url(assets/fonts/dela-gothic-one.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Atkinson Next"; src: url(assets/fonts/atkinson-next.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Atkinson Mono"; src: url(assets/fonts/atkinson-mono.woff2) format("woff2"); font-display: swap; }
+:root {
+  --coal: #2b2d32;
+  --slate: #43464e;
+  --steel: #d3d6dc;
+  --frost: #eceef1;
+  --ink: #18191c;
+  --ember: #ff2a1f;
+  --yours: #2f8dff;
+  --soft-dark: #4a4e57;
+  --soft-light: #c3c7cf;
+  --taskbar: 54px;
+  --display: "Dela Gothic One", "Arial Black", sans-serif;
+  --mono: "Atkinson Mono", Consolas, monospace;
+  font: 400 18px/1.55 "Atkinson Next", "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding-bottom: var(--taskbar); overflow-x: clip; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, pre { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+[hidden] { display: none !important; }
+a { color: inherit; text-underline-offset: .16em; }
+img { display: block; max-width: 100%; height: auto; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+kbd { padding: 1px 7px 2px; border: 1px solid #7d818b; border-bottom-width: 3px; border-radius: 5px; font: inherit; font-size: .88em; white-space: nowrap; }
+.skip { position: fixed; z-index: 20; top: -80px; left: 12px; padding: 10px 16px; border-radius: 8px; background: var(--frost); color: var(--ink); }
+.skip:focus { top: 12px; }
+.hidden-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* The navigation is a Windows taskbar. */
+.taskbar { position: fixed; z-index: 10; inset: auto 0 0; display: flex; align-items: stretch; gap: 2px; height: var(--taskbar); padding: 0 10px; background: #1d1e22; color: var(--frost); font-size: 16px; }
+.taskbar a, .taskbar button { display: flex; align-items: center; gap: 9px; padding: 0 15px; border: 0; border-block: 3px solid transparent; background: none; text-decoration: none; white-space: nowrap; }
+.taskbar a:hover, .taskbar button:hover { background: #34363d; }
+.taskbar :focus-visible { outline-offset: -4px; }
+.taskbar [aria-current] { background: #34363d; border-bottom-color: var(--frost); }
+.taskbar .start { font-weight: 650; }
+.taskbar .get { margin-left: auto; font-weight: 650; }
+.taskbar time { align-self: center; min-width: 76px; padding: 0 8px; text-align: right; font-variant-numeric: tabular-nums; }
+.taskbar .menu-button { display: none; }
+@media (max-width: 960px) {
+  .taskbar .menu-button { display: flex; }
+  .taskbar .wide, .taskbar time { display: none; }
+}
+@media (max-width: 400px) { .taskbar a, .taskbar button { padding: 0 12px; } .taskbar .start span { display: none; } }
+@media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+@media print { .taskbar, .skip { display: none; } }

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meetings: WormDive guides</title>
+  <meta name="description" content="Write down who said what in a call, on your own PC.">
+  <meta name="author" content="WormDive">
+  <meta name="theme-color" content="#2b2d32">
+  <link rel="canonical" href="https://wormdive.github.io/docs/meetings.html">
+  <meta property="og:title" content="Meetings: WormDive guides">
+  <meta property="og:description" content="Write down who said what in a call, on your own PC.">
+  <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
+  <meta property="og:url" content="https://wormdive.github.io/docs/meetings.html">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="../assets/icon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<div class="guide">
+  <nav class="side" id="side" popover aria-label="Guides">
+    <a class="side-title" href="./">Guides</a>
+    <form class="search" id="search" role="search" hidden onsubmit="return false"><label class="hidden-label" for="find">Search the guides</label><input id="find" type="search" placeholder="Search the guides" autocomplete="off"></form>
+    <p class="search-note" id="search-note" role="status" hidden></p>
+    <ul class="found" id="found" hidden></ul>
+    <div id="pages">
+      <h2>Start</h2>
+      <ul>
+        <li><a href="getting-started.html">Getting started</a></li>
+        <li><a href="connect-ai.html">Connect an AI</a></li>
+        <li><a href="asking.html">What you can say</a></li>
+      </ul>
+      <h2>Everyday use</h2>
+      <ul>
+        <li><a href="control.html">Stay in control</a></li>
+        <li><a href="voice.html">Voice and sound</a></li>
+        <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
+      </ul>
+      <h2>Make it yours</h2>
+      <ul>
+        <li><a href="personality.html">Personality</a></li>
+        <li><a href="memory.html">Memory</a></li>
+        <li><a href="macros.html">Macros</a></li>
+        <li><a href="plugins.html">Use plugins</a></li>
+      </ul>
+      <h2>For developers</h2>
+      <ul>
+        <li><a href="write-a-plugin.html">Write a plugin</a></li>
+        <li><a href="control-from-other-programs.html">Control from other programs</a></li>
+        <li><a href="build-from-source.html">Build from source</a></li>
+      </ul>
+      <h2>Good to know</h2>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="troubleshooting-and-limits.html">Troubleshooting and limits</a></li>
+        <li><a href="licenses.html">Licenses</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="reading" id="text" tabindex="-1">
+    <article>
+<h1>Meetings</h1>
+<p>WormDive can write down who says what in a call or video, in any app. It listens to the sound of the PC and to your microphone. Everything happens on this PC.</p>
+<aside class="note">
+  <p>Tell the other people that the call is being transcribed. Many places require it. WormDive does not tell them for you.</p>
+</aside>
+
+<h2 id="start-and-stop">Start and stop</h2>
+<ol>
+  <li>Join your call.</li>
+  <li>Press the people button in the bar, to the right of the microphone. A window opens and writing starts at once.</li>
+  <li>Press <strong>Stop</strong> in that window when you are done.</li>
+</ol>
+<figure><a href="../assets/shots/meeting.webp"><picture><source media="(max-width: 600px)" srcset="../assets/shots/s-meeting.webp" width="760" height="1122"><img src="../assets/shots/meeting.webp" width="1216" height="1024" loading="lazy" alt="The meeting window. Lines of text have the name of the speaker and the time. Earlier meetings are listed at the left"></picture></a></figure>
+<p>Closing the window does not stop the meeting. Press the people button to open it again. WormDive does not start by itself when a call begins.</p>
+<aside class="note">
+  <p>WormDive uses your microphone directly. Muting yourself in the call app does not mute you in the transcript.</p>
+</aside>
+
+<h2 id="names">Names</h2>
+<p>What your microphone hears is written under <strong>You</strong>. For the others, WormDive learns what the app shows around or next to the person who is talking, such as the ring in Discord. This takes a few changes of speaker. Earlier lines then get the name too.</p>
+<p>Without a name on the screen, WormDive tells voices apart by their sound and calls them Speaker 1, Speaker 2, and so on. A question mark after a name means WormDive is not sure.</p>
+
+<h3 id="fix-a-name">Fix a name</h3>
+<ol>
+  <li>Click a speaker, above the text or beside a line.</li>
+  <li>Type the right name, or choose another speaker under <strong>Or this is the same person as</strong>.</li>
+  <li>Choose <strong>Save</strong>. All lines of that speaker change.</li>
+</ol>
+<p>A name you typed is not replaced by a learned one. There is no button to separate two speakers again after you join them.</p>
+
+<h2 id="saved-meetings">Saved meetings</h2>
+<p>Finished meetings are listed in the meeting window. In a narrow window, press <strong>Past meetings</strong> to see them.</p>
+<ul>
+  <li>Click the title to change it.</li>
+  <li><strong>Copy</strong> copies the text.</li>
+  <li><strong>Open file</strong> opens it as a markdown file.</li>
+  <li><strong>Delete</strong> removes a meeting for good.</li>
+</ul>
+<p>The text stays in the <code>meetings</code> folder of your <a href="troubleshooting-and-limits.html#your-data">WormDive data folder</a> until you delete it. The files are not encrypted. No sound is kept. If nobody spoke, nothing is saved.</p>
+
+<h2 id="meeting-limits">What it does not do</h2>
+<ul>
+  <li>It understands only English.</li>
+  <li>It makes more mistakes with music and when people talk at the same time.</li>
+  <li>It does not write a summary, and it does not send the text to an AI.</li>
+  <li>It cannot listen to only the call. Other sound of the PC counts too, such as a video in another window.</li>
+</ul>
+    </article>
+    <nav class="contents" id="contents" aria-label="On this page"></nav>
+  </main>
+</div>
+<nav class="taskbar" aria-label="Site">
+  <a class="start" href="../"><img src="../assets/icon-64.png" alt="" width="30" height="30"><span>WormDive</span></a>
+  <button type="button" class="menu-button" popovertarget="side">All guides</button>
+  <a class="wide" href="./" aria-current="true">Guides</a>
+  <a class="wide" href="https://github.com/WormDive/WormDive">Source code</a>
+  <a class="get" href="../#download">Download</a>
+</nav>
+</body>
+</html>

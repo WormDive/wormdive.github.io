@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Troubleshooting and limits: WormDive guides</title>
+  <meta name="description" content="What to do when something goes wrong, and what WormDive cannot do.">
+  <meta name="author" content="WormDive">
+  <meta name="theme-color" content="#2b2d32">
+  <link rel="canonical" href="https://wormdive.github.io/docs/troubleshooting-and-limits.html">
+  <meta property="og:title" content="Troubleshooting and limits: WormDive guides">
+  <meta property="og:description" content="What to do when something goes wrong, and what WormDive cannot do.">
+  <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
+  <meta property="og:url" content="https://wormdive.github.io/docs/troubleshooting-and-limits.html">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="../assets/icon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<div class="guide">
+  <nav class="side" id="side" popover aria-label="Guides">
+    <a class="side-title" href="./">Guides</a>
+    <form class="search" id="search" role="search" hidden onsubmit="return false"><label class="hidden-label" for="find">Search the guides</label><input id="find" type="search" placeholder="Search the guides" autocomplete="off"></form>
+    <p class="search-note" id="search-note" role="status" hidden></p>
+    <ul class="found" id="found" hidden></ul>
+    <div id="pages">
+      <h2>Start</h2>
+      <ul>
+        <li><a href="getting-started.html">Getting started</a></li>
+        <li><a href="connect-ai.html">Connect an AI</a></li>
+        <li><a href="asking.html">What you can say</a></li>
+      </ul>
+      <h2>Everyday use</h2>
+      <ul>
+        <li><a href="control.html">Stay in control</a></li>
+        <li><a href="voice.html">Voice and sound</a></li>
+        <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
+      </ul>
+      <h2>Make it yours</h2>
+      <ul>
+        <li><a href="personality.html">Personality</a></li>
+        <li><a href="memory.html">Memory</a></li>
+        <li><a href="macros.html">Macros</a></li>
+        <li><a href="plugins.html">Use plugins</a></li>
+      </ul>
+      <h2>For developers</h2>
+      <ul>
+        <li><a href="write-a-plugin.html">Write a plugin</a></li>
+        <li><a href="control-from-other-programs.html">Control from other programs</a></li>
+        <li><a href="build-from-source.html">Build from source</a></li>
+      </ul>
+      <h2>Good to know</h2>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="troubleshooting-and-limits.html">Troubleshooting and limits</a></li>
+        <li><a href="licenses.html">Licenses</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="reading" id="text" tabindex="-1">
+    <article>
+<h1>Troubleshooting and limits</h1>
+<p>Find what you see below. The second half says what WormDive cannot do and where it keeps your data.</p>
+
+<h2 id="start">Starting and finding WormDive</h2>
+<h3 id="smartscreen">Windows says it protected your PC</h3>
+<p>See the note under <a href="getting-started.html#install">Install</a>.</p>
+<h3 id="bar-gone">The bar is gone</h3>
+<p>Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>W</kbd>, or click the WormDive icon by the clock. If there is no icon, open <strong>WormDive.exe</strong> again.</p>
+<h3 id="not-in-screenshots">WormDive is missing from screenshots</h3>
+<p>This is on purpose. Its windows are hidden from screen capture so the AI does not see them. They can also be missing when you record or share your screen.</p>
+<h3 id="shortcut-in-use">A shortcut does not work</h3>
+<p>Another app may use it. Choose other keys in <strong>Settings &gt; Controls</strong>. If WormDive says “The emergency shortcut is in use”, use the Stop button or press <kbd>Esc</kbd> twice.</p>
+
+<h2 id="voice-problems">Voice</h2>
+<h3 id="does-not-hear">It does not hear me</h3>
+<ol>
+  <li>Open <strong>Settings &gt; Voice and audio</strong> and choose <strong>Test microphone</strong>.</li>
+  <li>If the bars do not move, choose another microphone or check that it is not muted.</li>
+  <li>If a notification appears, click it and follow <a href="voice.html#sound-notifications">what it says</a>.</li>
+</ol>
+<h3 id="ignores-me">It hears me but does nothing</h3>
+<p>If the bar shows “Start with “WormDive””, say the name first. Hands-free also ignores you while WormDive is speaking. See <a href="voice.html#when-to-say-the-name">When you need to say the name</a>.</p>
+<h3 id="keeps-recording">Talk keeps recording after I stop</h3>
+<p>Noise in the room can sound like speech. Press Talk again to end it, or hold it while you talk.</p>
+<h3 id="no-replies">Replies are not read aloud</h3>
+<p>Choose <strong>Test speakers</strong>. Typed requests are answered in text only unless you turn on <strong>Read replies aloud when I type too</strong>.</p>
+
+<h2 id="ai-problems">The AI</h2>
+<div class="scroll stack"><table>
+  <thead><tr><th>What WormDive tells you</th><th>What to do</th></tr></thead>
+  <tbody>
+    <tr><td>There is no key yet</td><td>Add an API key in <strong>Settings &gt; AI</strong>, or choose another connection.</td></tr>
+    <tr><td>Your API key was not accepted</td><td>Check the key, then choose <strong>Save and test</strong>.</td></tr>
+    <tr><td>The AI program is not signed in on this PC</td><td>Choose <strong>Open it to sign in</strong> in <strong>Settings &gt; AI</strong>.</td></tr>
+    <tr><td>Your plan is used up, or your account is out of credit</td><td>Wait, add credit, or choose a <strong>Backup</strong> in <strong>Settings &gt; AI</strong>. Simple commands still work.</td></tr>
+    <tr><td>The AI asks it to slow down</td><td>Try again in a minute.</td></tr>
+    <tr><td>It could not reach the AI</td><td>Check your internet connection.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="task-problems">Tasks</h2>
+<h3 id="guide-only">“Guide mode only shows you how”</h3>
+<p>Choose <strong>Control</strong> below the text box and send the request again.</p>
+<h3 id="keeps-pausing">It keeps pausing</h3>
+<p>WormDive waits while you move the mouse or type. Let go of both for a second or two. If the bubble says “Paused. Say “continue” when ready”, say or type “continue”, or press the button in the bar.</p>
+<h3 id="wrong-button">It cannot find a button, or picks the wrong one</h3>
+<p>Say the words that are on the button, and name the app. If the button has no text, choose a model that can see the screen.</p>
+
+<h2 id="limits">What WormDive cannot do</h2>
+<ul>
+  <li>Windows blocks it from programs that run as administrator, and from sign-in and permission screens. Do those steps yourself.</li>
+  <li>Voice and meetings understand only English.</li>
+  <li>A model that cannot see the screen cannot play games, draw, or judge pictures. It can still use apps and pages by the names of their controls.</li>
+  <li>Decisions by the AI take seconds, so it is not suited to fast competitive games. Some games forbid automation. Check their rules first.</li>
+  <li>It has no button that undoes a whole task. Some apps let you undo single steps.</li>
+  <li>It can make mistakes. Watch tasks that matter, and see how <a href="control.html#approvals">approvals</a> work and what they can miss.</li>
+</ul>
+
+<h2 id="your-data">Where your data is</h2>
+<p>Your WormDive data folder is <code>%LOCALAPPDATA%\WormDive</code>. Paste that into the address bar of File Explorer to open it.</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>What</th><th>File or folder</th></tr></thead>
+  <tbody>
+    <tr><td><a href="shortcuts-and-bar.html#history">History</a></td><td><code>history.jsonl</code></td></tr>
+    <tr><td><a href="memory.html">Memory</a></td><td><code>memory.json</code></td></tr>
+    <tr><td><a href="personality.html">Personality</a></td><td><code>WORMDIVE.md</code></td></tr>
+    <tr><td><a href="macros.html">Macros</a></td><td><code>macros.json</code></td></tr>
+    <tr><td><a href="meetings.html">Meetings</a></td><td><code>meetings</code></td></tr>
+    <tr><td>Settings</td><td><code>preferences.json</code></td></tr>
+  </tbody>
+</table></div>
+<p>API keys in the settings are encrypted with Windows credential protection. The rest is not encrypted.</p>
+
+<h3 id="what-is-sent">What is sent to the AI</h3>
+<p>The AI you choose gets your request, recent messages, your memory and personality text, and what it needs from the screen, files, and apps for the task. Tasks send nothing to it when none is running. Your voice is turned into text on this PC, and meetings are not sent to it. <a href="asking.html#simple-commands">Simple commands</a> that WormDive finishes by itself send it nothing.</p>
+    </article>
+    <nav class="contents" id="contents" aria-label="On this page"></nav>
+  </main>
+</div>
+<nav class="taskbar" aria-label="Site">
+  <a class="start" href="../"><img src="../assets/icon-64.png" alt="" width="30" height="30"><span>WormDive</span></a>
+  <button type="button" class="menu-button" popovertarget="side">All guides</button>
+  <a class="wide" href="./" aria-current="true">Guides</a>
+  <a class="wide" href="https://github.com/WormDive/WormDive">Source code</a>
+  <a class="get" href="../#download">Download</a>
+</nav>
+</body>
+</html>

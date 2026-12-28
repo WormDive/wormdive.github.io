@@ -1,4 +1,4 @@
-// The demo on the first screen, the download button, and the taskbar. Nothing here touches the visitor's PC.
+// The demo on the first screen, the pictures, the download button, and the taskbar. Nothing here touches the visitor's PC.
 const $ = (id) => document.getElementById(id);
 const stage = $('stage'), hand = $('hand'), note = $('note'), canvas = $('canvas'), pen = canvas.getContext('2d');
 const windows = [...document.querySelectorAll('.win')], photos = [...document.querySelectorAll('[data-photo]')];
@@ -10,6 +10,7 @@ let run = null;
 let spot = { x: 0, y: 0 };
 
 function show(text, doing = '') {
+  $('approve').hidden = true;
   $('reply').hidden = !text && !doing;
   $('reply-text').textContent = text;
   $('doing').textContent = doing;
@@ -175,14 +176,47 @@ const demos = {
   },
 };
 
+demos.chat = async (task) => {
+  show('I’ll write to Sam.', 'Opening Messages');
+  $('sent').hidden = true;
+  $('chat-text').textContent = '';
+  begin('chat');
+  await wait(task, 700);
+  await move(task, () => pointIn($('chat-text'), 0.2));
+  task.doing = 'Typing';
+  show('I’ll write to Sam.', task.doing);
+  for (const letter of 'Running 10 minutes late, sorry!') { $('chat-text').textContent += letter; await wait(task, 34); }
+  await move(task, () => pointIn($('chat-send')));
+  if (!await approved(task, 'This will press “Send”, which may send or publish. Allow it?')) return 'Stopped, because you declined that step.';
+  await wait(task, 300);
+  $('chat-text').textContent = '';
+  $('sent').hidden = false;
+  return 'Done. I told Sam you’re running 10 minutes late.';
+};
+
+// The bar asks, and nothing goes on until the visitor answers. As in the app, no answer counts as no.
+async function approved(task, question) {
+  show(question);
+  $('approve').hidden = false;
+  let answer = null;
+  $('allow').onclick = () => { answer = true; };
+  $('decline').onclick = () => { answer = false; };
+  for (const until = Date.now() + 55_000; answer === null && Date.now() < until; await sleep(60)) if (task !== run) throw new Stopped();
+  const focused = $('approve').contains(document.activeElement);
+  show('', 'Working on it');
+  if (focused) $('stop').focus({ preventScroll: true });
+  return !!answer;
+}
+
 async function start(name, text) {
   const task = run = { paused: false, doing: '' };
   $('ask').value = '';
   $('ask').placeholder = text;
   $('bar').classList.add('live');
+  $('top').classList.add('seen');
   $('stop').hidden = false;
   hand.classList.remove('wait');
-  for (const button of document.querySelectorAll('[data-try]')) button.setAttribute('aria-pressed', understand(button.dataset.try) === name);
+  for (const button of document.querySelectorAll('.tries button')) button.setAttribute('aria-pressed', understand(button.dataset.try) === name);
   try { show(await demos[name](task)); }
   catch (error) { if (!(error instanceof Stopped)) throw error; if (run) return; show('Stopped.'); }
   finish();
@@ -194,23 +228,26 @@ function finish() {
   clearTrail();
   hand.setAttribute('hidden', '');
   $('bar').classList.remove('live');
+  $('top').classList.remove('seen');
+  $('yours').hidden = true;
   // Hiding the focused button would send keyboard users back to the top of the page.
   if (document.activeElement === $('stop')) $('send').focus({ preventScroll: true });
   $('stop').hidden = true;
   $('ask').placeholder = 'Ask WormDive…';
-  for (const button of document.querySelectorAll('[data-try]')) button.setAttribute('aria-pressed', false);
+  for (const button of document.querySelectorAll('.tries button')) button.setAttribute('aria-pressed', false);
 }
 
 function understand(text) {
   if (/paint|draw|house|sketch|picture of/i.test(text)) return 'paint';
   if (/photo|file|folder|sort|move|tidy|drag/i.test(text)) return 'files';
+  if (/\bsam\b|message|text|late\b|tell/i.test(text)) return 'chat';
   if (/note|list|write|type|taco|shopping/i.test(text)) return 'notepad';
   return null;
 }
 
 let resume;
 function pause(reason, held = false) {
-  if (!run) return;
+  if (!run || !$('approve').hidden) return;
   clearTimeout(resume);
   Object.assign(run, { paused: true, held });
   clearTrail();
@@ -222,6 +259,7 @@ function carryOn() {
   if (!run?.paused) return;
   Object.assign(run, { paused: false, held: false });
   hand.classList.remove('wait');
+  $('yours').hidden = true;
   show('', run.doing || 'Continuing');
 }
 
@@ -234,16 +272,26 @@ $('bar').addEventListener('submit', (event) => {
   if (/^stop/i.test(text)) { $('ask').value = ''; run = null; return; }
   const name = understand(text);
   if (name) start(name, text);
-  else if (!run) show('This page only has three demos: draw a house, write a list, or sort photos. The app can do the rest.');
+  else if (!run) show('This page only has four demos: draw a house, write a list, sort photos, or message Sam. The app can do the rest.');
 });
 $('stop').addEventListener('click', () => { run = null; });
-for (const button of document.querySelectorAll('[data-try]')) button.addEventListener('click', () => start(understand(button.dataset.try), button.dataset.try));
+for (const button of document.querySelectorAll('[data-try]')) button.addEventListener('click', () => {
+  if (!button.closest('.desk')) { $('top').scrollIntoView(); $('ask').focus({ preventScroll: true }); }
+  start(understand(button.dataset.try), button.dataset.try);
+});
+
+function glowAt({ clientX, clientY }) {
+  const area = stage.getBoundingClientRect();
+  $('yours').style.translate = `${clientX - area.left}px ${clientY - area.top}px`;
+}
+addEventListener('pointermove', (event) => { if (!$('yours').hidden) glowAt(event); }, { passive: true });
 
 // Grabbing a window pauses the task, as using the mouse does in the app. It continues two seconds later, unless the visitor said “hold on”.
 for (const window of windows) {
   let grip;
   window.addEventListener('pointerdown', (event) => {
     if (!run?.held) pause('Paused while you use the PC');
+    if (run?.paused) { $('yours').hidden = false; glowAt(event); }
     if (!event.target.closest('.win-title')) return;
     const [x = 0, y = 0] = window.style.translate.split(' ').map(parseFloat);
     grip = { x: event.clientX - (x || 0), y: event.clientY - (y || 0) };
@@ -274,10 +322,32 @@ const watch = new IntersectionObserver((entries) => {
 }, { rootMargin: '-45% 0px -50%' });
 for (const section of document.querySelectorAll('main > section')) watch.observe(section);
 
+// The pictures scroll sideways by themselves. These buttons are for a mouse without a sideways wheel.
+const strip = $('strip');
+const step = () => strip.children[1].offsetLeft - strip.children[0].offsetLeft;
+const ends = () => { $('back').setAttribute('aria-disabled', strip.scrollLeft < 8); $('forward').setAttribute('aria-disabled', strip.scrollLeft > strip.scrollWidth - strip.clientWidth - 8); };
+$('back').addEventListener('click', () => strip.scrollBy({ left: -step(), behavior: calm ? 'auto' : 'smooth' }));
+$('forward').addEventListener('click', () => strip.scrollBy({ left: step(), behavior: calm ? 'auto' : 'smooth' }));
+strip.addEventListener('scroll', ends, { passive: true });
+addEventListener('resize', ends);
+ends();
+$('menu').addEventListener('click', () => $('menu').hidePopover?.());
+
 const tick = () => { $('clock').textContent = new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }); };
 tick();
 setInterval(tick, 5000);
 $('year').textContent = new Date().getFullYear();
+
+// The release notes take the place of the list in the page. They are Markdown, shown as plain lines.
+function news({ tag_name: tag, body, html_url: page }) {
+  const lines = String(body ?? '').split(/\r?\n/).filter((line) => /^\s*[-*] /.test(line)).slice(0, 8)
+    .map((line) => line.replace(/^\s*[-*] /, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*_`]/g, '').trim());
+  if (!lines.length) return;
+  $('news-title').textContent = 'What’s new in ' + tag.replace(/^v/i, '');
+  const more = Object.assign(document.createElement('li'), { className: 'more' });
+  more.append(Object.assign(document.createElement('a'), { href: page, textContent: 'Read the release notes' }));
+  $('news-list').replaceChildren(...lines.map((text) => Object.assign(document.createElement('li'), { textContent: text })), more);
+}
 
 // The button becomes a download as soon as GitHub has a release with a Windows package.
 fetch('https://api.github.com/repos/WormDive/WormDive/releases/latest').then((answer) => answer.ok ? answer.json() : null).then((release) => {
@@ -285,5 +355,6 @@ fetch('https://api.github.com/repos/WormDive/WormDive/releases/latest').then((an
   if (!file) return;
   $('release').href = file.browser_download_url;
   $('release').textContent = 'Download for Windows';
-  $('release-note').textContent = 'Version ' + release.tag_name.replace(/^v/i, '') + ', ' + Math.round(file.size / 1e6) + ' MB. The voices and speech recognition are included, so they work offline.';
+  $('release-note').textContent = 'Version ' + release.tag_name.replace(/^v/i, '') + ', ' + Math.round(file.size / 1e6) + ' MB. If Windows says it protected your PC, choose More info, then Run anyway. WormDive is not code-signed yet.';
+  news(release);
 }).catch(() => {});

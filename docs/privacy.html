@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy: WormDive guides</title>
+  <meta name="description" content="Every file it keeps and every connection it makes.">
+  <meta name="author" content="WormDive">
+  <meta name="theme-color" content="#2b2d32">
+  <link rel="canonical" href="https://wormdive.github.io/docs/privacy.html">
+  <meta property="og:title" content="Privacy: WormDive guides">
+  <meta property="og:description" content="Every file it keeps and every connection it makes.">
+  <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
+  <meta property="og:url" content="https://wormdive.github.io/docs/privacy.html">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="../assets/icon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<div class="guide">
+  <nav class="side" id="side" popover aria-label="Guides">
+    <a class="side-title" href="./">Guides</a>
+    <form class="search" id="search" role="search" hidden onsubmit="return false"><label class="hidden-label" for="find">Search the guides</label><input id="find" type="search" placeholder="Search the guides" autocomplete="off"></form>
+    <p class="search-note" id="search-note" role="status" hidden></p>
+    <ul class="found" id="found" hidden></ul>
+    <div id="pages">
+      <h2>Start</h2>
+      <ul>
+        <li><a href="getting-started.html">Getting started</a></li>
+        <li><a href="connect-ai.html">Connect an AI</a></li>
+        <li><a href="asking.html">What you can say</a></li>
+      </ul>
+      <h2>Everyday use</h2>
+      <ul>
+        <li><a href="control.html">Stay in control</a></li>
+        <li><a href="voice.html">Voice and sound</a></li>
+        <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
+      </ul>
+      <h2>Make it yours</h2>
+      <ul>
+        <li><a href="personality.html">Personality</a></li>
+        <li><a href="memory.html">Memory</a></li>
+        <li><a href="macros.html">Macros</a></li>
+        <li><a href="plugins.html">Use plugins</a></li>
+      </ul>
+      <h2>For developers</h2>
+      <ul>
+        <li><a href="write-a-plugin.html">Write a plugin</a></li>
+        <li><a href="control-from-other-programs.html">Control from other programs</a></li>
+        <li><a href="build-from-source.html">Build from source</a></li>
+      </ul>
+      <h2>Good to know</h2>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="troubleshooting-and-limits.html">Troubleshooting and limits</a></li>
+        <li><a href="licenses.html">Licenses</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="reading" id="text" tabindex="-1">
+    <article>
+<h1>Privacy</h1>
+<p>WormDive runs on your PC and has no account or server of its own. This page says what stays on the PC, what goes to the AI you chose, and how to delete everything.</p>
+
+<h2 id="stays">What stays on your PC</h2>
+<ul>
+<li><strong>Your voice.</strong> Speech becomes text on this PC. Hands-free ignores speech that is not addressed to WormDive. No sound is saved.</li>
+<li><strong>The reply voice.</strong> It is made on this PC.</li>
+<li><strong><a href="meetings.html">Meetings</a>.</strong> They are written down on this PC and are not sent to an AI. No sound is kept.</li>
+<li><strong>Simple commands</strong>, such as “open Notepad”. They use no AI.</li>
+<li><strong>Your settings and history.</strong></li>
+</ul>
+
+<h2 id="ai">What the AI receives</h2>
+<p>While a task runs, the AI you chose receives what it needs for that task:</p>
+<ul>
+<li>your request, and the last few messages between you and WormDive since it started</li>
+<li>pictures of the display it works on, without WormDive’s own windows</li>
+<li>the names of windows, buttons, and fields, and text it reads from pages and documents</li>
+<li>the names and places of files it finds, when it searches your files</li>
+<li>your <a href="personality.html">WORMDIVE.md</a> and everything in <a href="memory.html">memory</a>. To leave memory out, turn off <strong>Use memory in tasks</strong></li>
+<li>the names and descriptions of your plugins’ tools and skills, and what they return</li>
+</ul>
+<p>Nothing is sent to the AI while no task runs, except for <strong>Save and test</strong> and the request for the list of models.</p>
+<p>What the company does with it depends on its own terms. On Google’s free tier, Google may use what you send, including screens, to improve its products. With a <a href="connect-ai.html#local">local model</a>, all of this stays on your PC.</p>
+<aside class="note"><p>A picture shows everything on that display. Close private windows before you start a task.</p></aside>
+
+<h2 id="connections">What WormDive connects to</h2>
+<div class="scroll stack"><table>
+<thead><tr><th>Where</th><th>When</th><th>What it sends</th></tr></thead>
+<tbody>
+<tr><td>The AI you connected</td><td>During tasks, for <strong>Save and test</strong>, and to list models when you open Settings. At the very first start, WormDive also asks Codex or Claude Code for its models</td><td data-label="What it sends">See <a href="#ai">above</a>. The list of models needs only your key</td></tr>
+<tr><td>Your backup AI</td><td>When the first one runs out or does not work during a task</td><td data-label="What it sends">The same</td></tr>
+<tr><td><code>openrouter.ai</code> and <code>inference-api.nousresearch.com</code></td><td>At most once a day, when you open Settings</td><td data-label="What it sends">A request for public lists of prices and ratings. It says nothing about you</td></tr>
+<tr><td><code>api.github.com</code></td><td>After WormDive starts and every six hours. You can <a href="updates.html#check">turn it off</a></td><td data-label="What it sends">A request for the newest release</td></tr>
+<tr><td>GitHub’s downloads</td><td>When you install an update</td><td data-label="What it sends">A request for the file</td></tr>
+<tr><td>AI servers on this PC</td><td>When you choose <strong>Local or other server</strong> in Settings</td><td data-label="What it sends">A request for their models. It does not leave the PC</td></tr>
+<tr><td>Services of your plugins</td><td>During AI tasks, if you allowed a plugin that uses one</td><td data-label="What it sends">What the AI asks the plugin to do</td></tr>
+</tbody>
+</table></div>
+<p>As with any internet connection, each of these can see your internet address. Websites and web searches that a task opens go through your own browser. Searches there use Google unless the task names another site. A plugin that runs its own program can connect to anything.</p>
+<p>If you let <a href="control-from-other-programs.html#approval">another AI program</a> use WormDive, that program receives the screen instead of the AI you chose here.</p>
+
+<h2 id="data-folder">The data folder</h2>
+<p>WormDive keeps its data in one folder. Paste this into the address bar of File Explorer to open it:</p>
+<div class="code short"><pre><code>%LOCALAPPDATA%\WormDive</code></pre></div>
+<div class="scroll stack"><table>
+<thead><tr><th>File or folder</th><th>What is in it</th></tr></thead>
+<tbody>
+<tr><td><code>preferences.json</code></td><td>Your settings and AI accounts. API keys in it are encrypted</td></tr>
+<tr><td><code>history.jsonl</code></td><td>Your finished tasks. See <a href="#history">History</a></td></tr>
+<tr><td><code>memory.json</code></td><td>What WormDive remembers</td></tr>
+<tr><td><code>WORMDIVE.md</code></td><td>What to call you, how to talk, and your standing wishes</td></tr>
+<tr><td><code>meetings</code></td><td>Two files for each meeting: <code>.md</code> to read, and <code>.jsonl</code> that WormDive uses</td></tr>
+<tr><td><code>macros.json</code></td><td>Your macros and how their last run went. If it is damaged, the old file is kept as <code>macros.json.bad-…</code></td></tr>
+<tr><td><code>plugins</code></td><td>Your plugins, one folder each. <code>approved.json</code> says which files you allowed</td></tr>
+<tr><td><code>model-guide.json</code></td><td>The last public list of prices and ratings</td></tr>
+<tr><td><code>client</code></td><td>An empty folder in which Codex or Claude Code starts</td></tr>
+<tr><td><code>connection.json</code></td><td>How other programs on this PC reach WormDive. It is made anew at each start</td></tr>
+<tr><td><code>Local State</code></td><td>Made by Electron, which WormDive is built on. It holds the encrypted key that unlocks your API keys. Without it, you have to enter them again</td></tr>
+<tr><td>Other files and folders, such as <code>Cache</code></td><td>Working files of Electron</td></tr>
+</tbody>
+</table></div>
+<p>Only API keys are encrypted, with the credential protection of Windows. The rest is plain text. Anyone who can use your Windows account can read it.</p>
+<p>Files that you ask WormDive to make, such as notes, are saved where you asked and not in this folder. Codex and Claude Code keep their sign-in in their own folders.</p>
+
+<h3 id="history">History</h3>
+<p>History keeps about the last 500 tasks. For each one it saves:</p>
+<ul>
+<li>the text of your request and of what you added, up to 2000 characters</li>
+<li>the final reply or the error, up to 2000 characters</li>
+<li>up to 200 steps, which can name apps, windows, controls, and files</li>
+<li>the time, how long it took, and how much the AI was used</li>
+</ul>
+<p>For text that WormDive types, the steps record only its length. The request or reply can still contain the same words. No pictures or sound are saved.</p>
+
+<h2 id="delete">Delete your data</h2>
+<div class="scroll stack"><table>
+<thead><tr><th>To delete</th><th>Do this</th></tr></thead>
+<tbody>
+<tr><td>History</td><td><strong>History &gt; Clear history</strong>. To stop keeping one, untick <strong>Keep a history of tasks on this PC</strong> under <strong>Settings &gt; Controls</strong></td></tr>
+<tr><td>Memory</td><td><strong>Settings &gt; Memory</strong>: remove single items, or choose <strong>Clear memory</strong></td></tr>
+<tr><td>Personality</td><td>Empty the text under <strong>Settings &gt; Personality</strong> and choose <strong>Save</strong></td></tr>
+<tr><td>A meeting</td><td>Open it under <strong>Past meetings</strong> in the meeting window and delete it</td></tr>
+<tr><td>An API key</td><td>Tick <strong>Remove saved key</strong> under <strong>Settings &gt; AI</strong> and choose <strong>Save</strong>. To make the key useless everywhere, also cancel it on the company’s website</td></tr>
+<tr><td>A plugin</td><td><strong>Settings &gt; Plugins</strong>, then <strong>Remove</strong></td></tr>
+</tbody>
+</table></div>
+<h3 id="remove-all">Remove WormDive completely</h3>
+<ol>
+<li>Right-click the WormDive icon by the clock and choose <strong>Quit</strong>.</li>
+<li>Delete the data folder, <code>%LOCALAPPDATA%\WormDive</code>. This cannot be undone.</li>
+<li>Delete the folder with <strong>WormDive.exe</strong>. There is no uninstaller, because WormDive installs nothing in Windows.</li>
+</ol>
+<p>This does not delete what an AI company already received. Ask that company, or look in its settings.</p>
+    </article>
+    <nav class="contents" id="contents" aria-label="On this page"></nav>
+  </main>
+</div>
+<nav class="taskbar" aria-label="Site">
+  <a class="start" href="../"><img src="../assets/icon-64.png" alt="" width="30" height="30"><span>WormDive</span></a>
+  <button type="button" class="menu-button" popovertarget="side">All guides</button>
+  <a class="wide" href="./" aria-current="true">Guides</a>
+  <a class="wide" href="https://github.com/WormDive/WormDive">Source code</a>
+  <a class="get" href="../#download">Download</a>
+</nav>
+</body>
+</html>

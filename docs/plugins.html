@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Use plugins: WormDive guides</title>
+  <meta name="description" content="Add abilities, and see what each one can do first.">
+  <meta name="author" content="WormDive">
+  <meta name="theme-color" content="#2b2d32">
+  <link rel="canonical" href="https://wormdive.github.io/docs/plugins.html">
+  <meta property="og:title" content="Use plugins: WormDive guides">
+  <meta property="og:description" content="Add abilities, and see what each one can do first.">
+  <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
+  <meta property="og:url" content="https://wormdive.github.io/docs/plugins.html">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="../assets/icon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<div class="guide">
+  <nav class="side" id="side" popover aria-label="Guides">
+    <a class="side-title" href="./">Guides</a>
+    <form class="search" id="search" role="search" hidden onsubmit="return false"><label class="hidden-label" for="find">Search the guides</label><input id="find" type="search" placeholder="Search the guides" autocomplete="off"></form>
+    <p class="search-note" id="search-note" role="status" hidden></p>
+    <ul class="found" id="found" hidden></ul>
+    <div id="pages">
+      <h2>Start</h2>
+      <ul>
+        <li><a href="getting-started.html">Getting started</a></li>
+        <li><a href="connect-ai.html">Connect an AI</a></li>
+        <li><a href="asking.html">What you can say</a></li>
+      </ul>
+      <h2>Everyday use</h2>
+      <ul>
+        <li><a href="control.html">Stay in control</a></li>
+        <li><a href="voice.html">Voice and sound</a></li>
+        <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
+      </ul>
+      <h2>Make it yours</h2>
+      <ul>
+        <li><a href="personality.html">Personality</a></li>
+        <li><a href="memory.html">Memory</a></li>
+        <li><a href="macros.html">Macros</a></li>
+        <li><a href="plugins.html">Use plugins</a></li>
+      </ul>
+      <h2>For developers</h2>
+      <ul>
+        <li><a href="write-a-plugin.html">Write a plugin</a></li>
+        <li><a href="control-from-other-programs.html">Control from other programs</a></li>
+        <li><a href="build-from-source.html">Build from source</a></li>
+      </ul>
+      <h2>Good to know</h2>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="troubleshooting-and-limits.html">Troubleshooting and limits</a></li>
+        <li><a href="licenses.html">Licenses</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="reading" id="text" tabindex="-1">
+    <article>
+<h1>Use plugins</h1>
+<p>Plugins add abilities to WormDive: ready-made macros, advice for the AI, and tools that connect it to other programs. A new plugin stays off until you allow it.</p>
+
+<h2 id="included">What is already there</h2>
+<p>WormDive comes with one plugin, <strong>Macros</strong>, which is turned on. It lets you save, repeat, and schedule tasks (see <a href="macros.html">Macros</a>), and brings six macros to start from. None of them runs by itself.</p>
+
+<h2 id="install">Install a plugin</h2>
+<ol>
+<li>Open <strong>Settings &gt; Plugins</strong> and choose <strong>Add plugin</strong>.</li>
+<li>Pick the plugin’s .zip file, or the <code>plugin.json</code> in its folder. WormDive copies it to its own plugins folder.</li>
+<li>Read <strong>What it can do</strong>.</li>
+<li>Choose <strong>Allow and turn on</strong> if you trust it.</li>
+</ol>
+<figure><a href="../assets/shots/plugins.webp"><img src="../assets/shots/plugins.webp" width="1233" height="334" loading="lazy" alt="A plugin called Dice that is still off. What it can do is open, and the button says Allow and turn on"></a></figure>
+<p>Nothing in the plugin runs before step 4.</p>
+
+<h2 id="approve">Decide if you trust it</h2>
+<aside class="note"><p>A plugin that runs a program can do anything you can do on this PC, including reading and changing your files and using the internet. WormDive does not check what the program does. Allow it only if you trust the person who made it.</p></aside>
+<div class="scroll stack"><table>
+<thead><tr><th>What it can do says</th><th>What it means</th></tr></thead>
+<tbody>
+<tr><td>Turns on macros</td><td>Turns on the macros part of WormDive</td></tr>
+<tr><td>Runs a program on this PC</td><td>Starts the program shown, with your rights. This needs the most trust</td></tr>
+<tr><td>Connects to an address</td><td>Sends that service what the AI asks it to do</td></tr>
+<tr><td>Adds macros that can control this PC</td><td>Adds the named macros. The list says when each one runs. A macro with a schedule can start by itself</td></tr>
+<tr><td>Adds instructions the AI can read and follow</td><td>Gives the AI advice for certain tasks</td></tr>
+</tbody>
+</table></div>
+<p>To read everything first, choose <strong>Open plugins folder</strong>. Each plugin is an ordinary folder there.</p>
+
+<h3 id="changed">When its files change</h3>
+<p>WormDive remembers every file you approved. If one of them changes, the plugin turns off and says so. Check it and turn it on again. This also happens when you install a new version.</p>
+
+<h2 id="use">Use a plugin</h2>
+<p>Ask for what you want in your own words, such as “roll a 20-sided die”. The AI sees the tools of every plugin that is on and picks one that fits. Run a macro from a plugin by its name.</p>
+<p>A plugin’s programs start with the first AI task after you turn it on. They end when you turn the plugin off or quit WormDive.</p>
+
+<h3 id="tool-approval">When it asks you</h3>
+<p>The first time in a task that the AI wants to use a plugin tool, WormDive asks “Let the plugin tool … run in this task?” and shows what the tool receives. Your answer counts for that tool until the task ends. If you do not answer within 55 seconds, it counts as no.</p>
+<p>A tool that its author marked as read-only runs without this question. That mark is the author’s promise. WormDive does not check it.</p>
+
+<h2 id="manage">Turn off, remove, or update</h2>
+<ul>
+<li><strong>Turn off</strong> stops the plugin and its programs. Its files stay.</li>
+<li><strong>Remove</strong> deletes its folder, with anything the plugin saved there.</li>
+<li>To update a plugin, add the new version the same way. It replaces the old folder and needs your approval again.</li>
+<li>Macros that a plugin added are your own copies. They stay when you turn it off or remove it. Delete them in the list of macros.</li>
+<li>If you turn off, remove, or edit the Macros plugin, app updates leave it that way.</li>
+</ul>
+
+<h2 id="problems">If something does not work</h2>
+<div class="scroll stack"><table>
+<thead><tr><th>Message</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>There is no plugin.json here, so this is not a WormDive plugin.</td><td>Pick the plugin’s own .zip or folder. A plugin for another app does not work here</td></tr>
+<tr><td>This plugin.json is not valid.</td><td>The message names the field. Tell the author, or see <a href="write-a-plugin.html#fields">the fields</a></td></tr>
+<tr><td>Its files changed since you allowed it.</td><td>Check the plugin, then turn it on again</td></tr>
+<tr><td>… could not start. The program it needs may not be installed on this PC.</td><td>Install what the plugin asks for, such as Node.js or Python, and restart WormDive</td></tr>
+<tr><td>… did not answer within 30 seconds.</td><td>Turn the plugin off and on. If it stays that way, tell the author</td></tr>
+</tbody>
+</table></div>
+<p>To make your own, see <a href="write-a-plugin.html">Write a plugin</a>.</p>
+    </article>
+    <nav class="contents" id="contents" aria-label="On this page"></nav>
+  </main>
+</div>
+<nav class="taskbar" aria-label="Site">
+  <a class="start" href="../"><img src="../assets/icon-64.png" alt="" width="30" height="30"><span>WormDive</span></a>
+  <button type="button" class="menu-button" popovertarget="side">All guides</button>
+  <a class="wide" href="./" aria-current="true">Guides</a>
+  <a class="wide" href="https://github.com/WormDive/WormDive">Source code</a>
+  <a class="get" href="../#download">Download</a>
+</nav>
+</body>
+</html>

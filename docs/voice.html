@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice and sound: WormDive guides</title>
+  <meta name="description" content="Talk to it, hear it answer, and choose your microphone and speakers.">
+  <meta name="author" content="WormDive">
+  <meta name="theme-color" content="#2b2d32">
+  <link rel="canonical" href="https://wormdive.github.io/docs/voice.html">
+  <meta property="og:title" content="Voice and sound: WormDive guides">
+  <meta property="og:description" content="Talk to it, hear it answer, and choose your microphone and speakers.">
+  <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
+  <meta property="og:url" content="https://wormdive.github.io/docs/voice.html">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="../assets/icon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<div class="guide">
+  <nav class="side" id="side" popover aria-label="Guides">
+    <a class="side-title" href="./">Guides</a>
+    <form class="search" id="search" role="search" hidden onsubmit="return false"><label class="hidden-label" for="find">Search the guides</label><input id="find" type="search" placeholder="Search the guides" autocomplete="off"></form>
+    <p class="search-note" id="search-note" role="status" hidden></p>
+    <ul class="found" id="found" hidden></ul>
+    <div id="pages">
+      <h2>Start</h2>
+      <ul>
+        <li><a href="getting-started.html">Getting started</a></li>
+        <li><a href="connect-ai.html">Connect an AI</a></li>
+        <li><a href="asking.html">What you can say</a></li>
+      </ul>
+      <h2>Everyday use</h2>
+      <ul>
+        <li><a href="control.html">Stay in control</a></li>
+        <li><a href="voice.html">Voice and sound</a></li>
+        <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
+      </ul>
+      <h2>Make it yours</h2>
+      <ul>
+        <li><a href="personality.html">Personality</a></li>
+        <li><a href="memory.html">Memory</a></li>
+        <li><a href="macros.html">Macros</a></li>
+        <li><a href="plugins.html">Use plugins</a></li>
+      </ul>
+      <h2>For developers</h2>
+      <ul>
+        <li><a href="write-a-plugin.html">Write a plugin</a></li>
+        <li><a href="control-from-other-programs.html">Control from other programs</a></li>
+        <li><a href="build-from-source.html">Build from source</a></li>
+      </ul>
+      <h2>Good to know</h2>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="troubleshooting-and-limits.html">Troubleshooting and limits</a></li>
+        <li><a href="licenses.html">Licenses</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="reading" id="text" tabindex="-1">
+    <article>
+<h1>Voice and sound</h1>
+<p>You can press a button and talk, or turn on hands-free and say “WormDive”. Your speech is turned into text on this PC. It understands English.</p>
+
+<h2 id="talk">Talk</h2>
+<ol>
+  <li>Click the microphone in the bar, or press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd> briefly in any app.</li>
+  <li>Say your request. You do not need to say “WormDive”. Your mouse and keyboard stay free.</li>
+  <li>Stop talking. The recording ends by itself after about a second and a half of quiet, and the request is sent.</li>
+</ol>
+<p>To end the recording sooner, press again. You can also hold the button or the keys while you talk and let go when you are done. That helps in a noisy room.</p>
+<ul>
+  <li>One recording can be up to 16 seconds. What you said until then is used.</li>
+  <li>If you say nothing for about 8 seconds, the microphone turns off.</li>
+  <li>To check the text before it is sent, turn off <strong>Send as soon as I stop talking</strong> in <strong>Settings &gt; Voice and audio</strong>.</li>
+</ul>
+
+<h2 id="hands-free">Hands-free</h2>
+<p>Press the ear in the bar, or <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd>. Then say the name and your request in one go: “WormDive, open Notepad.” You can also say only “WormDive”, wait for “Go ahead”, and then speak within 8 seconds.</p>
+<figure><a href="../assets/shots/hud-listening.webp"><img src="../assets/shots/hud-listening.webp" width="1040" height="212" loading="lazy" alt="The bar with the ear lit, the text Say “WormDive, …”, and the sound bars"></a></figure>
+<p>For simple requests, WormDive often opens the app or website you name while you are still speaking. One spoken request can be up to about 15 seconds. Pause for a moment at the end so WormDive knows you are done.</p>
+
+<h3 id="when-to-say-the-name">When you need to say the name</h3>
+<div class="scroll stack"><table>
+  <thead><tr><th>When</th><th>Name needed?</th></tr></thead>
+  <tbody>
+    <tr><td>After you press Talk</td><td>No</td></tr>
+    <tr><td>The first minute after you turn on hands-free</td><td>No, if you start with an action such as “open” or “find”</td></tr>
+    <tr><td>During a spoken task and for 20 seconds after it</td><td>No, for changes that start with an action, and for “hold on”, “continue”, or “stop”</td></tr>
+    <tr><td>To answer an approval</td><td>Yes</td></tr>
+    <tr><td>At any other time</td><td>Yes</td></tr>
+  </tbody>
+</table></div>
+<p>Speech that is not meant for WormDive is ignored. If it hears something like a request without the name, the bar shows “Start with “WormDive””.</p>
+
+<h3 id="follow-ups">Listening for changes</h3>
+<p>After a spoken request the microphone stays on for changes, also when hands-free is off. It closes about 20 seconds after the task ends. Turn this off with <strong>Listen for changes during a spoken task and for 20 seconds after</strong>.</p>
+
+<h3 id="activation-term">Activation term</h3>
+<p>Change the name under <strong>Activation term for hands-free</strong>. It needs at least 3 letters and can have up to 40 characters. To start listening with WormDive, choose <strong>Turn on hands-free when WormDive starts</strong>.</p>
+
+<h2 id="reply-voice">Reply voice</h2>
+<p>WormDive reads replies aloud when you asked by voice. For typed requests, turn on <strong>Read replies aloud when I type too</strong>. Choose one of ten voices under <strong>Voice</strong>, and press <strong>Play a sample</strong> to hear it. The default is Bella. The voices run on this PC and are free.</p>
+<p>Long replies are cut short with “The rest is on screen.”</p>
+<p>To silence a reply, close its bubble or press Talk. You can also type “be quiet”. Hands-free cannot hear you while WormDive is speaking, so saying it does not cut a reply short.</p>
+
+<h2 id="microphone-and-speakers">Microphone and speakers</h2>
+<p>Choose them in <strong>Settings &gt; Voice and audio</strong>, test them, and then choose <strong>Save</strong>.</p>
+<figure><a href="../assets/shots/settings-voice.webp"><img src="../assets/shots/settings-voice.webp" width="1300" height="916" loading="lazy" alt="The Voice and audio page with the microphone and speakers and a test button for each"></a></figure>
+<ul>
+  <li><strong>Test microphone</strong>: say something. The bars move and the page says “WormDive hears you.” The test ends after a minute.</li>
+  <li><strong>Test speakers</strong>: you should hear a sentence.</li>
+</ul>
+<p>The tests use the devices you have picked, even before you save. Hands-free does not act on speech during a test.</p>
+<p>If a chosen device is unplugged, WormDive uses the Windows default until it is back. The list then shows it as “not connected”.</p>
+
+<h2 id="sound-notifications">Notifications about sound</h2>
+<p>If WormDive finds a reason why it cannot hear or be heard, a Windows notification says so. Click it to open the right page of Windows Settings.</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>Notification</th><th>What to do</th></tr></thead>
+  <tbody>
+    <tr><td>Microphone access is off</td><td>Turn on microphone access for this device.</td></tr>
+    <tr><td>Apps may not use the microphone</td><td>Let apps use the microphone, desktop apps included.</td></tr>
+    <tr><td>Desktop apps may not use the microphone</td><td>Scroll down on that page and let desktop apps use it.</td></tr>
+    <tr><td>Your organization blocks the microphone</td><td>Ask the person who manages the PC.</td></tr>
+    <tr><td>No microphone found</td><td>Connect one, or check that it is turned on.</td></tr>
+    <tr><td>The microphone does not respond</td><td>Close other apps that use it, or plug it in again.</td></tr>
+    <tr><td>No speakers found</td><td>Connect speakers or a headset, or check that they are turned on.</td></tr>
+    <tr><td>Your sound is off</td><td>Unmute the speakers or turn up the volume.</td></tr>
+    <tr><td>WormDive is muted</td><td>Turn up WormDive in the volume mixer.</td></tr>
+  </tbody>
+</table></div>
+<p>WormDive only reads these Windows settings. It does not change them.</p>
+    </article>
+    <nav class="contents" id="contents" aria-label="On this page"></nav>
+  </main>
+</div>
+<nav class="taskbar" aria-label="Site">
+  <a class="start" href="../"><img src="../assets/icon-64.png" alt="" width="30" height="30"><span>WormDive</span></a>
+  <button type="button" class="menu-button" popovertarget="side">All guides</button>
+  <a class="wide" href="./" aria-current="true">Guides</a>
+  <a class="wide" href="https://github.com/WormDive/WormDive">Source code</a>
+  <a class="get" href="../#download">Download</a>
+</nav>
+</body>
+</html>

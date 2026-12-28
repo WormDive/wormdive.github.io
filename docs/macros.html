@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Macros: WormDive guides</title>
+  <meta name="description" content="Save steps you repeat, and run them by name or by the clock.">
+  <meta name="author" content="WormDive">
+  <meta name="theme-color" content="#2b2d32">
+  <link rel="canonical" href="https://wormdive.github.io/docs/macros.html">
+  <meta property="og:title" content="Macros: WormDive guides">
+  <meta property="og:description" content="Save steps you repeat, and run them by name or by the clock.">
+  <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
+  <meta property="og:url" content="https://wormdive.github.io/docs/macros.html">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="../assets/icon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<div class="guide">
+  <nav class="side" id="side" popover aria-label="Guides">
+    <a class="side-title" href="./">Guides</a>
+    <form class="search" id="search" role="search" hidden onsubmit="return false"><label class="hidden-label" for="find">Search the guides</label><input id="find" type="search" placeholder="Search the guides" autocomplete="off"></form>
+    <p class="search-note" id="search-note" role="status" hidden></p>
+    <ul class="found" id="found" hidden></ul>
+    <div id="pages">
+      <h2>Start</h2>
+      <ul>
+        <li><a href="getting-started.html">Getting started</a></li>
+        <li><a href="connect-ai.html">Connect an AI</a></li>
+        <li><a href="asking.html">What you can say</a></li>
+      </ul>
+      <h2>Everyday use</h2>
+      <ul>
+        <li><a href="control.html">Stay in control</a></li>
+        <li><a href="voice.html">Voice and sound</a></li>
+        <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
+      </ul>
+      <h2>Make it yours</h2>
+      <ul>
+        <li><a href="personality.html">Personality</a></li>
+        <li><a href="memory.html">Memory</a></li>
+        <li><a href="macros.html">Macros</a></li>
+        <li><a href="plugins.html">Use plugins</a></li>
+      </ul>
+      <h2>For developers</h2>
+      <ul>
+        <li><a href="write-a-plugin.html">Write a plugin</a></li>
+        <li><a href="control-from-other-programs.html">Control from other programs</a></li>
+        <li><a href="build-from-source.html">Build from source</a></li>
+      </ul>
+      <h2>Good to know</h2>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="troubleshooting-and-limits.html">Troubleshooting and limits</a></li>
+        <li><a href="licenses.html">Licenses</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="reading" id="text" tabindex="-1">
+    <article>
+<h1>Macros</h1>
+<p>A macro is a list of steps in your own words. Run it by name, repeat it, or set times for it. Macros are part of the Macros <a href="plugins.html">plugin</a>, which comes with WormDive and starts turned on.</p>
+
+<h2 id="run">Run a macro</h2>
+<ul>
+  <li>Say or type “Run” and its name, such as “Run quick note”.</li>
+  <li>Or open <strong>Settings &gt; Plugins</strong> and choose <strong>Run</strong> beside it.</li>
+</ul>
+<p>Use the exact name. If you are not sure of it, add the word “macro”, as in “run the quick note macro”.</p>
+<p>These come with WormDive. None of them runs by itself, and you can edit or delete them:</p>
+<ul>
+  <li>Clear my desktop</li>
+  <li>Morning catch-up</li>
+  <li>Quick note</li>
+  <li>Summarize this page</li>
+  <li>Find recent downloads</li>
+  <li>Save my work</li>
+</ul>
+
+<h2 id="create">Create a macro</h2>
+<ol>
+  <li>Open <strong>Settings &gt; Plugins</strong> and choose <strong>New macro</strong>.</li>
+  <li>Give it a name.</li>
+  <li>Write the steps, one on each line.</li>
+  <li>Set <strong>Repeat</strong> if it should run more than once, up to 100 times.</li>
+  <li>Choose when to run it, then <strong>Save macro</strong>.</li>
+</ol>
+<figure><a href="../assets/shots/settings-macro.webp"><img src="../assets/shots/settings-macro.webp" width="1300" height="916" loading="lazy" alt="The macro editor with a name, two steps, and a schedule for nine on weekdays"></a></figure>
+<p>To start from something you already did, open <strong>History</strong>, open a task, and choose <strong>Save as macro</strong>. It copies your request, not the clicks, so check the steps before you save.</p>
+
+<h3 id="good-steps">Write good steps</h3>
+<p>WormDive carries out each step as its own request, and nobody may be watching.</p>
+<ul>
+  <li>Name the app, page, or file in every step. Do not write “it” about something in an earlier step.</li>
+  <li>Give each step one result that can be seen.</li>
+  <li>Say what must not happen: “Do not close anything.”</li>
+  <li>Say what to do when something is missing: “If there is no new mail, stop and say so.”</li>
+  <li>Never put passwords or codes in a step.</li>
+</ul>
+
+<h2 id="schedule">Run it at set times</h2>
+<div class="scroll stack"><table>
+  <thead><tr><th>Run it</th><th>What you set</th></tr></thead>
+  <tbody>
+    <tr><td><strong>When I ask</strong></td><td>Nothing. This is the default.</td></tr>
+    <tr><td><strong>Every so often</strong></td><td>Minutes between runs</td></tr>
+    <tr><td><strong>At a set time</strong></td><td>A time and the days of the week</td></tr>
+  </tbody>
+</table></div>
+<ul>
+  <li>WormDive must be running. A time that passes while it is closed or the PC sleeps is missed, not made up later.</li>
+  <li>A scheduled macro waits until you have not used the PC for about 15 seconds and no other task runs. After 10 minutes of waiting, that run is skipped.</li>
+  <li>To end a schedule, edit the macro and choose <strong>When I ask</strong>.</li>
+</ul>
+<aside class="note">
+  <p>A step that sends, buys, or deletes can still ask for your <a href="control.html#approvals">approval</a>. If nobody answers, it counts as declined. Do not schedule such steps.</p>
+</aside>
+
+<h2 id="when-it-stops">When a macro stops</h2>
+<p>If a step does not work, the macro stops there, and the reason is shown under its name. You can also press <strong>Stop</strong> beside it, or <a href="control.html#stop">stop the task</a> as usual. A macro cannot start while another task runs.</p>
+<p>You can keep up to 200 macros, with up to 50 steps each. Steps that are not <a href="asking.html#simple-commands">simple commands</a> use your AI each time they run.</p>
+    </article>
+    <nav class="contents" id="contents" aria-label="On this page"></nav>
+  </main>
+</div>
+<nav class="taskbar" aria-label="Site">
+  <a class="start" href="../"><img src="../assets/icon-64.png" alt="" width="30" height="30"><span>WormDive</span></a>
+  <button type="button" class="menu-button" popovertarget="side">All guides</button>
+  <a class="wide" href="./" aria-current="true">Guides</a>
+  <a class="wide" href="https://github.com/WormDive/WormDive">Source code</a>
+  <a class="get" href="../#download">Download</a>
+</nav>
+</body>
+</html>

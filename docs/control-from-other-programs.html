@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Control from other programs: WormDive guides</title>
+  <meta name="description" content="Lend the mouse and keyboard to another AI app over MCP.">
+  <meta name="author" content="WormDive">
+  <meta name="theme-color" content="#2b2d32">
+  <link rel="canonical" href="https://wormdive.github.io/docs/control-from-other-programs.html">
+  <meta property="og:title" content="Control from other programs: WormDive guides">
+  <meta property="og:description" content="Lend the mouse and keyboard to another AI app over MCP.">
+  <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
+  <meta property="og:url" content="https://wormdive.github.io/docs/control-from-other-programs.html">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="../assets/icon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<div class="guide">
+  <nav class="side" id="side" popover aria-label="Guides">
+    <a class="side-title" href="./">Guides</a>
+    <form class="search" id="search" role="search" hidden onsubmit="return false"><label class="hidden-label" for="find">Search the guides</label><input id="find" type="search" placeholder="Search the guides" autocomplete="off"></form>
+    <p class="search-note" id="search-note" role="status" hidden></p>
+    <ul class="found" id="found" hidden></ul>
+    <div id="pages">
+      <h2>Start</h2>
+      <ul>
+        <li><a href="getting-started.html">Getting started</a></li>
+        <li><a href="connect-ai.html">Connect an AI</a></li>
+        <li><a href="asking.html">What you can say</a></li>
+      </ul>
+      <h2>Everyday use</h2>
+      <ul>
+        <li><a href="control.html">Stay in control</a></li>
+        <li><a href="voice.html">Voice and sound</a></li>
+        <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
+      </ul>
+      <h2>Make it yours</h2>
+      <ul>
+        <li><a href="personality.html">Personality</a></li>
+        <li><a href="memory.html">Memory</a></li>
+        <li><a href="macros.html">Macros</a></li>
+        <li><a href="plugins.html">Use plugins</a></li>
+      </ul>
+      <h2>For developers</h2>
+      <ul>
+        <li><a href="write-a-plugin.html">Write a plugin</a></li>
+        <li><a href="control-from-other-programs.html">Control from other programs</a></li>
+        <li><a href="build-from-source.html">Build from source</a></li>
+      </ul>
+      <h2>Good to know</h2>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="troubleshooting-and-limits.html">Troubleshooting and limits</a></li>
+        <li><a href="licenses.html">Licenses</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="reading" id="text" tabindex="-1">
+    <article>
+<h1>Control WormDive from other programs</h1>
+<p>Another AI program can use WormDive’s tools to see and control your PC. WormDive works as a server for the Model Context Protocol (MCP), which many AI programs support. It asks you before each session.</p>
+<p>The other program brings its own AI. The model you chose in WormDive is not used, and the other program pays for its own model.</p>
+
+<h2 id="setup">Set it up</h2>
+<ol>
+<li>In WormDive, open <strong>Settings &gt; Controls</strong> and choose <strong>Copy MCP settings</strong>.</li>
+<li>Paste it into the MCP settings of the other program. Its own help says where they are.</li>
+<li>Restart the other program if it does not show the new tools.</li>
+<li>Keep WormDive running while you use it.</li>
+</ol>
+<figure><a href="../assets/shots/settings-controls-2.webp"><img src="../assets/shots/settings-controls-2.webp" width="1300" height="916" loading="lazy" alt="The Controls page, scrolled to the button Copy MCP settings"></a></figure>
+<p>What you paste looks like this, with the paths of your own PC:</p>
+<div class="code"><pre><code class="language-json">{
+  "mcpServers": {
+    "wormdive": {
+      "command": "C:\\Users\\you\\Documents\\WormDive\\WormDive.exe",
+      "args": [
+        "C:\\Users\\you\\Documents\\WormDive\\resources\\app\\src\\mcp.cjs"
+      ],
+      "env": {
+        "ELECTRON_RUN_AS_NODE": "1",
+        "WORMDIVE_HOME": "C:\\Users\\you\\AppData\\Local\\WormDive"
+      }
+    }
+  }
+}</code></pre></div>
+<ul>
+<li>If the program already has an <code>mcpServers</code> part, add only the <code>wormdive</code> entry to it.</li>
+<li>If the program uses another format, enter the same command, argument, and two environment variables. Without <code>ELECTRON_RUN_AS_NODE</code>, the command opens the app instead.</li>
+<li>If you move the WormDive folder, copy the settings again.</li>
+</ul>
+
+<h2 id="approval">Approve a session</h2>
+<p>When the other program wants to start, WormDive shows “Another program wants to control your desktop for …” with its task. Choose <strong>Allow</strong> or <strong>Decline</strong>. Without an answer in 55 seconds, it is declined.</p>
+<figure><a href="../assets/shots/hud-mcp.webp"><img src="../assets/shots/hud-mcp.webp" width="1040" height="352" loading="lazy" alt="The bar asks: Another program wants to control your desktop for “Rename the photos from the trip”. The buttons are Decline and Allow"></a></figure>
+<div class="scroll stack"><table>
+<thead><tr><th>Mode</th><th>The question says</th><th>What the program can do</th></tr></thead>
+<tbody>
+<tr><td>Guide</td><td>see your screen</td><td data-label="What the program can do">Look at the screen, read windows, find files by name or content, and draw marks to show you where to click</td></tr>
+<tr><td>Control</td><td>control your desktop</td><td data-label="What the program can do">All of that, plus use the mouse and keyboard, open files and apps, and save new files</td></tr>
+</tbody>
+</table></div>
+<aside class="note"><p>During a session, the other program receives pictures of your screen and text from your windows. It may send them to its own AI company. Close what it should not see before you allow it.</p></aside>
+<p>An approval covers one session. One session runs at a time, and not while WormDive does a task of its own.</p>
+
+<h2 id="during">During a session</h2>
+<ul>
+<li>WormDive still asks before a click or key that sends, buys, deletes, or accepts terms, and before it runs a program file.</li>
+<li>It still pauses when you use the mouse or keyboard.</li>
+<li>What you type or say to WormDive goes to the other program as a new instruction. The program has to read it before it can do anything else.</li>
+<li><strong>Stop</strong> or <strong>Ctrl+Alt+Esc</strong> ends the session at once. It also ends when the other program closes.</li>
+<li>The session is listed in <strong>History</strong>, if you keep a history.</li>
+</ul>
+<p>Your plugins, macros, memory, and personality are not shared with the other program.</p>
+
+<h2 id="tools">The tools</h2>
+<p>There are 27. The program starts with <code>begin_session</code>, works, and ends with <code>finish_session</code>. Tools marked “Control” are refused in Guide mode.</p>
+<div class="scroll stack"><table>
+<thead><tr><th>Tool</th><th>What it does</th><th>Mode</th></tr></thead>
+<tbody>
+<tr><td><code>begin_session</code></td><td>Asks you for permission. Needs a <code>task</code> of up to 1200 characters and a <code>mode</code>: <code>guide</code> or <code>control</code></td><td data-label="Mode">–</td></tr>
+<tr><td><code>get_updates</code></td><td>Reads what you told WormDive during the session</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>finish_session</code></td><td>Ends the session and shows you a <code>summary</code> of up to 2400 characters</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>observe</code></td><td>Takes a picture of the screen. It can wait up to 15 seconds first, or switch to another display</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>read_controls</code></td><td>Reads the active window as text: buttons, fields, page text, and links</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>find_windows</code></td><td>Finds open windows by title or app</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>find_files</code></td><td>Finds files and folders by name or content</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>watch_motion</code></td><td>Returns four moments in one picture, to see movement</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>annotate</code></td><td>Draws a pointer, circle, box, note, or line on the screen for you</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>clear_annotations</code></td><td>Removes those marks</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>say</code></td><td>Shows you a short message</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>confirm</code></td><td>Asks you to approve one important action</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>run_plan</code></td><td>Does up to 20 steps in one call, by the names of apps and controls</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>perform_steps</code></td><td>Does 2 to 6 clicks, texts, keys, or scrolls from one picture</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>focus_window</code></td><td>Brings a window to the front</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>move</code></td><td>Moves the mouse pointer</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>click</code></td><td>Clicks or double-clicks</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>drag</code></td><td>Drags from one place to another</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>scroll</code></td><td>Turns the mouse wheel</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>type_text</code></td><td>Types up to 4000 characters</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>press_keys</code></td><td>Presses a key or up to 5 keys together</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>open_item</code></td><td>Opens a file or folder</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>write_file</code></td><td>Saves text as a new file in Documents, Desktop, or Downloads. It never replaces a file</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>draw</code></td><td>Draws lines with the mouse</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>draw_picture</code></td><td>Draws a whole picture in a paint program</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>react</code></td><td>Watches the screen and reacts at once by set rules, for up to 60 seconds</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>turn_view</code></td><td>Moves the mouse by an amount, for games that turn the camera with it</td><td data-label="Mode">Control</td></tr>
+</tbody>
+</table></div>
+
+<h3 id="for-developers">Notes for developers</h3>
+<ul>
+<li>The server uses standard input and output. It passes each call to the running app.</li>
+<li>Positions go from 0 to 1000 across the screen and from 0 to 1000 down, whatever the size of the picture.</li>
+<li>Tools that use a position or the focused field need the <code>frameId</code> from the last <code>observe</code>. Each input makes it out of date, so observe again before the next one. <code>run_plan</code> needs none.</li>
+<li>Results are one text part with JSON, plus a JPEG image if there is one.</li>
+<li>A call can take up to 125 seconds. <code>draw_picture</code> can take up to 10 minutes. Give your client a limit that is long enough.</li>
+<li>The full input schema of each tool is in <code>tools/list</code>.</li>
+</ul>
+
+<h2 id="problems">If it does not work</h2>
+<div class="scroll stack"><table>
+<thead><tr><th>Message</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>Open the WormDive desktop app first.</td><td>Start WormDive. If it runs, copy the MCP settings again</td></tr>
+<tr><td>Desktop session declined or expired.</td><td>Start again and choose <strong>Allow</strong> within 55 seconds</td></tr>
+<tr><td>WormDive is already handling a session.</td><td>Finish or stop the running task first</td></tr>
+<tr><td>This session permits guidance only.</td><td>Start a new session in Control mode</td></tr>
+<tr><td>The frame is stale. Call observe again.</td><td>The program has to call <code>observe</code> before this action</td></tr>
+</tbody>
+</table></div>
+    </article>
+    <nav class="contents" id="contents" aria-label="On this page"></nav>
+  </main>
+</div>
+<nav class="taskbar" aria-label="Site">
+  <a class="start" href="../"><img src="../assets/icon-64.png" alt="" width="30" height="30"><span>WormDive</span></a>
+  <button type="button" class="menu-button" popovertarget="side">All guides</button>
+  <a class="wide" href="./" aria-current="true">Guides</a>
+  <a class="wide" href="https://github.com/WormDive/WormDive">Source code</a>
+  <a class="get" href="../#download">Download</a>
+</nav>
+</body>
+</html>
