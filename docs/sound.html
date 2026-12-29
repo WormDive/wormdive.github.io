@@ -70,7 +70,7 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Listen, translate, and record</h1>
-<p>WormDive can tell you what was just said on this PC, translate it, and record sound to a file. All three work with any app that plays sound.</p>
+<p>WormDive can tell you what was just said on this PC, translate it, record sound to a file, and save the last moments of your screen as a clip. It works with any app.</p>
 
 <h2 id="what-did-they-say">What did they just say?</h2>
 <p>First let WormDive keep the last half minute of this PC’s sound. It is off until you turn it on:</p>
@@ -121,10 +121,43 @@
 <p>The files are in <strong>WormDive recordings</strong> in your Music folder. Say “open my recordings”, or choose <strong>Open folder</strong> under <strong>Voice</strong>, then <strong>Recording</strong>.</p>
 <ul>
   <li>A recording is an .m4a file of about 60 MB for an hour. It is not encrypted and is not sent to an AI.</li>
-  <li>It has only sound, not the screen.</li>
+  <li>It has only sound. For the screen, see <a href="#clips">clips</a>.</li>
   <li>Stopping a task does not stop a recording.</li>
   <li>Only you can start or stop one. An AI or another program cannot do it through WormDive.</li>
   <li>If WormDive or the PC goes off in between, WormDive finishes the file at its next start.</li>
+</ul>
+
+<h2 id="clips">Clips: save what just happened</h2>
+<p>WormDive can keep the last moments of your screen, with the sound of the PC, so that you can save something after it happened. This is off until you turn it on:</p>
+<ul>
+  <li>Say “keep my last moments”.</li>
+  <li>Or open <strong>Voice</strong>, then <strong>Recording</strong>, and turn on <strong>Keep the last moments of my screen, so that I can save them</strong>.</li>
+</ul>
+<figure><a href="../assets/shots/hud-clip.webp"><img src="../assets/shots/hud-clip.webp" width="1036" height="108" loading="lazy" alt="The bar with a lit button that shows an arrow around a triangle, right of the recording button"></a></figure>
+<p>While it is on, the bar shows this extra button. When something happened that you want to keep, press the button or <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd>, or say it:</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>Say</th><th>What you get</th></tr></thead>
+  <tbody>
+    <tr><td>“Clip that” or “Record that”</td><td>Everything it keeps, which is the last 30 seconds unless you change it</td></tr>
+    <tr><td>“Record the last 15 seconds”</td><td>Only that much</td></tr>
+    <tr><td>“Save the last 20 seconds of audio”</td><td>Only the sound</td></tr>
+    <tr><td>“Clip that without sound”</td><td>Only the picture</td></tr>
+    <tr><td>“Show my clips” or “Play the last clip”</td><td>The folder, or the newest clip</td></tr>
+  </tbody>
+</table></div>
+<p>To keep the last minute or the last 2 minutes instead, choose it under <strong>How much</strong>. There you can also choose 60 pictures per second for games, add your microphone, and pick the screen if you have more than one.</p>
+<p>To stop, right-click the button or say “stop keeping my last moments”. It stays on when you restart WormDive.</p>
+<aside class="note">
+  <p>A clip shows everything that was on that screen, private messages too. Look at it before you share it. If it has other people from a call in it, ask them first.</p>
+</aside>
+<ul>
+  <li>Clips are .mp4 files in <strong>WormDive clips</strong> in your Videos folder. 30 seconds are about 15 to 30 MB.</li>
+  <li>A clip can be up to a second longer than you asked for.</li>
+  <li>The moments stay in memory, where the oldest part is dropped all the time. Only what you save becomes a file. Locking the PC or closing WormDive empties the memory.</li>
+  <li>WormDive’s own windows are not in it. Films from some streaming services are black.</li>
+  <li>Screens with more than 1080 lines are made smaller.</li>
+  <li>Your graphics card makes the video if it can. Otherwise the processor does, which takes more of it.</li>
+  <li>If you only keep the sound with <a href="#what-did-they-say">“listen to this PC”</a>, “save the last 20 seconds of audio” works too, in simpler quality.</li>
 </ul>
     </article>
     <nav class="contents" id="contents" aria-label="On this page"></nav>
