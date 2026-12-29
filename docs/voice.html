@@ -74,6 +74,7 @@
   <li>Say your request. You do not need to say “WormDive”. Your mouse and keyboard stay free.</li>
   <li>Stop talking. The recording ends by itself about a second and a half after your last word, and the request is sent. A fan, typing, or other noise does not keep it going.</li>
 </ol>
+<p>If your request starts with an app or website, as in “Open Notepad and …”, WormDive opens it while you are still speaking. It waits until the end if you hold the keys, if it does not send by itself, or with <a href="control.html#ask-every-time"><strong>Always ask</strong></a>.</p>
 <p>To end the recording sooner, press again. You can also hold the button or the keys while you talk and let go when you are done. That helps when other people are talking near you.</p>
 <ul>
   <li>One recording can be up to 16 seconds. What you said until then is used.</li>
@@ -84,7 +85,7 @@
 <h2 id="hands-free">Hands-free</h2>
 <p>Press the ear in the bar, or <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd>. Then say the name and your request in one go: “WormDive, open Notepad.” You can also say only “WormDive”, wait for “Go ahead”, and then speak within 8 seconds.</p>
 <figure><a href="../assets/shots/hud-listening.webp"><img src="../assets/shots/hud-listening.webp" width="1040" height="212" loading="lazy" alt="The bar with the ear lit, the text Say “WormDive, …”, and the sound bars"></a></figure>
-<p>For simple requests, WormDive often opens the app or website you name while you are still speaking. One spoken request can be up to about 15 seconds. Pause for a moment at the end so WormDive knows you are done.</p>
+<p>WormDive often opens the app or website your request starts with while you are still speaking. One spoken request can be up to about 15 seconds. Pause for a moment at the end so WormDive knows you are done.</p>
 
 <h3 id="when-to-say-the-name">When you need to say the name</h3>
 <div class="scroll stack"><table>
@@ -92,15 +93,17 @@
   <tbody>
     <tr><td>After you press Talk</td><td>No</td></tr>
     <tr><td>The first minute after you turn on hands-free</td><td>No, if you start with an action such as “open” or “find”</td></tr>
-    <tr><td>During a spoken task and for 20 seconds after it</td><td>No. Say a change or what you think of the result. “Hold on”, “continue”, and “stop” work too</td></tr>
-    <tr><td>To answer an approval</td><td>Yes</td></tr>
+    <tr><td>During a spoken task and for 20 seconds after it. With hands-free on, also for a typed task</td><td>No. Say a change or what you think of the result. “Hold on”, “continue”, and “stop” work too</td></tr>
+    <tr><td>To answer <strong>Allow</strong> or <strong>Decline</strong></td><td>Yes, as in “WormDive, yes”</td></tr>
+    <tr><td>To answer a question with several choices during a task</td><td>No. Say the choice, such as “don’t save”</td></tr>
     <tr><td>At any other time</td><td>Yes</td></tr>
   </tbody>
 </table></div>
 <p>Speech that is not meant for WormDive is ignored. If it hears something like a request without the name, the bar shows “Start with “WormDive””. It also does that when you say something just after a task that it does not take as a change.</p>
 
 <h3 id="follow-ups">Listening for changes</h3>
-<p>After a spoken request the microphone stays on for changes, also when hands-free is off. It closes about 20 seconds after the task ends, and the bar counts down: “Say a change (18 s)”.</p>
+<p>After a spoken request the microphone stays on for changes, also when hands-free is off. While the task runs, nothing counts down and the bar shows “Say a change any time”. The countdown starts when the task ends: “Say a change (18 s)”. After about 20 seconds the microphone closes.</p>
+<p>If you think of something later, press Talk and say the change. WormDive <a href="asking.html#change-later">still knows what the last task was</a>. For a typed task without hands-free the microphone stays off, so press Talk or type.</p>
 <p>You do not have to say exactly what to change. “You can do better”, “needs a touch-up”, “too formal”, “wrong tab”, or “a bit louder” is enough. WormDive looks at what it did and improves it.</p>
 <p>Thanks, praise, and talk about other things are left out, but it can mistake a short remark to someone else for a request, and then the AI receives that sentence. To close the microphone at once, press the crossed-out microphone in the bar. To never listen after a task, turn this off with <strong>Listen for changes during a spoken task and for 20 seconds after</strong>.</p>
 

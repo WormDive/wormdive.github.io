@@ -104,11 +104,13 @@
     <tr><td>Save</td><td>“Save it as notes.txt”</td></tr>
     <tr><td>Manage windows</td><td>“Close Notepad”, “Minimize this”, “Move Notepad to the left screen”, “Show desktop”</td></tr>
     <tr><td>Control sound and music</td><td>“Set the volume to 40”, “Mute the sound”, “Pause the music”, “Next song”</td></tr>
-    <tr><td>Use tabs</td><td>“New tab”, “Next tab”, “Close this tab”</td></tr>
+    <tr><td>Use tabs</td><td>“New tab”, “Next tab”, “Close this tab”, “Go to the YouTube tab”, “Close the YouTube tab”</td></tr>
   </tbody>
 </table></div>
+<p>To use a tab by its name, have its browser window in front. If several tabs fit the name, the AI sorts it out.</p>
 <p>You can join up to eight of them, as in “Open Notepad and type hello”. If WormDive cannot finish one by itself, it hands the task to the AI. Anything that needs judgment also goes to the AI, such as “write a poem”.</p>
-<p>To send these commands to the AI too, turn off <strong>Do simple commands on this PC without using the AI</strong> in <strong>Settings &gt; AI</strong>.</p>
+<p>When a longer request starts with an app or website, as in “Open Notepad and write a poem”, WormDive opens it while the AI is still thinking about the rest. It does not do this with <a href="control.html#ask-every-time"><strong>Always ask</strong></a>.</p>
+<p>To send these commands to the AI too, and open nothing ahead of it, turn off <strong>Do simple commands on this PC without using the AI</strong> in <strong>Settings &gt; AI</strong>.</p>
 
 <h2 id="open-or-switch">Open, open another, or switch</h2>
 <ul>
@@ -116,6 +118,15 @@
   <li><strong>“Open another Notepad”</strong> always asks for a new one.</li>
   <li><strong>“Switch to Notepad”</strong> uses the one you have open.</li>
 </ul>
+
+<h2 id="highlights">Show or find something on a page</h2>
+<p>Ask WormDive to show, find, or explain something in the window in front, such as “Show me where the return policy is” or “Which button saves this?” It marks words like a highlighter pen and draws a box around a button or field. A mark can have a short note.</p>
+<ul>
+  <li>The marks move with the page when you scroll. They hide while another window is in front.</li>
+  <li>They go about 45 seconds after the task ends, or when a new task starts or you stop the task.</li>
+  <li>They only lie on top of your screen. Nothing in the page or app changes.</li>
+</ul>
+<p>This works in Guide and in Control. In Control, WormDive can also scroll to the place. It needs a page or app that reports its words or buttons to Windows. Where it does not, an AI that can see the screen can draw marks by position. Those do not move with the page and stay until you clear them or a new task starts.</p>
 
 <h2 id="files">Files</h2>
 <p>WormDive can find files by name, by the text in them, or by when they changed. It can write new text files to Documents, Desktop, or Downloads. When it writes a file directly, it never replaces an existing one: it adds a number to the name.</p>
@@ -129,16 +140,18 @@
 <p>Say “undo that” right after a picture to take all of it back, as far as the paint program remembers. “Step back” takes back one step.</p>
 
 <h2 id="unsaved-changes">Close an app with unsaved changes</h2>
-<p>If the app asks about unsaved changes, WormDive asks you. Answer “save it” or “don’t save”. You can also say it right away, as in “Close Paint without saving” or “Close Paint and save it”.</p>
+<p>If the app asks about unsaved changes, WormDive asks you on a card with the buttons <strong>Save</strong>, <strong>Don’t save</strong>, and <strong>Cancel</strong>. Press one or <a href="control.html#answer">say it</a>. <strong>Cancel</strong> leaves the app open. You can also say it right away, as in “Close Paint without saving” or “Close Paint and save it”.</p>
 
 <h2 id="change-a-task">Change a task while it runs</h2>
-<p>Type in the bar, or speak:</p>
+<p>You can do this at any time while the task runs. Type in the bar, or speak:</p>
 <ul>
   <li><strong>“Also open the calculator”</strong> adds to the task.</li>
   <li><strong>“Actually, make it blue”</strong> changes it.</li>
   <li><strong>“Slow down”</strong> or <strong>“Faster”</strong> changes the speed of the mouse and typing. The new speed stays for later tasks.</li>
   <li><strong>“Say that again”</strong> repeats the last reply aloud.</li>
 </ul>
+<h3 id="change-later">Change it later</h3>
+<p>When the task is over, press Talk or type and say only the change, such as “make it bigger”. WormDive still knows what the last task was, what it did last, and which window it used, however long ago it ended. It forgets this when you quit WormDive.</p>
 <p>For “hold on”, “continue”, and “stop”, see <a href="control.html">Stay in control</a>. For when you need to say the name first, see <a href="voice.html#when-to-say-the-name">Voice and sound</a>.</p>
     </article>
     <nav class="contents" id="contents" aria-label="On this page"></nav>

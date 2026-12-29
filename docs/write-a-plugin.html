@@ -330,7 +330,7 @@ readline.createInterface({ input: process.stdin }).on('line', (line) =&gt; {
 <tr><td>Description</td><td>The first 2000 characters reach the AI</td></tr>
 <tr><td>Number of tools</td><td>The first 100 of each server</td></tr>
 <tr><td>Input schema</td><td>A tool with a schema over 30,000 characters is left out</td></tr>
-<tr><td><code>readOnlyHint</code></td><td>With <code>true</code>, the tool runs without a question and also works in Guide mode. Set it only for tools that change nothing. Without it, WormDive asks once per task</td></tr>
+<tr><td><code>readOnlyHint</code></td><td>With <code>true</code>, the tool runs without a question and also works in Guide mode. Set it only for tools that change nothing. Without it, WormDive asks once per task, unless the user chose <strong>Full access</strong></td></tr>
 <tr><td>Text results</td><td>The first 50,000 characters reach the AI</td></tr>
 <tr><td>Image results</td><td>PNG, JPEG, WebP, or GIF. The AI gets the first one. The image data can be up to 5 MB</td></tr>
 <tr><td>Errors</td><td>Return <code>isError: true</code> with a text that says what to do. The AI reads it and can try again</td></tr>

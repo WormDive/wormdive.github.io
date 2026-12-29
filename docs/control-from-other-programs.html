@@ -113,7 +113,7 @@
 
 <h2 id="during">During a session</h2>
 <ul>
-<li>WormDive still asks before a click or key that sends, buys, deletes, or accepts terms, and before it runs a program file.</li>
+<li>WormDive still asks before a click or key that sends, buys, deletes, or accepts terms, and before it runs a program file. Another program never gets <strong>Full access</strong>, also when you chose it for WormDive. If you chose <a href="control.html#ask-every-time"><strong>Always ask</strong></a>, that applies here too.</li>
 <li>It still pauses when you use the mouse or keyboard.</li>
 <li>What you type or say to WormDive goes to the other program as a new instruction. The program has to read it before it can do anything else.</li>
 <li><strong>Stop</strong> or <strong>Ctrl+Alt+Esc</strong> ends the session at once. It also ends when the other program closes.</li>
@@ -122,7 +122,7 @@
 <p>Your plugins, macros, memory, and personality are not shared with the other program.</p>
 
 <h2 id="tools">The tools</h2>
-<p>There are 27. The program starts with <code>begin_session</code>, works, and ends with <code>finish_session</code>. Tools marked “Control” are refused in Guide mode.</p>
+<p>There are 28. The program starts with <code>begin_session</code>, works, and ends with <code>finish_session</code>. Tools marked “Control” are refused in Guide mode.</p>
 <div class="scroll stack"><table>
 <thead><tr><th>Tool</th><th>What it does</th><th>Mode</th></tr></thead>
 <tbody>
@@ -134,10 +134,11 @@
 <tr><td><code>find_windows</code></td><td>Finds open windows by title or app</td><td data-label="Mode">Both</td></tr>
 <tr><td><code>find_files</code></td><td>Finds files and folders by name or content</td><td data-label="Mode">Both</td></tr>
 <tr><td><code>watch_motion</code></td><td>Returns four moments in one picture, to see movement</td><td data-label="Mode">Both</td></tr>
-<tr><td><code>annotate</code></td><td>Draws a pointer, circle, box, note, or line on the screen for you</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>highlight</code></td><td>Marks up to 8 words or controls in the active window by name, and keeps the marks on them while the page moves</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>annotate</code></td><td>Draws a pointer, circle, box, marker area, note, or line on the screen for you, by position</td><td data-label="Mode">Both</td></tr>
 <tr><td><code>clear_annotations</code></td><td>Removes those marks</td><td data-label="Mode">Both</td></tr>
 <tr><td><code>say</code></td><td>Shows you a short message</td><td data-label="Mode">Both</td></tr>
-<tr><td><code>confirm</code></td><td>Asks you to approve one important action</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>confirm</code></td><td>Asks you to approve one important action, or to pick one of 2 to 4 answers</td><td data-label="Mode">Both</td></tr>
 <tr><td><code>run_plan</code></td><td>Does up to 20 steps in one call, by the names of apps and controls</td><td data-label="Mode">Control</td></tr>
 <tr><td><code>perform_steps</code></td><td>Does 2 to 6 clicks, texts, keys, or scrolls from one picture</td><td data-label="Mode">Control</td></tr>
 <tr><td><code>focus_window</code></td><td>Brings a window to the front</td><td data-label="Mode">Control</td></tr>

@@ -66,7 +66,7 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Stay in control</h1>
-<p>You can use the PC while WormDive works, pause it, or stop it at any time. It asks before steps that look risky, and a glow shows when it can see the screen.</p>
+<p>You can use the PC while WormDive works, pause it, or stop it at any time. It asks before steps that look risky, unless you turn that off, and a glow shows when it can see the screen.</p>
 
 <h2 id="stop">Stop a task</h2>
 <div class="scroll stack"><table>
@@ -100,7 +100,7 @@
 </ul>
 
 <h2 id="approvals">Approvals</h2>
-<p>WormDive asks before it presses something that looks like it will:</p>
+<p>Unless you <a href="#ask-every-time">choose otherwise</a>, WormDive asks before it presses something that looks like it will:</p>
 <ul>
   <li>send or publish</li>
   <li>pay or order</li>
@@ -108,14 +108,40 @@
   <li>change an account or accept terms</li>
 </ul>
 <p>It also asks before it runs a program or script file it found, and before a plugin tool that can change something runs in a task. The AI is told to ask before other steps that cannot be undone.</p>
-<figure><a href="../assets/shots/hud-ask.webp"><img src="../assets/shots/hud-ask.webp" width="1040" height="352" loading="lazy" alt="The bar asks: This will press “Send”, which may send or publish. Allow it? The buttons are Decline and Allow"></a></figure>
-<p>Choose <strong>Allow</strong> or <strong>Decline</strong> in the bar. While hands-free is listening you can also say “WormDive, yes” or “WormDive, no”. The name is needed, so nobody else in the room approves something by chance. If you do not answer within 55 seconds, it counts as declined.</p>
 <aside class="note">
   <p>This check can miss things. It depends on what an app reports about its buttons and looks for English words such as “Send” or “Delete”. Watch sensitive tasks yourself.</p>
 </aside>
 
-<h3 id="ask-every-time">Ask every time</h3>
-<p>Turn on <strong>Ask me before every click, drag, scroll, or key press</strong> in <strong>Settings &gt; Controls</strong>. WormDive then also asks before it types, and before it saves or opens a file. When it plans several steps together, it asks once for the whole plan.</p>
+<h3 id="answer">Answer a question</h3>
+<p>The question appears on a small card next to the button it is about, and that button is highlighted. A question that is not about one place on the screen, such as running a plugin tool, appears in the bar.</p>
+<ul>
+  <li>Most questions have the buttons <strong>Allow</strong> and <strong>Decline</strong>.</li>
+  <li>Some have several answers. If an app has unsaved changes when WormDive closes it, you can choose <strong>Save</strong>, <strong>Don’t save</strong>, or <strong>Cancel</strong>.</li>
+</ul>
+<p>You can also answer by voice:</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>Question</th><th>While WormDive is listening</th><th>After you press Talk</th></tr></thead>
+  <tbody>
+    <tr><td>Allow or Decline</td><td>“WormDive, yes” or “WormDive, no”</td><td data-label="After you press Talk">“Yes” or “no”</td></tr>
+    <tr><td>Several answers</td><td>The answer itself, such as “don’t save”</td><td data-label="After you press Talk">The same</td></tr>
+  </tbody>
+</table></div>
+<p>Allow and Decline need the name, so nobody else in the room approves something by chance. If you do not answer within 55 seconds, WormDive does not go ahead.</p>
+
+<h3 id="ask-every-time">Choose how much it asks</h3>
+<p>Open <strong>Settings &gt; Controls</strong>, find <strong>What WormDive may do on its own</strong>, choose one, and then choose <strong>Save</strong>.</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>Choice</th><th>What happens</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Full access</strong></td><td>WormDive does what you ask without stopping for approval, also when it sends, pays, or deletes. It also runs program files and plugin tools without asking.</td></tr>
+    <tr><td><strong>Ask when it matters</strong></td><td>WormDive asks before the steps listed above. This is the default.</td></tr>
+    <tr><td><strong>Always ask</strong></td><td>WormDive asks before each app or site it opens and each click, drag, scroll, text, and key press. It also asks before it saves or opens a file. A whole drawing is one question. Looking at the screen and moving the pointer need no answer.</td></tr>
+  </tbody>
+</table></div>
+<aside class="note">
+  <p>With <strong>Full access</strong>, a mistake by the AI can send a message, spend money, or delete files before you notice. Often this cannot be undone. Choose it only if you accept that, and stay near the PC to <a href="#stop">stop it</a>.</p>
+</aside>
+<p>With Full access, WormDive still asks before it throws away unsaved work, unless you said so in your request, as in “Close Paint without saving”. The AI can also still ask you to pick one of several answers. Other programs that use WormDive never get full access: for them it works like <strong>Ask when it matters</strong>.</p>
 
 <h2 id="glow">The glow on your screen</h2>
 
@@ -134,7 +160,7 @@
 <p><strong>Speed</strong> in <strong>Settings &gt; Controls</strong> sets how fast WormDive moves the mouse and types: <strong>Careful</strong>, <strong>Balanced</strong> (the default), or <strong>Fast</strong>. It does not change how long the AI thinks.</p>
 
 <h2 id="other-programs">Other AI programs</h2>
-<p>Another AI program can use WormDive if you give it the MCP settings. WormDive asks you before each such session. If you do not answer within 55 seconds, the session is declined.</p>
+<p>Another AI program can use WormDive if you give it the MCP settings. WormDive asks you before each such session, also with <strong>Full access</strong>. If you do not answer within 55 seconds, the session is declined.</p>
     </article>
     <nav class="contents" id="contents" aria-label="On this page"></nav>
   </main>
