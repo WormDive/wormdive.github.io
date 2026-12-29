@@ -93,22 +93,24 @@
   <tbody>
     <tr><td>After you press Talk</td><td>No</td></tr>
     <tr><td>The first minute after you turn on hands-free</td><td>No, if you start with an action such as “open” or “find”</td></tr>
-    <tr><td>During a spoken task and for 20 seconds after it. With hands-free on, also for a typed task</td><td>No. Say a change or what you think of the result. “Hold on”, “continue”, and “stop” work too</td></tr>
-    <tr><td>To answer <strong>Allow</strong> or <strong>Decline</strong></td><td>Yes, as in “WormDive, yes”</td></tr>
+    <tr><td>During a spoken task and for 20 seconds after it. With hands-free on, also for a typed task, and for a minute after it</td><td>No. Say a change, correct it, or say what you think of the result. “Hold on”, “continue”, and “stop” work too</td></tr>
+    <tr><td>To answer <strong>Allow</strong> or <strong>Decline</strong></td><td>Yes, as in “WormDive, yes”. With the <a href="#activation-term">activation term</a> off, “yes” is enough</td></tr>
     <tr><td>To answer a question with several choices during a task</td><td>No. Say the choice, such as “don’t save”</td></tr>
-    <tr><td>At any other time</td><td>Yes</td></tr>
+    <tr><td>At any other time</td><td>Yes, unless you turned the <a href="#activation-term">activation term</a> off</td></tr>
   </tbody>
 </table></div>
-<p>Speech that is not meant for WormDive is ignored. If it hears something like a request without the name, the bar shows “Start with “WormDive””. It also does that when you say something just after a task that it does not take as a change.</p>
+<p>At any other time, speech without the name is ignored and stays on this PC. If it hears something like a request without the name, the bar shows “Start with “WormDive””.</p>
 
 <h3 id="follow-ups">Listening for changes</h3>
 <p>After a spoken request the microphone stays on for changes, also when hands-free is off. While the task runs, nothing counts down and the bar shows “Say a change any time”. The countdown starts when the task ends: “Say a change (18 s)”. After about 20 seconds the microphone closes.</p>
 <p>If you think of something later, press Talk and say the change. WormDive <a href="asking.html#change-later">still knows what the last task was</a>. For a typed task without hands-free the microphone stays off, so press Talk or type.</p>
 <p>You do not have to say exactly what to change. “You can do better”, “needs a touch-up”, “too formal”, “wrong tab”, or “a bit louder” is enough. WormDive looks at what it did and improves it.</p>
-<p>Thanks, praise, and talk about other things are left out, but it can mistake a short remark to someone else for a request, and then the AI receives that sentence. To close the microphone at once, press the crossed-out microphone in the bar. To never listen after a task, turn this off with <strong>Listen for changes during a spoken task and for 20 seconds after</strong>.</p>
+<p>If it got something wrong, just say so: “No, I meant the other Sam”, “that’s not him”, or “I said John, not Josh”. This works while it is busy, while it talks, and after “hold on”.</p>
+<p>Thanks, praise, and talk about the weather or your plans are left out. When the words alone do not tell whether they were meant for WormDive, the AI receives that sentence and decides. If it was for someone else, nothing happens. To close the microphone at once, press the crossed-out microphone in the bar. To never listen after a task, turn this off with <strong>Listen for changes during a spoken task and shortly after</strong>.</p>
 
 <h3 id="activation-term">Activation term</h3>
-<p>Change the name under <strong>Activation term for hands-free</strong>. It needs at least 3 letters and can have up to 40 characters. To start listening with WormDive, choose <strong>Turn on hands-free when WormDive starts</strong>.</p>
+<p>You do not have to use one. Turn off <strong>Hands-free requests start with the activation term</strong> under <strong>Settings &gt; Voice and audio</strong>, turn on hands-free, and just talk. The AI you chose then receives what is said near the microphone, also when it was meant for someone else, and decides what is for it. “Yes” is then enough to allow a step. If others are in the room, keep the term on or use Talk.</p>
+<p>Change the name under <strong>Activation term</strong>. It needs at least 3 letters and can have up to 40 characters. To start listening with WormDive, choose <strong>Turn on hands-free when WormDive starts</strong>.</p>
 
 <h2 id="reply-voice">Reply voice</h2>
 <p>WormDive reads replies aloud when you asked by voice. For typed requests, turn on <strong>Read replies aloud when I type too</strong>. Choose one of ten voices under <strong>Voice</strong>, and press <strong>Play a sample</strong> to hear it. The default is Bella. The voices run on this PC and are free.</p>
