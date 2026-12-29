@@ -92,15 +92,17 @@
   <tbody>
     <tr><td>After you press Talk</td><td>No</td></tr>
     <tr><td>The first minute after you turn on hands-free</td><td>No, if you start with an action such as “open” or “find”</td></tr>
-    <tr><td>During a spoken task and for 20 seconds after it</td><td>No, for changes that start with an action, and for “hold on”, “continue”, or “stop”</td></tr>
+    <tr><td>During a spoken task and for 20 seconds after it</td><td>No. Say a change or what you think of the result. “Hold on”, “continue”, and “stop” work too</td></tr>
     <tr><td>To answer an approval</td><td>Yes</td></tr>
     <tr><td>At any other time</td><td>Yes</td></tr>
   </tbody>
 </table></div>
-<p>Speech that is not meant for WormDive is ignored. If it hears something like a request without the name, the bar shows “Start with “WormDive””.</p>
+<p>Speech that is not meant for WormDive is ignored. If it hears something like a request without the name, the bar shows “Start with “WormDive””. It also does that when you say something just after a task that it does not take as a change.</p>
 
 <h3 id="follow-ups">Listening for changes</h3>
-<p>After a spoken request the microphone stays on for changes, also when hands-free is off. It closes about 20 seconds after the task ends. Turn this off with <strong>Listen for changes during a spoken task and for 20 seconds after</strong>.</p>
+<p>After a spoken request the microphone stays on for changes, also when hands-free is off. It closes about 20 seconds after the task ends, and the bar counts down: “Say a change (18 s)”.</p>
+<p>You do not have to say exactly what to change. “You can do better”, “needs a touch-up”, “too formal”, “wrong tab”, or “a bit louder” is enough. WormDive looks at what it did and improves it.</p>
+<p>Thanks, praise, and talk about other things are left out, but it can mistake a short remark to someone else for a request, and then the AI receives that sentence. To close the microphone at once, press the crossed-out microphone in the bar. To never listen after a task, turn this off with <strong>Listen for changes during a spoken task and for 20 seconds after</strong>.</p>
 
 <h3 id="activation-term">Activation term</h3>
 <p>Change the name under <strong>Activation term for hands-free</strong>. It needs at least 3 letters and can have up to 40 characters. To start listening with WormDive, choose <strong>Turn on hands-free when WormDive starts</strong>.</p>
