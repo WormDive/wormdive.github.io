@@ -86,7 +86,7 @@
   <li>If a notification appears, click it and follow <a href="voice.html#sound-notifications">what it says</a>.</li>
 </ol>
 <h3 id="ignores-me">It hears me but does nothing</h3>
-<p>If the bar shows “Start with “WormDive””, say the name first. Hands-free also ignores you while WormDive is speaking. See <a href="voice.html#when-to-say-the-name">When you need to say the name</a>.</p>
+<p>If the bar shows “Start with “WormDive””, say the name first. See <a href="voice.html#when-to-say-the-name">When you need to say the name</a>.</p>
 <h3 id="keeps-recording">Talk keeps recording after I stop</h3>
 <p>Noise in the room can sound like speech. Press Talk again to end it, or hold it while you talk.</p>
 <h3 id="no-replies">Replies are not read aloud</h3>
@@ -113,6 +113,11 @@
 <h3 id="wrong-button">It cannot find a button, or picks the wrong one</h3>
 <p>Say the words that are on the button, and name the app. If the button has no text, choose a model that can see the screen.</p>
 
+<h2 id="errors">See what went wrong</h2>
+<p><strong>Settings &gt; Developer</strong> lists errors with their date and time, newest first. Under <strong>Show</strong>, choose <strong>App</strong> for WormDive itself or <strong>Plugins</strong>.</p>
+<figure><a href="../assets/shots/settings-developer.webp"><img src="../assets/shots/settings-developer.webp" width="1300" height="916" loading="lazy" alt="The Developer page with a list of errors, each with its date and time"></a></figure>
+<p><strong>Copy</strong> puts the list on the clipboard, for example for a <a href="https://github.com/WormDive/WormDive/issues">bug report</a>. WormDive leaves out keys and passwords that it recognizes, but the list can name your files and apps. Read it before you share it.</p>
+
 <h2 id="limits">What WormDive cannot do</h2>
 <ul>
   <li>Windows blocks it from programs that run as administrator, and from sign-in and permission screens. Do those steps yourself.</li>
@@ -129,6 +134,7 @@
   <thead><tr><th>What</th><th>File or folder</th></tr></thead>
   <tbody>
     <tr><td><a href="shortcuts-and-bar.html#history">History</a></td><td><code>history.jsonl</code></td></tr>
+    <tr><td><a href="#errors">Errors</a></td><td><code>problems.jsonl</code></td></tr>
     <tr><td><a href="memory.html">Memory</a></td><td><code>memory.json</code></td></tr>
     <tr><td><a href="personality.html">Personality</a></td><td><code>WORMDIVE.md</code></td></tr>
     <tr><td><a href="macros.html">Macros</a></td><td><code>macros.json</code></td></tr>

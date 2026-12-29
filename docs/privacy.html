@@ -104,7 +104,7 @@
 <tr><td>Services of your plugins</td><td>During AI tasks, if you allowed a plugin that uses one</td><td data-label="What it sends">What the AI asks the plugin to do</td></tr>
 </tbody>
 </table></div>
-<p>As with any internet connection, each of these can see your internet address. Websites and web searches that a task opens go through your own browser. Searches there use Google unless the task names another site. A plugin that runs its own program can connect to anything.</p>
+<p>As with any internet connection, each of these can see your internet address. Websites and web searches that a task opens go through your own browser. Searches use the search engine that is chosen in that browser, unless you name another one. If WormDive cannot tell your browser to search, it opens Google there. A plugin that runs its own program can connect to anything.</p>
 <p>If you let <a href="control-from-other-programs.html#approval">another AI program</a> use WormDive, that program receives the screen instead of the AI you chose here.</p>
 
 <h2 id="data-folder">The data folder</h2>
@@ -115,6 +115,7 @@
 <tbody>
 <tr><td><code>preferences.json</code></td><td>Your settings and AI accounts. API keys in it are encrypted</td></tr>
 <tr><td><code>history.jsonl</code></td><td>Your finished tasks. See <a href="#history">History</a></td></tr>
+<tr><td><code>problems.jsonl</code></td><td>The last 600 errors and plugin messages, as listed in <a href="troubleshooting-and-limits.html#errors">Settings &gt; Developer</a>. They can name files and apps</td></tr>
 <tr><td><code>memory.json</code></td><td>What WormDive remembers</td></tr>
 <tr><td><code>WORMDIVE.md</code></td><td>What to call you, how to talk, and your standing wishes</td></tr>
 <tr><td><code>meetings</code></td><td>Two files for each meeting: <code>.md</code> to read, and <code>.jsonl</code> that WormDive uses</td></tr>
@@ -149,6 +150,7 @@
 <tr><td>Personality</td><td>Empty the text under <strong>Settings &gt; Personality</strong> and choose <strong>Save</strong></td></tr>
 <tr><td>A meeting</td><td>Open it under <strong>Past meetings</strong> in the meeting window and delete it</td></tr>
 <tr><td>An API key</td><td>Tick <strong>Remove saved key</strong> under <strong>Settings &gt; AI</strong> and choose <strong>Save</strong>. To make the key useless everywhere, also cancel it on the company’s website</td></tr>
+<tr><td>The error lists</td><td><strong>Settings &gt; Developer</strong>, then <strong>Clear</strong>, once for the app and once for plugins</td></tr>
 <tr><td>A plugin</td><td><strong>Settings &gt; Plugins</strong>, then <strong>Remove</strong></td></tr>
 </tbody>
 </table></div>
