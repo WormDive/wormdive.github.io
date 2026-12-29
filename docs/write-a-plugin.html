@@ -83,7 +83,7 @@
   ]
 }</code></pre></div>
 <ol start="3">
-<li>In WormDive, open <strong>Settings &gt; Plugins</strong>, choose <strong>Add plugin</strong>, and pick the <code>plugin.json</code>.</li>
+<li>Open <strong>Plugins</strong> in the WormDive window, choose <strong>Add plugin</strong>, and pick the <code>plugin.json</code>.</li>
 <li>Read <strong>What it can do</strong>, then choose <strong>Allow and turn on</strong>.</li>
 <li>Say or type “run blank page”.</li>
 </ol>
@@ -259,7 +259,7 @@
 }</code></pre></div>
 <p><code>server.cjs</code>:</p>
 <div class="code"><pre><code class="language-js">// WormDive sends one JSON message per line and reads the answers the same way.
-// Use console.error for your own messages. They appear in Settings &gt; Developer, under Plugins.
+// Use console.error for your own messages. They appear under About, when Show is set to Plugins.
 // Anything else on standard output breaks the conversation.
 const fs = require('node:fs');
 const path = require('node:path');
@@ -393,7 +393,7 @@ readline.createInterface({ input: process.stdin }).on('line', (line) =&gt; {
 <p>Adding a plugin with the same <code>id</code> replaces the whole folder, with everything in it.</p>
 
 <h2 id="test">Test it</h2>
-<p>Keep <strong>Settings &gt; Developer</strong> open with <strong>Plugins</strong> chosen. It shows why a plugin fails, and everything your program writes with <code>console.error</code>.</p>
+<p>Keep <strong>About</strong> open with <strong>Plugins</strong> chosen. It shows why a plugin fails, and everything your program writes with <code>console.error</code>.</p>
 <ol>
 <li>Add it. A mistake in <code>plugin.json</code> is reported with the name of the field.</li>
 <li>For a server, run its command in a terminal in the plugin folder. It should wait quietly without an error. Press Ctrl+C to end it.</li>
