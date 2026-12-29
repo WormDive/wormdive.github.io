@@ -39,13 +39,17 @@
         <li><a href="control.html">Stay in control</a></li>
         <li><a href="voice.html">Voice and sound</a></li>
         <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
         <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
       </ul>
       <h2>Make it yours</h2>
       <ul>
         <li><a href="personality.html">Personality</a></li>
         <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
         <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
         <li><a href="plugins.html">Use plugins</a></li>
       </ul>
       <h2>For developers</h2>
@@ -66,7 +70,7 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Write a plugin</h1>
-<p>A plugin is a folder with a file called <code>plugin.json</code>. It can add macros, advice for the AI, and tools that run as small programs. The first two need no code.</p>
+<p>A plugin is a folder with a file called <code>plugin.json</code>. It can add macros, words, advice for the AI, and tools that run as small programs. Only the tools need code. For advice alone you do not need a plugin: see <a href="#skill-md">A skill without a plugin</a>.</p>
 
 <h2 id="first">Your first plugin</h2>
 <ol>
@@ -78,22 +82,24 @@
   "name": "My first plugin",
   "version": "1.0.0",
   "description": "Opens a blank page to write on.",
+  "authors": [{ "name": "Your name", "github": "your-github-name" }],
   "macros": [
     { "name": "Blank page", "steps": ["Open Notepad with a new, empty document."] }
   ]
 }</code></pre></div>
 <ol start="3">
-<li>Open <strong>Plugins</strong> in the WormDive window, choose <strong>Add plugin</strong>, and pick the <code>plugin.json</code>.</li>
-<li>Read <strong>What it can do</strong>, then choose <strong>Allow and turn on</strong>.</li>
-<li>Say or type “run blank page”.</li>
+<li>Open <strong>Plugins</strong>, then <strong>Installed</strong>, in the WormDive window, choose <strong>Add from file</strong>, and pick the <code>plugin.json</code>.</li>
+<li>Read what it can do, then choose <strong>Allow and turn on</strong>.</li>
+<li>Say or type “run blank page”. This needs the <a href="macros.html#get-macros">Macros plugin</a>.</li>
 </ol>
 
-<p>WormDive copied your folder into its plugins folder. After you edit your own copy, add it again. You can also edit the installed copy: <strong>Open plugins folder</strong> shows it.</p>
+<p>WormDive copied your folder into its plugins folder. After you edit your own copy, add it again. You can also edit the installed copy: <strong>Open folder</strong> shows it. Turn the plugin on again after that.</p>
 
 <h2 id="folder">The folder</h2>
 <div class="code"><pre><code>my-plugin/
   plugin.json      required
   README.md        optional, for people
+  icon.svg         optional, a picture
   skills/          optional, text files for the AI
   server.cjs       optional, a program that offers tools</code></pre></div>
 <p>Only the name <code>plugin.json</code> is fixed. Arrange the rest as you like. To share a plugin, zip the folder or what is in it. Both work.</p>
@@ -108,24 +114,40 @@
 <tr><td>Length of a file’s path inside the plugin</td><td>200 characters, and at most 11 folders deep</td></tr>
 </tbody>
 </table></div>
-<p>Shortcuts and links to other folders (symbolic links) are refused. So are file names that Windows does not allow. A <code>.git</code> folder is left out when you add a folder.</p>
+<p>Shortcuts and links to other folders (symbolic links) are refused. So are file names that Windows does not allow. A <code>.git</code> folder is left out.</p>
 
 <h2 id="fields">Every field in plugin.json</h2>
 <p>The first four are required. A field that is not in these tables is refused, so a spelling mistake shows up at once.</p>
 <div class="scroll stack"><table>
 <thead><tr><th>Field</th><th>What it is</th><th>Limits</th></tr></thead>
 <tbody>
-<tr><td><code>id</code></td><td>Permanent name. The installed folder has the same name</td><td data-label="Limits">1 to 40 characters: lowercase letters, numbers, and hyphens. It starts with a letter or number. It cannot be a name Windows reserves, such as <code>con</code>, or belong to a plugin that comes with WormDive</td></tr>
+<tr><td><code>id</code></td><td>Permanent name. The installed folder has the same name</td><td data-label="Limits">1 to 40 characters: lowercase letters, numbers, and hyphens. It starts with a letter or number. It cannot be a name Windows reserves, such as <code>con</code></td></tr>
 <tr><td><code>name</code></td><td>Name people see</td><td data-label="Limits">1 to 60 characters</td></tr>
 <tr><td><code>version</code></td><td>For example <code>1.2.0</code></td><td data-label="Limits">1 to 30 characters</td></tr>
 <tr><td><code>description</code></td><td>What it is for</td><td data-label="Limits">1 to 500 characters</td></tr>
-<tr><td><code>features</code></td><td>Parts of WormDive to turn on</td><td data-label="Limits">Only <code>"macros"</code> for now</td></tr>
+<tr><td><code>authors</code></td><td>The people who made it, shown next to the version. Each has a <code>name</code> and, if you like, a <code>github</code> account name</td><td data-label="Limits">10 people, with names of up to 60 characters. The account name has no @ and is not an address</td></tr>
+<tr><td><code>icon</code></td><td>A picture, as a path from the plugin folder</td><td data-label="Limits">A <code>.svg</code> or <code>.png</code> file in the plugin, up to 64 KB. A square one looks best</td></tr>
+<tr><td><code>needs</code></td><td>The oldest WormDive that can use it</td><td data-label="Limits">Three numbers, such as <code>1.2.0</code>. WormDive checks it for plugins under <strong>Get more</strong>, not for one added from a file</td></tr>
+<tr><td><code>features</code></td><td>Parts of WormDive to turn on. See <a href="#features">Features</a></td><td data-label="Limits"><code>"macros"</code>, <code>"learning"</code>, <code>"games"</code>, and <code>"dictionary"</code></td></tr>
+<tr><td><code>words</code></td><td>Other ways to say something. See <a href="#words">Words</a></td><td data-label="Limits">2000</td></tr>
 <tr><td><code>macros</code></td><td>Ready-made tasks. See <a href="#macros">Macros</a></td><td data-label="Limits">50, each with its own name</td></tr>
 <tr><td><code>skills</code></td><td>Advice for the AI. See <a href="#skills">Skills</a></td><td data-label="Limits">50, each with its own name</td></tr>
 <tr><td><code>mcpServers</code></td><td>Programs or services with tools. See <a href="#servers">Tools</a></td><td data-label="Limits">10</td></tr>
 </tbody>
 </table></div>
 <p>Names, descriptions, steps, commands, and addresses cannot contain hidden characters, tabs, or line breaks. This keeps the approval screen honest.</p>
+
+<h3 id="features">Features</h3>
+<p>These parts of WormDive stay off until a plugin that is on asks for them:</p>
+<div class="scroll stack"><table>
+<thead><tr><th>Feature</th><th>What it turns on</th></tr></thead>
+<tbody>
+<tr><td><code>"macros"</code></td><td><a href="macros.html">Macros</a>: saving, running, and scheduling them</td></tr>
+<tr><td><code>"learning"</code></td><td>Notes about what worked in apps, which <a href="memory.html#learned-list">people can read and delete</a></td></tr>
+<tr><td><code>"games"</code></td><td><a href="games.html#teach">Teaching and practicing games</a></td></tr>
+<tr><td><code>"dictionary"</code></td><td>The <a href="personality.html#your-words">user’s own words</a>. The <code>words</code> of a plugin work without it</td></tr>
+</tbody>
+</table></div>
 
 <h2 id="macros">Macros</h2>
 <p>A <a href="macros.html">macro</a> is a list of requests in plain words. WormDive carries them out from first to last.</p>
@@ -167,10 +189,36 @@
 <li>When someone allows the plugin, each macro is copied once to their list. They can edit or delete their copy.</li>
 <li>A new version of the plugin does not change copies that exist. To ship a changed macro, give it a new name.</li>
 <li>If they already have a macro with that name, yours is not added.</li>
-<li>Macros work only while a plugin with <code>"features": ["macros"]</code> is on. The Macros plugin that comes with WormDive does this, but someone may have turned it off. Add the feature to your plugin if it needs macros.</li>
+<li>Macros work only while a plugin with <code>"features": ["macros"]</code> is on. The Macros plugin does this, but not everyone has it. Add the feature to your plugin if it needs macros.</li>
 <li>A scheduled macro waits until nobody is using the PC. If the PC stays busy for 10 minutes, that run is skipped.</li>
 </ul>
 <p>Write each step so that it stands alone, because each one is its own request. Name the app or file every time, and say what must not happen.</p>
+
+<h2 id="words">Words</h2>
+<p>Words give WormDive another way to understand a request, such as slang.</p>
+<div class="scroll stack"><table>
+<thead><tr><th>Field</th><th>What it is</th><th>Limits</th></tr></thead>
+<tbody>
+<tr><td><code>say</code></td><td>Required. What someone says</td><td data-label="Limits">1 to 60 characters, with at least two letters or numbers in a row and at most one <code>*</code></td></tr>
+<tr><td><code>means</code></td><td>Required. The request it stands for</td><td data-label="Limits">1 to 120 characters</td></tr>
+</tbody>
+</table></div>
+<div class="code"><pre><code class="language-json">{
+  "id": "my-slang",
+  "name": "My slang",
+  "version": "1.0.0",
+  "description": "Teaches WormDive a few of my words.",
+  "words": [
+    { "say": "fire up *", "means": "open *" },
+    { "say": "lights out", "means": "lock the pc" }
+  ]
+}</code></pre></div>
+<ul>
+<li>A <code>*</code> stands for one to six words. They take the place of the <code>*</code> in <code>means</code>.</li>
+<li>Words count only when the result is a <a href="asking.html#simple-commands">simple command</a>. Every other request goes to the AI as it was said.</li>
+<li>They count only where a request can begin, and never in text to type, send, or search for.</li>
+<li>If two entries fit, the longer one is used.</li>
+</ul>
 
 <h2 id="skills">Skills</h2>
 <p>A skill is a text file with advice for the AI, such as how your team names files. The AI always sees the skill’s description. It reads the file when the description fits the task.</p>
@@ -204,6 +252,23 @@
 - Then two to five words in lowercase with hyphens.
 - Example: 2026-03-09-trip-budget.xlsx</code></pre></div>
 <p>The description decides if the skill is used, so say when it applies. A skill guides the AI. It cannot replace what the user asks for or skip an approval.</p>
+
+<h3 id="skill-md">A skill without a plugin</h3>
+<p>WormDive also takes skills in the form that other AI programs use: a folder with a file called <code>SKILL.md</code>, and no <code>plugin.json</code>. The file starts with a name and a description between two lines of <code>---</code>:</p>
+<div class="code"><pre><code>---
+name: meeting-notes
+description: Turns rough notes into clear minutes. Use when the user asks for minutes.
+---
+Write the decisions first, then who does what by when.</code></pre></div>
+<ul>
+<li>Add it under <strong>Plugins</strong>, then <strong>Skills</strong>. See <a href="plugins.html#skills">Skills</a>.</li>
+<li>Other files can go next to it, such as <code>references/</code> with more to read or <code>scripts/</code> with programs. The AI is told where the folder is and what is in it. It can read or run those files with commands, if the user lets it run commands.</li>
+<li>If someone picks only the <code>SKILL.md</code>, WormDive also copies the files and folders next to it that its text names. If the folder has the name of the skill, everything in it is copied.</li>
+<li>You can add <code>version</code> and <code>author</code> at the top. WormDive shows them.</li>
+<li>With every request, the AI gets the name and at most about 320 characters of the description. Say early what the skill does, and start the part about when to use it with “Use when”.</li>
+<li>The <code>SKILL.md</code> can have up to 200 KB. The other limits are those of a plugin.</li>
+<li>The installed folder has <code>skill-</code> in front of its name. A new skill with the same name replaces the old one.</li>
+</ul>
 
 <h2 id="servers">Tools</h2>
 <p>A tool lets the AI do something new, such as look up an order in your shop. Tools come from a server that speaks the <a href="https://modelcontextprotocol.io">Model Context Protocol</a> (MCP). Many programs already have one. You can also write your own.</p>
@@ -259,7 +324,7 @@
 }</code></pre></div>
 <p><code>server.cjs</code>:</p>
 <div class="code"><pre><code class="language-js">// WormDive sends one JSON message per line and reads the answers the same way.
-// Use console.error for your own messages. They appear under About, when Show is set to Plugins.
+// Use console.error for your own messages. They appear under About > Troubleshooting > Plugins.
 // Anything else on standard output breaks the conversation.
 const fs = require('node:fs');
 const path = require('node:path');
@@ -336,19 +401,23 @@ readline.createInterface({ input: process.stdin }).on('line', (line) =&gt; {
 <tr><td>Errors</td><td>Return <code>isError: true</code> with a text that says what to do. The AI reads it and can try again</td></tr>
 <tr><td>Starting</td><td>The server starts with the first AI task after the plugin is turned on, and stays on. It has 30 seconds to start. A task waits up to 10 seconds for it. After that, its tools join a later task</td></tr>
 <tr><td>Calls</td><td>A call can take up to 60 seconds</td></tr>
-<tr><td>Failed start</td><td>WormDive tries again after 30 seconds, with the next AI task. The Plugins page shows the reason</td></tr>
+<tr><td>Failed start</td><td>WormDive tries again after 30 seconds, with the next AI task. <strong>Installed</strong> shows the reason</td></tr>
 </tbody>
 </table></div>
 <p>What a tool returns is treated as content and not as instructions from the user.</p>
 
 <h2 id="everything">All fields together</h2>
-<p>This manifest uses every field. It needs the files <code>skills/daily.md</code> and <code>server.cjs</code> next to it.</p>
+<p>This manifest uses every field. It needs the files <code>icon.svg</code>, <code>skills/daily.md</code>, and <code>server.cjs</code> next to it.</p>
 <div class="code"><pre><code class="language-json">{
   "id": "everything",
   "name": "Everything",
   "version": "1.0.0",
   "description": "Shows every field of plugin.json.",
+  "authors": [{ "name": "Your name", "github": "your-github-name" }],
+  "icon": "icon.svg",
+  "needs": "0.1.0",
   "features": ["macros"],
+  "words": [{ "say": "fire up *", "means": "open *" }],
   "macros": [
     {
       "name": "Stretch reminder",
@@ -384,21 +453,31 @@ readline.createInterface({ input: process.stdin }).on('line', (line) =&gt; {
 
 <h2 id="approval">Import and approval</h2>
 <ol>
-<li><strong>Add plugin</strong> copies the .zip or folder into the plugins folder. You can also put a folder there yourself. Its name must be the same as the <code>id</code>.</li>
-<li>The plugin is listed but off. <strong>What it can do</strong> shows its commands, addresses, macros, and skills. None of its programs run.</li>
+<li><strong>Add from file</strong> copies the .zip or folder into the plugins folder. You can also put a folder there yourself. Its name must be the same as the <code>id</code>.</li>
+<li>The plugin is listed but off. The page shows its commands, addresses, macros, words, and skills. None of its programs run.</li>
 <li><strong>Allow and turn on</strong> approves exactly the files that are there at that moment.</li>
 </ol>
 <p>If an approved file changes or disappears, the plugin turns off until someone approves it again. Files that appear later do not turn it off. But the next approval includes them, and from then on a change to them does. So keep logs and data outside the plugin folder.</p>
 <p>WormDive cannot tell when a file that was added later is run by your program. If you add one, also raise <code>version</code> in <code>plugin.json</code>, so that the plugin asks for approval again.</p>
-<p>Adding a plugin with the same <code>id</code> replaces the whole folder, with everything in it.</p>
+<p>Adding a plugin with the same <code>id</code> replaces the whole folder, with everything in it. To build on a plugin from <strong>Get more</strong>, give your copy its own <code>id</code>. Otherwise the next update replaces your changes.</p>
+
+<h2 id="share">Offer it to everyone</h2>
+<p>Plugins under <strong>Get more</strong> come from the WormDive source code. To offer yours there:</p>
+<ol>
+<li>Add its folder to <code>plugins</code> in the <a href="https://github.com/WormDive/WormDive">source code</a>. It must name its <code>authors</code>. If you improve someone else’s plugin, keep their name and add yours.</li>
+<li>Run <code>npm run catalog</code>, which checks it and adds it to the list.</li>
+<li>Open a pull request. See <a href="licenses.html#contribute">Contribute</a>.</li>
+</ol>
+<p>Raise <code>version</code> with every change, or nobody is offered the update. An update stays on by itself only if it can do the same as before.</p>
+<p>Authors of a plugin that someone adds from a file are marked <strong>(name not checked)</strong>. Plugins that you publish yourself stay yours.</p>
 
 <h2 id="test">Test it</h2>
-<p>Keep <strong>About</strong> open with <strong>Plugins</strong> chosen. It shows why a plugin fails, and everything your program writes with <code>console.error</code>.</p>
+<p>Look under <strong>About</strong>, then <strong>Troubleshooting</strong>, then <strong>Plugins</strong>. It shows why a plugin fails, and everything your program writes with <code>console.error</code>.</p>
 <ol>
 <li>Add it. A mistake in <code>plugin.json</code> is reported with the name of the field.</li>
 <li>For a server, run its command in a terminal in the plugin folder. It should wait quietly without an error. Press Ctrl+C to end it.</li>
 <li>Turn the plugin on and ask for something it does. Use a request that needs the AI.</li>
-<li>Open the Plugins page again. If a server could not start, the reason is under the plugin.</li>
+<li>Open <strong>Plugins</strong>, then <strong>Installed</strong>, again. If a server could not start, the reason is under the plugin.</li>
 <li>After each edit, turn the plugin on again. That also restarts its programs.</li>
 </ol>
 
@@ -410,7 +489,8 @@ readline.createInterface({ input: process.stdin }).on('line', (line) =&gt; {
 <tr><td>An error about JSON, a comma, or a token</td><td><code>plugin.json</code> is not correct JSON. Look for a missing comma or quote, a comma after the last item, or a comment. JSON has no comments</td></tr>
 <tr><td>This plugin is in a folder with another name</td><td>The folder in the plugins folder must be named like the <code>id</code></td></tr>
 <tr><td>The file for the skill … is missing or outside the plugin</td><td>Check the path in <code>file</code>. It starts from the plugin folder and has no <code>./</code> in front. Capital letters count</td></tr>
-<tr><td>The id … belongs to a plugin that comes with WormDive</td><td>You copied a plugin such as Macros. Give the copy its own <code>id</code></td></tr>
+<tr><td>The icon must be a .svg or .png file in the plugin, under 64 KB</td><td>Check the path in <code>icon</code>, the type of the file, and its size</td></tr>
+<tr><td>This file does not say what the skill is called and what it is for</td><td>The <code>SKILL.md</code> has no name or no description at the top</td></tr>
 <tr><td>This plugin has more than 2000 files</td><td>Usually <code>node_modules</code>. Bundle your program into one file, or leave out packages that are only for development</td></tr>
 <tr><td>… could not start</td><td>The program is not installed or not in <code>PATH</code>, or it stopped at once. Run the command yourself to see the error</td></tr>
 <tr><td>… did not answer within 30 seconds</td><td>The server printed something else to standard output, or waits for input. Use standard error for your own messages</td></tr>
@@ -419,7 +499,6 @@ readline.createInterface({ input: process.stdin }).on('line', (line) =&gt; {
 <tr><td>A macro is missing</td><td>Someone deleted it, or a macro with that name was already there. Give yours another name</td></tr>
 </tbody>
 </table></div>
-<p>Plugins that you publish yourself stay yours. To have one ship with WormDive, see <a href="licenses.html#contribute">Contribute</a>.</p>
     </article>
     <nav class="contents" id="contents" aria-label="On this page"></nav>
   </main>

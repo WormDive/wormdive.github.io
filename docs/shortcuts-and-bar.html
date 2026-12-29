@@ -39,13 +39,17 @@
         <li><a href="control.html">Stay in control</a></li>
         <li><a href="voice.html">Voice and sound</a></li>
         <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
         <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
       </ul>
       <h2>Make it yours</h2>
       <ul>
         <li><a href="personality.html">Personality</a></li>
         <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
         <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
         <li><a href="plugins.html">Use plugins</a></li>
       </ul>
       <h2>For developers</h2>
@@ -70,21 +74,21 @@
 
 <h2 id="keys">Keys</h2>
 <div class="scroll stack"><table>
-  <thead><tr><th>Action</th><th>Default</th><th>Can you change it?</th></tr></thead>
+  <thead><tr><th>Action</th><th>Default</th><th>Can be changed</th></tr></thead>
   <tbody>
-    <tr><td>Open or close the text box</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Space</kbd></td><td data-label="Can you change it?">Yes</td></tr>
-    <tr><td>Talk: press briefly, or hold while you talk</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd></td><td data-label="Can you change it?">Yes</td></tr>
-    <tr><td>Hands-free on or off</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd></td><td data-label="Can you change it?">Yes</td></tr>
-    <tr><td>Show or hide the bar</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>W</kbd></td><td data-label="Can you change it?">Yes</td></tr>
-    <tr><td>Stop the task and turn off the microphone and hands-free</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd></td><td data-label="Can you change it?">No</td></tr>
-    <tr><td>The same, while a task runs</td><td><kbd>Esc</kbd> twice within a second</td><td data-label="Can you change it?">No</td></tr>
+    <tr><td>Open or close the text box</td><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Space</kbd></td><td data-label="Can be changed">Yes</td></tr>
+    <tr><td>Talk: press briefly, or hold while you talk</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd></td><td data-label="Can be changed">Yes</td></tr>
+    <tr><td>Hands-free on or off</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd></td><td data-label="Can be changed">Yes</td></tr>
+    <tr><td>Show or hide the bar</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>W</kbd></td><td data-label="Can be changed">Yes</td></tr>
+    <tr><td>Stop all tasks and turn off the microphone and hands-free</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd></td><td data-label="Can be changed">No</td></tr>
+    <tr><td>The same, but only for the task on the screen</td><td><kbd>Esc</kbd> twice within a second</td><td data-label="Can be changed">No</td></tr>
   </tbody>
 </table></div>
 <p>In the text box, <kbd>Enter</kbd> sends, <kbd>Shift</kbd>+<kbd>Enter</kbd> starts a new line, and <kbd>Esc</kbd> closes it.</p>
 
 <h3 id="change-keys">Change a key</h3>
 <ol>
-  <li>Open <strong>Controls</strong> in the WormDive window and find <strong>Keys</strong>.</li>
+  <li>Open <strong>Controls</strong> in the WormDive window, then <strong>Keys</strong>.</li>
   <li>Click a box and press the keys you want. <kbd>Backspace</kbd> clears it.</li>
   <li>Choose <strong>Save</strong>.</li>
 </ol>
@@ -95,8 +99,35 @@
 </ul>
 
 <h2 id="bar">The bar</h2>
-<p>The bar stays on top of other windows. Change <strong>Place of the bar</strong> under <strong>Controls</strong> in the WormDive window to <strong>Top center</strong> (the default), <strong>Top left</strong>, or <strong>Top right</strong>.</p>
-<p>What each button does is on <a href="getting-started.html#the-bar">Getting started</a>.</p>
+<p>The bar stays on top of other windows. To move it, open <strong>Controls</strong>, then <strong>Look</strong>, and set <strong>Position</strong> to <strong>Top center</strong> (the default), <strong>Top left</strong>, or <strong>Top right</strong>.</p>
+
+<h3 id="buttons">Buttons</h3>
+<p>Point at a button to see what it does. These are always there, except the X:</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>Button</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td>Microphone</td><td>Click and <a href="voice.html#talk">talk</a>, or hold it while you talk.</td></tr>
+    <tr><td>People</td><td>Starts a <a href="meetings.html">meeting</a>, or opens the one that is running.</td></tr>
+    <tr><td>Circle</td><td>Starts or stops a <a href="sound.html#record">recording</a>. While it records, it is red and shows the time.</td></tr>
+    <tr><td>Ear</td><td>Turns <a href="voice.html#hands-free">hands-free</a> on or off.</td></tr>
+    <tr><td>Gear</td><td>Opens the <a href="#window">WormDive window</a>. A <strong>!</strong> on it means that a new version is ready.</td></tr>
+    <tr><td>X</td><td>Hides the bar. It is gone while a task runs.</td></tr>
+  </tbody>
+</table></div>
+<p>These appear when you need them:</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>Button</th><th>When</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td>Speaker</td><td>While WormDive keeps the last half minute of this PC’s sound</td><td data-label="What it does"><a href="sound.html#what-did-they-say">Turns that off</a>.</td></tr>
+    <tr><td>Pause</td><td>During a task</td><td data-label="What it does">Pauses the task. Press it again to continue.</td></tr>
+    <tr><td>A number, such as <strong>+2</strong></td><td>While other tasks run or wait</td><td data-label="What it does">Shows how many there are. Point at it for their names, or press it to open the WormDive window, where you can stop them.</td></tr>
+    <tr><td>Stop</td><td>During a task</td><td data-label="What it does">Ends the task on the screen and turns off the microphone and hands-free. If only other tasks run, it ends those.</td></tr>
+    <tr><td>Crossed-out microphone</td><td>While the microphone is on</td><td data-label="What it does">Turns off the microphone.</td></tr>
+  </tbody>
+</table></div>
+
+<h3 id="text-box">The text box</h3>
+<p>Click it to write. <strong>Guide</strong> and <strong>Control</strong> below it decide <a href="asking.html#guide-and-control">what WormDive may do</a>. You can also paste or drop <a href="pictures.html#ask-about-a-picture">pictures</a> into it.</p>
 
 <h3 id="replies">Replies</h3>
 <p>Replies appear in a bubble near the bar. It moves to a bottom corner when it would be in the way, and leaves by itself after 15 seconds to a minute, depending on its length. An error stays until you close it or ask for something else.</p>
@@ -107,34 +138,34 @@
 <ul>
   <li><strong>Open WormDive</strong></li>
   <li><strong>Show the bar</strong></li>
-  <li><strong>Stop and mute</strong>: ends the task and turns off hands-free</li>
+  <li><strong>Stop and mute</strong>: ends all tasks and turns off hands-free</li>
   <li><strong>Clear annotations</strong>: removes marks from the screen</li>
   <li><strong>Quit</strong>: closes WormDive completely</li>
 </ul>
 
-
 <h2 id="window">The WormDive window</h2>
-<p>Press the gear to open it. Everything is in tabs along the top. Closing the window does not quit WormDive.</p>
+<p>Press the gear to open it. Everything is in tabs along the top, and most tabs have pages of their own below that. Closing the window does not quit WormDive.</p>
 <figure><a href="../assets/shots/panel.webp"><img src="../assets/shots/panel.webp" width="2100" height="1427" loading="lazy" alt="The WormDive window with the tabs along the top, the desktop at the left, and the activity at the right"></a></figure>
 <ul>
-  <li><strong>Overview</strong>: choose the display to work on before a task starts. <strong>Show preview</strong> shows it here. The preview is not sent anywhere. <strong>Activity</strong> lists your requests, the replies, and how much the AI was used.</li>
-  <li><strong>History</strong>: past tasks, and a map of what WormDive did with the mouse and keyboard.</li>
-  <li><strong>AI</strong>: the connection, the model, and the backup, and <strong>Compare models</strong>.</li>
-  <li><strong>Controls</strong>: speed, approvals, the glow, and the keys.</li>
-  <li><strong>Voice</strong>: microphone, speakers, listening, and the reply voice.</li>
-  <li><strong>Personal</strong>: how WormDive talks, and what it remembers.</li>
-  <li><strong>Plugins</strong>: plugins and macros.</li>
-  <li><strong>Games</strong>: games it was trained to play.</li>
-  <li><strong>About</strong>: updates, other AI programs, and errors.</li>
+  <li><strong>Overview</strong>: choose the display to work on before a task starts. <strong>Show preview</strong> shows it here. The preview is not sent anywhere. <strong>Activity</strong> lists your requests, the replies, how much the AI was used, and other tasks that run or wait. If something WormDive needs is missing on your PC, <strong>This PC</strong> says what.</li>
+  <li><strong>History</strong>: <a href="#history">Tasks</a>, and <a href="#map">Mouse and keyboard</a>.</li>
+  <li><strong>AI</strong>: <strong>Your AI</strong> for the connection and the model, <strong>Backup</strong>, and <strong>Compare models</strong>. See <a href="connect-ai.html">Connect an AI</a>.</li>
+  <li><strong>Connections</strong>: accounts and servers that WormDive can use, and access for other AI apps. See <a href="connections.html">Connections</a>.</li>
+  <li><strong>Controls</strong>: <strong>Permissions</strong> for approvals, speed, and how many tasks run at once, <strong>Look</strong> for the glow and the bar, and <strong>Keys</strong>. See <a href="control.html">Stay in control</a>.</li>
+  <li><strong>Voice</strong>: <strong>Sound</strong> for the microphone and speakers, <strong>Listening</strong>, <strong>Speaking</strong>, and <strong>Recording</strong>. See <a href="voice.html">Voice and sound</a>.</li>
+  <li><strong>Personal</strong>: <strong>About you</strong> for <a href="personality.html">how WormDive talks</a>, <strong><a href="memory.html">Memory</a></strong>, and <strong>Learned</strong> for steps it can repeat.</li>
+  <li><strong>Plugins</strong>: <strong>Installed</strong>, <strong>Skills</strong>, <strong>Get more</strong>, and <strong><a href="sound.html#languages">Languages</a></strong>. <strong>Macros</strong> appears when that plugin is on. See <a href="plugins.html">Use plugins</a>.</li>
+  <li><strong>Games</strong>: <a href="games.html">games</a> it was trained to play.</li>
+  <li><strong>About</strong>: <strong><a href="updates.html">Updates</a></strong>, and <strong>Troubleshooting</strong> for errors.</li>
 </ul>
-<p>When you change a setting, a bar with <strong>Save</strong> and <strong>Discard changes</strong> appears at the bottom. You can go to other tabs before you save. To ask for something, use the bar at the top of the screen or your voice.</p>
+<p>When you change a setting that has to be saved, a bar with <strong>Save</strong> and <strong>Discard changes</strong> appears at the bottom. You can go to other tabs before you save. To ask for something, use the bar at the top of the screen or your voice.</p>
 
 <h3 id="history">History</h3>
 <figure><a href="../assets/shots/history.webp"><img src="../assets/shots/history.webp" width="1300" height="916" loading="lazy" alt="The History tab. One task is open and shows what was done, the reply, and the button Save as macro"></a></figure>
-<p>History lists about the last 500 tasks, with your request, the steps, and the reply. It can turn a task into a <a href="macros.html#create">macro</a>. <strong>Clear history</strong> deletes it. To stop adding to it, turn off <strong>Keep a history of tasks on this PC</strong> below the list and choose <strong>Save</strong>.</p>
+<p><strong>History</strong>, then <strong>Tasks</strong>, lists about the last 500 tasks, with your request, the steps, and the reply. Type in <strong>Search your tasks</strong> to find one. It can turn a task into a <a href="macros.html#create">macro</a>. <strong>Clear history</strong> deletes the list and the map. To stop adding to it, turn off <strong>Keep a history of tasks on this PC</strong> below the list and choose <strong>Save</strong>.</p>
 
 <h3 id="map">Map of mouse and keyboard</h3>
-<p><strong>History &gt; Mouse and keyboard</strong> shows your screens with every move, click, drag, and key press WormDive made. Point at a mark to see what it was and when. Your own mouse and keys are never recorded, and typed text only shows its length. The map keeps the last 600 inputs on this PC. <strong>Clear history</strong> clears it too.</p>
+<p><strong>History</strong>, then <strong>Mouse and keyboard</strong>, shows your screens with the moves, clicks, drags, and key presses WormDive made. Choose <strong>Last task</strong> or all of them, and which kinds to show. Point at a mark to see what it was and when. Your own mouse and keys are never recorded, and typed text only shows its length. The map keeps the last 600 inputs on this PC. <strong>Clear</strong> empties only the map.</p>
     </article>
     <nav class="contents" id="contents" aria-label="On this page"></nav>
   </main>

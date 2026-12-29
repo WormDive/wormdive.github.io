@@ -87,7 +87,12 @@
       <li>
         <a class="shot" href="assets/shots/meeting.webp"><picture><source media="(max-width: 600px)" srcset="assets/shots/s-meeting.webp" width="760" height="1122"><img src="assets/shots/meeting.webp" width="1216" height="1024" loading="lazy" alt="A meeting being written down. Each line has the name of the person who said it and the time."></picture></a>
         <h3>Calls that write themselves down</h3>
-        <p>One button turns any call or video on your PC into a <a href="docs/meetings.html">transcript with names</a>. It is made on your PC and stays there. Tell the others in the call that you’re doing this.</p>
+        <p>One button turns any call or video on your PC into a <a href="docs/meetings.html">transcript with names</a>. It is made on your PC and stays there, unless you have it <a href="docs/sound.html#translate">translated</a>. Tell the others in the call that you’re doing this.</p>
+      </li>
+      <li>
+        <a class="shot" href="assets/shots/connections.webp"><img src="assets/shots/connections.webp" width="1300" height="916" loading="lazy" alt="The Connections page with an email account, a file server, and Notion"></a>
+        <h3>Goes straight to your accounts</h3>
+        <p>Add your <a href="docs/connections.html">email, file server, or a service such as Notion</a>, and it works with them directly instead of clicking through a website. The AI never gets your passwords.</p>
       </li>
       <li>
         <a class="shot" href="assets/shots/compare.webp"><img src="assets/shots/compare.webp" width="1233" height="779" loading="lazy" alt="Two charts. One compares the ratings of models, and one compares their prices."></a>
@@ -95,14 +100,14 @@
         <p>Not sure which AI model to use? <a href="docs/connect-ai.html#compare">Compare them</a> by price and rating, and pick one with a click.</p>
       </li>
       <li>
-        <a class="shot" href="assets/shots/personality.webp"><img src="assets/shots/personality.webp" width="1248" height="903" loading="lazy" alt="The personality text, with lines such as Call me Sam, and Talk like a surfer"></a>
+        <a class="shot" href="assets/shots/personality.webp"><img src="assets/shots/personality.webp" width="1230" height="900" loading="lazy" alt="The personality text, with lines such as Call me Sam, and Talk like a surfer"></a>
         <h3>Talks the way you like</h3>
         <p>Say “call me Sam” or “talk like a surfer”. Your wishes land in <a href="docs/personality.html">a text file</a> you can edit.</p>
       </li>
       <li>
-        <a class="shot" href="assets/shots/memory.webp"><img src="assets/shots/memory.webp" width="1248" height="796" loading="lazy" alt="A list of remembered things with a Remove button beside each"></a>
+        <a class="shot" href="assets/shots/memory.webp"><img src="assets/shots/memory.webp" width="1230" height="840" loading="lazy" alt="A list of remembered things with a Remove button beside each"></a>
         <h3>Remembers what helps</h3>
-        <p>Tell it where your notes are once. It also picks up how you like things done, and you can <a href="docs/memory.html">see and remove</a> every item.</p>
+        <p>Tell it where your notes are once. It also keeps the steps of a finished task, so the next time it can do them without the AI. You can <a href="docs/memory.html">see and remove</a> all of it.</p>
       </li>
       <li>
         <a class="shot" href="assets/shots/settings-macro.webp"><img src="assets/shots/settings-macro.webp" width="1300" height="916" loading="lazy" alt="The macro editor, with two steps in plain words, set to run at nine on weekdays"></a>
@@ -110,7 +115,7 @@
         <p>A <a href="docs/macros.html">macro</a> is a list of steps in your own words. Run it by name, or at a set time while you’re away from the PC.</p>
       </li>
       <li>
-        <a class="shot" href="assets/shots/plugins.webp"><img src="assets/shots/plugins.webp" width="1233" height="334" loading="lazy" alt="A plugin called Dice that is still off. WormDive lists what it can do above the button Allow and turn on."></a>
+        <a class="shot" href="assets/shots/plugins.webp"><img src="assets/shots/plugins.webp" width="1200" height="356" loading="lazy" alt="A plugin called Dice that is still off. WormDive lists what it can do above the button Allow and turn on."></a>
         <h3>Plugins that ask first</h3>
         <p>You see what a plugin can do before any of it runs. You can <a href="docs/write-a-plugin.html">write your own</a>, even without code.</p>
       </li>
@@ -125,10 +130,12 @@
         <li><q>Find the budget spreadsheet I changed last week and open it.</q><p>It searches your files, so half a name and a rough date are enough.</p></li>
         <li><q>Open Discord and join the voice channel in my server.</q><p>Any app works the same way, because it uses the same buttons you do.</p></li>
         <li><q>Look up the three best rated air fryers and write me a comparison.</q><p>It searches the web and saves a real file you can keep.</p></li>
-        <li><q>Draw a fox in the snow in Paint.</q><p>It plans the picture as shapes, mixes the colors, and paints with the mouse, usually in a minute or two.</p></li>
+        <li><q>Draw a fox in the snow in Paint.</q><p>It plans the picture as shapes, mixes the colors, and paints with the mouse, usually in a minute or two. It can also <a href="docs/pictures.html">make a picture</a> as a file.</p></li>
+        <li><q>What did he just say in English?</q><p>If you let it <a href="docs/sound.html">listen to your PC</a>, it knows the last half minute of a call or video.</p></li>
+        <li><q>Meanwhile, find the biggest files in my downloads.</q><p>Work that doesn’t need the mouse runs next to what it’s already doing.</p></li>
         <li><q>Show me how to add page numbers.</q><p>In Guide mode it points at the right buttons and leaves the clicking to you.</p></li>
       </ul>
-      <p class="aside">Simple requests such as “open Notepad” run on your PC without any AI. <a href="docs/asking.html">See everything you can ask</a></p>
+      <p class="aside">Everyday requests, such as opening apps, screenshots, timers, and the volume, run on your PC without any AI. <a href="docs/asking.html">See everything you can ask</a></p>
     </div>
   </section>
 
@@ -171,7 +178,10 @@
           <tr><th scope="row">Claude</th><td>Your Claude Code, or an API key</td><td>Your own plan, or per use</td></tr>
           <tr><th scope="row">Google</th><td>An API key</td><td>Per use, with a limited free tier</td></tr>
           <tr><th scope="row">Grok</th><td>An API key</td><td>Per use</td></tr>
+          <tr><th scope="row">DeepSeek</th><td>An API key</td><td>Per use</td></tr>
+          <tr><th scope="row">Meta</th><td>An API key</td><td>Per use</td></tr>
           <tr><th scope="row">Nous Portal</th><td>An API key</td><td>Per use. Some models are free</td></tr>
+          <tr><th scope="row">OpenCode</th><td>Your OpenCode program</td><td>What the model you choose there costs. Some are free</td></tr>
           <tr><th scope="row">On your PC</th><td>Ollama, LM Studio, and similar. WormDive finds them for you</td><td>Nothing</td></tr>
         </tbody>
       </table>
@@ -188,8 +198,8 @@
           <ul>
             <li>Your voice. Speech becomes text on your PC, and the recording is dropped.</li>
             <li>What hands-free overhears. Talk that isn’t meant for WormDive is ignored.</li>
-            <li>Meetings, from the sound to the finished transcript.</li>
-            <li>Your API keys, encrypted by Windows.</li>
+            <li>Meetings, from the sound to the finished transcript, unless you turn on translation. Sound you record stays here too.</li>
+            <li>Your API keys and the logins of your accounts, encrypted by Windows. A login goes only to the server it belongs to.</li>
             <li>Your history. It holds text only, and you can clear it or turn it off.</li>
           </ul>
         </div>
@@ -197,7 +207,8 @@
           <h3>Goes to the AI you picked</h3>
           <ul>
             <li>What you asked for, and the names and text WormDive reads on screen for it.</li>
-            <li>Pictures of the screen while a task needs them. WormDive never saves them. The edge of the screen glows when a task can see it.</li>
+            <li>Pictures of the screen while a task needs them. The edge of the screen glows when a task can see it.</li>
+            <li>What it reads for you, such as a page, a file, or an email you asked about.</li>
             <li>Your personality file, and what WormDive remembers unless you turn that off.</li>
           </ul>
           <p>With a model on your own PC, this stays with you too.</p>
@@ -229,19 +240,19 @@
             <div><dt>Windows</dt><dd>10 or 11, 64-bit</dd></div>
             <div><dt>An AI</dt><dd>A plan, an API key, or a model on your PC</dd></div>
             <div><dt>Space</dt><dd>About 1.4 GB. The voices and speech recognition are included</dd></div>
-            <div><dt>Microphone</dt><dd>Only if you want to talk. It understands English</dd></div>
+            <div><dt>Microphone</dt><dd>Only if you want to talk. Ask in English</dd></div>
           </dl>
           <p class="cant">Windows keeps every app away from sign-in screens, permission prompts, and programs that run as administrator. An AI also takes seconds to decide things, so WormDive isn’t for fast competitive games.</p>
         </div>
         <div id="news">
           <h3 id="news-title">Newest in the app</h3>
           <ul class="news" id="news-list">
-            <li>Meetings: who said what in a call, written down on your PC.</li>
-            <li>Choose your microphone and speakers, and test both.</li>
-            <li>A personality file, and a memory that notices what will help later.</li>
-            <li>Whole web pages and long documents, also the part you’d have to scroll to.</li>
-            <li>Talk over it: say “stop” or your next request while it’s still speaking.</li>
-            <li>One window with tabs for everything, and a map of every click WormDive made.</li>
+            <li>Your email, file servers, web services, and MCP servers, added under Connections.</li>
+            <li>“What did they just say?”, translation of calls, and sound recordings.</li>
+            <li>Several tasks at once, as long as only one needs the mouse.</li>
+            <li>Screenshots, pictures you paste into a request, and pictures it makes for you.</li>
+            <li>It understands what you mean in your own words, so fewer requests need the AI.</li>
+            <li>Single-player games it learns by watching you play.</li>
           </ul>
         </div>
       </div>

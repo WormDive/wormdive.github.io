@@ -39,13 +39,17 @@
         <li><a href="control.html">Stay in control</a></li>
         <li><a href="voice.html">Voice and sound</a></li>
         <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
         <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
       </ul>
       <h2>Make it yours</h2>
       <ul>
         <li><a href="personality.html">Personality</a></li>
         <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
         <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
         <li><a href="plugins.html">Use plugins</a></li>
       </ul>
       <h2>For developers</h2>
@@ -66,7 +70,7 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Connect an AI</h1>
-<p>WormDive does not come with an AI. You choose one and connect it with a plan you already have, with an API key, or by running a model on your own PC. All of this is under <strong>AI</strong> in the WormDive window.</p>
+<p>WormDive does not come with an AI. You choose one and connect it with a plan you already have, with an API key, with OpenCode, or by running a model on your own PC. All of this is under <strong>AI</strong> in the WormDive window, on three pages: <strong>Your AI</strong>, <strong>Backup</strong>, and <strong>Compare models</strong>.</p>
 
 <h2 id="choose">Choose how to connect</h2>
 <div class="scroll stack"><table>
@@ -78,7 +82,10 @@
 <tr><td>Claude</td><td>API key</td><td data-label="What it uses">API billing</td><td data-label="What you need">A Claude API key</td></tr>
 <tr><td>Google</td><td>API key</td><td data-label="What it uses">API billing. Some models are free within limits</td><td data-label="What you need">A Gemini API key</td></tr>
 <tr><td>Grok</td><td>API key</td><td data-label="What it uses">API billing</td><td data-label="What you need">An xAI API key</td></tr>
+<tr><td>DeepSeek</td><td>API key</td><td data-label="What it uses">API billing</td><td data-label="What you need">A DeepSeek API key</td></tr>
+<tr><td>Meta</td><td>API key</td><td data-label="What it uses">API billing</td><td data-label="What you need">A Meta AI API key</td></tr>
 <tr><td>Nous Portal</td><td>API key</td><td data-label="What it uses">API billing. Free models also need a key</td><td data-label="What you need">A Nous Portal API key</td></tr>
+<tr><td>OpenCode</td><td>Installed program</td><td data-label="What it uses">The accounts and models you connected in OpenCode, or its free models</td><td data-label="What you need"><a href="#opencode">OpenCode</a> on this PC</td></tr>
 <tr><td>Local or other server</td><td>Server</td><td data-label="What it uses">Your own PC, or whatever that server charges</td><td data-label="What you need">A running server, and a key if it asks for one</td></tr>
 </tbody>
 </table></div>
@@ -87,19 +94,19 @@
 <h2 id="set-up">Set it up</h2>
 <ol>
 <li>Press the gear, then <strong>AI</strong>.</li>
-<li>Under <strong>AI</strong>, choose the company. Under <strong>Connect with</strong>, choose the plan or the API key.</li>
+<li>Under <strong>AI</strong>, choose the company. Under <strong>Connect with</strong>, choose the plan, the API key, or the program.</li>
 <li>Enter the API key if there is a box for it.</li>
 <li>Choose a <strong>Model</strong> and a <strong>Reasoning</strong> level. The model list comes from your own account.</li>
 <li>Choose <strong>Save and test</strong>.</li>
 </ol>
 <figure><a href="../assets/shots/settings-ai.webp"><img src="../assets/shots/settings-ai.webp" width="1300" height="916" loading="lazy" alt="The AI tab with Claude, an API key, a model, and a backup chosen"></a></figure>
-<p><strong>Save and test</strong> sends one small blue picture and asks the model for its color. This shows that the model can see and can use tools. It is a real request, so it counts toward your plan or bill.</p>
+<p><strong>Save and test</strong> sends one small blue picture and asks the model for its color. This shows that the model can see and can use tools. For a model that cannot see, it only checks the tools. It is a real request, so it counts toward your plan or bill.</p>
 
 <h3 id="reasoning">Reasoning</h3>
 <p>Reasoning is how long the model thinks before it answers. More of it can help with hard tasks, but is slower and uses more. <strong>Automatic</strong> leaves the choice to the provider. The other levels are None, Minimal, Low, Medium, High, Extra high, and Maximum. You see only the ones the model offers.</p>
 
 <h3 id="text-only">Models that cannot see the screen</h3>
-<p>Some models read only text. They still work in apps and web pages by the names of buttons and fields. They cannot play games, draw, or judge pictures. WormDive says so when you choose one.</p>
+<p>Some models read only text. They still work in apps and web pages by the names of buttons and fields. They cannot play games, draw, or judge pictures. WormDive says so when you choose one. To find one that can see, look under <strong>Sees screen</strong> in <a href="#compare">Compare models</a>.</p>
 
 <h2 id="plans">Use a ChatGPT or Claude plan</h2>
 <p>WormDive starts the Codex or Claude Code that is on your PC and gives it WormDive’s tools. You sign in inside that program. WormDive never sees, stores, or asks for that sign-in.</p>
@@ -110,6 +117,17 @@
 </ul>
 <p>For WormDive’s tasks, the client’s own file, shell, and connected tools are turned off. Only WormDive’s tools can act, so <a href="control.html#ask-every-time">what you chose about approvals</a> always applies. API keys for OpenAI or Claude that are set in Windows are hidden from the client, so your plan is used and not the key.</p>
 <aside class="note"><p>Claude’s terms let people use their own Claude Code with their own account. They do not let an app offer Claude plan sign-in to its users. Check with Anthropic before you publish your own version of WormDive with this connection.</p></aside>
+
+<h2 id="opencode">Use OpenCode</h2>
+<p>OpenCode is a program that can use models of many companies. It has free models that work without a sign-in, and you can connect your own accounts in it.</p>
+<ol>
+<li>Install OpenCode.</li>
+<li>Under <strong>AI</strong>, choose <strong>OpenCode</strong>. WormDive looks for it on your PC. If it does not find it, use <strong>Choose its program file</strong>.</li>
+<li>To connect an account, choose <strong>Open it to sign in</strong>. For the free models, skip this.</li>
+<li>Choose a model, then <strong>Save and test</strong>.</li>
+</ol>
+<aside class="note"><p>OpenCode passes your requests and screens on to the company whose model you choose. The name of each model begins with that company. This is why WormDive never chooses OpenCode by itself.</p></aside>
+<p>Models of accounts that you connected in OpenCode may cost money. As with a plan, WormDive does not see your sign-in, and OpenCode’s own tools are turned off for WormDive’s tasks.</p>
 
 <h2 id="api-keys">Use an API key</h2>
 <p>An API key is a long code that bills your account with a company. Make one on that company’s website, then paste it into <strong>API key</strong>. An API account is billed separately from a chat plan.</p>
@@ -125,6 +143,8 @@
 <tr><td>Claude</td><td><code>ANTHROPIC_API_KEY</code></td></tr>
 <tr><td>Google</td><td><code>GEMINI_API_KEY</code></td></tr>
 <tr><td>Grok</td><td><code>XAI_API_KEY</code></td></tr>
+<tr><td>DeepSeek</td><td><code>DEEPSEEK_API_KEY</code></td></tr>
+<tr><td>Meta</td><td><code>META_API_KEY</code></td></tr>
 <tr><td>Nous Portal</td><td><code>NOUS_API_KEY</code></td></tr>
 <tr><td>Local or other server</td><td><code>WORMDIVE_API_KEY</code></td></tr>
 </tbody>
@@ -163,24 +183,31 @@
 </ul>
 
 <h2 id="several-accounts">Use several accounts</h2>
-<p>For API keys and servers, open <strong>More than one account</strong>. You can save up to 20 accounts for each connection. Each has its own name, key, model, and reasoning level. Plans do not have this, because they use the account that is signed in in the client.</p>
+<p>For API keys and servers, open <strong>AI</strong>, then <strong>Backup</strong>, and find <strong>More than one account</strong>. You can save up to 20 accounts for each connection. Each has its own name, key, model, and reasoning level. Plans and OpenCode do not have this, because they use the accounts in their own program.</p>
 <ol>
-<li>Choose <strong>Add account</strong>, name it, and enter its key and model.</li>
+<li>Choose <strong>Add account</strong> and name it.</li>
+<li>Go to <strong>Your AI</strong>, enter its key, and choose its model. Then go back to <strong>Backup</strong>.</li>
 <li>Leave <strong>Switch to another account when this one reaches a limit</strong> on.</li>
 <li>Tick <strong>Use this account as a backup</strong> for each account WormDive may switch to.</li>
 <li><strong>Order, lowest first</strong> decides which one is tried first. It goes from 1 to 1000.</li>
+<li>Choose <strong>Save</strong>.</li>
 </ol>
 <p>The account that is shown when you save becomes the active one. Tasks start with it.</p>
 
 <h2 id="backup">Choose a backup</h2>
-<p><strong>Backup</strong> names another connection to use when the first one runs out or does not work. For example, use your plan first and an API key after that. Set up the backup connection too. With <strong>Nothing, stop and tell me</strong>, WormDive stays with the first one.</p>
-<p>WormDive first tries the other accounts of the same connection, then the backup. The task goes on from where it was, and Activity shows the switch.</p>
+<p>A backup is another connection to use when the first one runs out or does not work. For example, use your plan first and an API key after that.</p>
+<ol>
+<li>Under <strong>Your AI</strong>, set up the backup and save it. Then do the same for the one you want to use first.</li>
+<li>Open <strong>Backup</strong> and choose the other one under <strong>If this AI runs out or is unavailable, switch to</strong>.</li>
+<li>Choose <strong>Save</strong>.</li>
+</ol>
+<p>WormDive first tries the other accounts of the same connection, then the backup. The task goes on from where it was, and <strong>Activity</strong> shows the switch.</p>
 <div class="scroll stack"><table>
 <thead><tr><th>What happened</th><th>Switches?</th><th>Tries the first one again after</th></tr></thead>
 <tbody>
 <tr><td>Too many requests in a short time</td><td>Yes</td><td data-label="Tries the first one again after">The time the provider gives, or 1 minute</td></tr>
 <tr><td>The plan limit or credit is used up</td><td>Yes</td><td data-label="Tries the first one again after">The time the provider gives, or 30 minutes</td></tr>
-<tr><td>Codex or Claude Code is missing, not signed in, or does not answer</td><td>Yes</td><td data-label="Tries the first one again after">1 minute</td></tr>
+<tr><td>Codex, Claude Code, or OpenCode is missing, not signed in, or does not answer</td><td>Yes</td><td data-label="Tries the first one again after">1 minute</td></tr>
 <tr><td>No key is saved for that account</td><td>Yes</td><td data-label="Tries the first one again after">The next task</td></tr>
 <tr><td>The API refuses the key</td><td>Yes</td><td data-label="Tries the first one again after">1 minute</td></tr>
 <tr><td>The server cannot be reached or is down</td><td>Yes</td><td data-label="Tries the first one again after">1 minute</td></tr>
@@ -188,8 +215,16 @@
 </tbody>
 </table></div>
 
+<h3 id="no-backup">If you chose no backup</h3>
+<p>With <strong>Nothing, stop and tell me</strong>, WormDive asks when it happens whether another AI that you have set up may go on. It says which ones may charge for each request. Nothing is sent to another AI before you agree.</p>
+<ul>
+<li>If you agree, that AI steps in whenever the first one is not available, until you quit WormDive. To keep it that way, choose it as your backup.</li>
+<li>If you choose <strong>No</strong>, the task stops. WormDive does not ask again for 10 minutes.</li>
+<li>For a task that runs <a href="control.html#several-tasks">next to another one</a>, WormDive does not ask. It stops and tells you.</li>
+</ul>
+
 <h2 id="compare">Compare models</h2>
-<p><strong>AI &gt; Compare models</strong> lists the models of OpenAI, Claude, Google, Grok, and Nous Portal with prices and ratings. Local models are not in it.</p>
+<p><strong>AI &gt; Compare models</strong> lists the models of OpenAI, Claude, Google, Grok, Meta, DeepSeek, and Nous Portal with prices and ratings. Local models and OpenCode are not in it.</p>
 <figure><a href="../assets/shots/compare.webp"><img src="../assets/shots/compare.webp" width="1233" height="779" loading="lazy" alt="Two charts from the Compare models page, one with the ratings and one with the prices of six models"></a></figure>
 <div class="scroll stack"><table>
 <thead><tr><th>Group</th><th>Meaning</th></tr></thead>
@@ -203,7 +238,8 @@
 </table></div>
 <ul>
 <li>Choose a column heading to sort. The charts follow the order of the table and show up to 12 models.</li>
-<li><strong>Use</strong> puts a model on the AI page. Choose <strong>Save</strong> there to keep it.</li>
+<li>Models without a rating are left out at first. The button below the table shows them.</li>
+<li><strong>Use</strong> puts a model on <strong>Your AI</strong>. Choose <strong>Save</strong> there to keep it.</li>
 <li>Prices are for API keys, in US dollars per million tokens. A plan has no price per task.</li>
 <li>The average price counts input three times, because most of what a task sends is input.</li>
 <li>Ratings are the Artificial Analysis intelligence index as OpenRouter publishes it. A higher number is smarter.</li>
@@ -214,16 +250,17 @@
 <ul>
 <li><strong>Plan:</strong> tasks count toward the limits of your plan.</li>
 <li><strong>API key:</strong> you pay the company for the text and images that go in and the text that comes out. Longer tasks and more reasoning cost more.</li>
-<li><strong>Web search:</strong> about 1 cent per search with an OpenAI, Claude, or Grok API key. Turn it off under <strong>How it works</strong>. WormDive can then still search in your browser.</li>
+<li><strong>Web search:</strong> about 1 cent per search with an OpenAI, Claude, Grok, or Meta API key. Turn it off under <strong>Your AI</strong>, in <strong>Saving and searching</strong>. WormDive can then still search in your browser.</li>
 <li><strong>Local model:</strong> free, apart from electricity.</li>
 </ul>
+<p>WormDive keeps requests small. It sends a picture of the screen only if the task needs one, and tools for special work, such as drawing, only if the request is about it.</p>
 <p>To spend less:</p>
 <ul>
 <li>Keep <strong>Do simple commands on this PC without using the AI</strong> on. Commands such as “open Notepad” then cost nothing.</li>
 <li>Pick a model from <strong>Free</strong> or <strong>Best value</strong>.</li>
 <li>Choose a lower reasoning level.</li>
 </ul>
-<p>After each task that used an AI, Activity shows the number of model calls and tokens. One request can take up to 48 steps, then it stops. To cap spending, set a limit on the company’s website.</p>
+<p>After each task that used an AI, <strong>Activity</strong> shows the number of model calls and tokens. <strong>History</strong>, then <strong>Tasks</strong>, shows what they were used for. One request can take up to 48 steps, then it stops. To cap spending, set a limit on the company’s website.</p>
     </article>
     <nav class="contents" id="contents" aria-label="On this page"></nav>
   </main>

@@ -39,13 +39,17 @@
         <li><a href="control.html">Stay in control</a></li>
         <li><a href="voice.html">Voice and sound</a></li>
         <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
         <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
       </ul>
       <h2>Make it yours</h2>
       <ul>
         <li><a href="personality.html">Personality</a></li>
         <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
         <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
         <li><a href="plugins.html">Use plugins</a></li>
       </ul>
       <h2>For developers</h2>
@@ -66,7 +70,7 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Meetings</h1>
-<p>WormDive can write down who says what in a call or video, in any app. It listens to the sound of the PC and to your microphone. Everything happens on this PC.</p>
+<p>WormDive can write down who says what in a call or video, in any app. It listens to the sound of the PC and to your microphone. Everything happens on this PC, unless you <a href="#translate-a-meeting">have it translated</a>.</p>
 <aside class="note">
   <p>Tell the other people that the call is being transcribed. Many places require it. WormDive does not tell them for you.</p>
 </aside>
@@ -95,6 +99,14 @@
 </ol>
 <p>A name you typed is not replaced by a learned one. There is no button to separate two speakers again after you join them.</p>
 
+<h2 id="translate-a-meeting">Translate a meeting</h2>
+<p>Choose a language under <strong>Translate to</strong> at the top of the meeting window. The translation appears below each line that is in another language. You can do this before, during, or after a meeting.</p>
+<ul>
+  <li>The lines in other languages go to the AI you chose, as text. Sound and lines that are clearly in the chosen language are not sent.</li>
+  <li>WormDive uses the same language for the next meetings. To stop, choose <strong>Off</strong>.</li>
+</ul>
+<p>You can also <a href="sound.html#translate-call">start with your voice</a>.</p>
+
 <h2 id="saved-meetings">Saved meetings</h2>
 <p>Finished meetings are listed in the meeting window. In a narrow window, press <strong>Past meetings</strong> to see them.</p>
 <ul>
@@ -103,13 +115,14 @@
   <li><strong>Open file</strong> opens it as a markdown file.</li>
   <li><strong>Delete</strong> removes a meeting for good.</li>
 </ul>
-<p>The text stays in the <code>meetings</code> folder of your <a href="troubleshooting-and-limits.html#your-data">WormDive data folder</a> until you delete it. The files are not encrypted. No sound is kept. If nobody spoke, nothing is saved.</p>
+<p>The text stays in the <code>meetings</code> folder of your <a href="troubleshooting-and-limits.html#your-data">WormDive data folder</a> until you delete it. The files are not encrypted. If nobody spoke, nothing is saved.</p>
 
 <h2 id="meeting-limits">What it does not do</h2>
 <ul>
-  <li>It understands only English.</li>
+  <li>It understands English and 24 other European languages. For others, such as Chinese or Arabic, <a href="sound.html#languages">add more languages</a>.</li>
   <li>It makes more mistakes with music and when people talk at the same time.</li>
-  <li>It does not write a summary, and it does not send the text to an AI.</li>
+  <li>It does not write a summary.</li>
+  <li>It does not keep the sound. To do that, <a href="sound.html#record">record it</a>.</li>
   <li>It cannot listen to only the call. Other sound of the PC counts too, such as a video in another window.</li>
 </ul>
     </article>

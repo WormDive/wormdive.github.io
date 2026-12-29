@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Stay in control: WormDive guides</title>
-  <meta name="description" content="Pause it, stop it, correct it, and decide what needs your approval.">
+  <meta name="description" content="Pause, stop, or change a task, run several, and decide what needs your approval.">
   <meta name="author" content="WormDive">
   <meta name="theme-color" content="#2b2d32">
   <link rel="canonical" href="https://wormdive.github.io/docs/control.html">
   <meta property="og:title" content="Stay in control: WormDive guides">
-  <meta property="og:description" content="Pause it, stop it, correct it, and decide what needs your approval.">
+  <meta property="og:description" content="Pause, stop, or change a task, run several, and decide what needs your approval.">
   <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
   <meta property="og:url" content="https://wormdive.github.io/docs/control.html">
   <meta property="og:type" content="article">
@@ -39,13 +39,17 @@
         <li><a href="control.html">Stay in control</a></li>
         <li><a href="voice.html">Voice and sound</a></li>
         <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
         <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
       </ul>
       <h2>Make it yours</h2>
       <ul>
         <li><a href="personality.html">Personality</a></li>
         <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
         <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
         <li><a href="plugins.html">Use plugins</a></li>
       </ul>
       <h2>For developers</h2>
@@ -66,16 +70,16 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Stay in control</h1>
-<p>You can use the PC while WormDive works, pause it, or stop it at any time. It asks before steps that look risky, unless you turn that off, and a glow shows when it can see the screen.</p>
+<p>You can use the PC while WormDive works, pause it, change what it does, or stop it at any time. It asks before steps that look risky, unless you turn that off, and a glow shows when it can see the screen.</p>
 
 <h2 id="stop">Stop a task</h2>
 <div class="scroll stack"><table>
   <thead><tr><th>Do this</th><th>Good to know</th></tr></thead>
   <tbody>
-    <tr><td>Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd></td><td>Works in any app. You cannot change this shortcut.</td></tr>
-    <tr><td>Press <kbd>Esc</kbd> twice within a second</td><td>Works while a task runs.</td></tr>
-    <tr><td>Press <strong>Stop</strong> in the bar</td><td>Also in the WormDive window.</td></tr>
-    <tr><td>Type “stop” in the bar, or press Talk and say it</td><td>Ends the task like the <strong>Stop</strong> button.</td></tr>
+    <tr><td>Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd></td><td>Works in any app and stops all tasks. You cannot change this shortcut.</td></tr>
+    <tr><td>Press <kbd>Esc</kbd> twice within a second</td><td>Works while a task runs on the screen.</td></tr>
+    <tr><td>Press <strong>Stop</strong> in the bar</td><td>Also in the WormDive window. It stops the task on the screen first. Press it again to stop the others.</td></tr>
+    <tr><td>Type “stop” in the bar, or press Talk and say it</td><td>Ends the task on the screen.</td></tr>
     <tr><td>Say “stop”</td><td>Works while WormDive is listening hands-free or for changes. In a task that you typed, say “WormDive, stop”.</td></tr>
   </tbody>
 </table></div>
@@ -99,6 +103,39 @@
   <li>If you close the window it was working in, it may not be able to finish.</li>
 </ul>
 
+<h2 id="change-a-task">Change a task</h2>
+<p>While a task runs, type in the bar or speak:</p>
+<ul>
+  <li><strong>“Also open the calculator”</strong> adds to the task. WormDive finishes what it was doing first.</li>
+  <li><strong>“Actually, make it blue”</strong> changes it.</li>
+  <li><strong>“Slow down”</strong> or <strong>“Faster”</strong> changes the speed of the mouse and typing. The new speed stays for later tasks.</li>
+  <li><strong>“Say that again”</strong> repeats the last reply aloud.</li>
+</ul>
+<p>For when you need to say the name first, see <a href="voice.html#when-to-say-the-name">Voice and sound</a>.</p>
+<h3 id="change-later">Change it later</h3>
+<p>When the task is over, press Talk or type and say only the change, such as “make it bigger”. WormDive still knows what the last task was, what it did last, and which window it used, however long ago it ended. It forgets this when you quit WormDive.</p>
+
+<h2 id="several-tasks">Several tasks at once</h2>
+<p>You can give WormDive another task while one is running:</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>Say something like</th><th>What happens</th></tr></thead>
+  <tbody>
+    <tr><td>“Meanwhile, find the biggest files in my downloads”</td><td>It runs next to the first task if it does not need the screen.</td></tr>
+    <tr><td>“When you are done, open Spotify”</td><td>It waits until the first task ends.</td></tr>
+    <tr><td>“What are you doing?”</td><td>WormDive lists what runs and what waits.</td></tr>
+    <tr><td>“Stop the download one”</td><td>Only that task stops.</td></tr>
+    <tr><td>“Stop everything”</td><td>All tasks stop.</td></tr>
+  </tbody>
+</table></div>
+<p>There is only one mouse, so only one task can use the screen. Tasks next to it work with files, commands, <a href="connections.html">connections</a>, and the web. If one of them turns out to need the screen, it waits for its turn.</p>
+<ul>
+  <li>If a request could be a change or a new task, WormDive asks. Choose <strong>Part of it</strong> or <strong>Separate task</strong>.</li>
+  <li>A number such as <strong>+2</strong> in the bar shows how many other tasks there are. Press it to open the WormDive window.</li>
+  <li><strong>Overview</strong> lists them below the activity. <strong>Stop</strong> ends one, and <strong>Remove</strong> takes away one that is waiting.</li>
+  <li>After you stop the task on the screen, the next one that needs the screen waits for you. Say “do the next one”, or choose <strong>Start</strong> beside it.</li>
+</ul>
+<p>Up to three tasks use the AI at the same time. To change this, open <strong>Controls</strong>, then <strong>Permissions</strong>, choose 1 to 8 under <strong>AI tasks at once</strong>, and choose <strong>Save</strong>. You can also say “Do up to five tasks at once”. More tasks at once use up a plan or credit faster.</p>
+
 <h2 id="approvals">Approvals</h2>
 <p>Unless you <a href="#ask-every-time">choose otherwise</a>, WormDive asks before it presses something that looks like it will:</p>
 <ul>
@@ -107,13 +144,21 @@
   <li>delete or discard</li>
   <li>change an account or accept terms</li>
 </ul>
-<p>It also asks before it runs a program or script file it found, and before a plugin tool that can change something runs in a task. The AI is told to ask before other steps that cannot be undone.</p>
+<p>It also asks before it:</p>
+<ul>
+  <li>runs a program or script file it found</li>
+  <li>runs a <a href="#commands">command</a> that may change something</li>
+  <li>changes or sends something through a <a href="connections.html">connection</a></li>
+  <li>uses a plugin tool that can change something</li>
+  <li>moves, copies, sorts, or renames more than one file</li>
+</ul>
+<p>The AI is told to ask before other steps that cannot be undone.</p>
 <aside class="note">
   <p>This check can miss things. It depends on what an app reports about its buttons and looks for English words such as “Send” or “Delete”. Watch sensitive tasks yourself.</p>
 </aside>
 
 <h3 id="answer">Answer a question</h3>
-<p>The question appears on a small card next to the button it is about, and that button is highlighted. A question that is not about one place on the screen, such as running a plugin tool, appears in the bar.</p>
+<p>The question appears on a small card next to the button it is about, and that button is highlighted. A question that is not about one place on the screen, such as running a command, appears in the bar.</p>
 <ul>
   <li>Most questions have the buttons <strong>Allow</strong> and <strong>Decline</strong>.</li>
   <li>Some have several answers. If an app has unsaved changes when WormDive closes it, you can choose <strong>Save</strong>, <strong>Don’t save</strong>, or <strong>Cancel</strong>.</li>
@@ -129,22 +174,46 @@
 <p>Allow and Decline need the name, so nobody else in the room approves something by chance. If you do not answer within 55 seconds, WormDive does not go ahead.</p>
 
 <h3 id="ask-every-time">Choose how much it asks</h3>
-<p>Open <strong>Controls</strong> in the WormDive window, find <strong>What WormDive may do on its own</strong>, choose one, and then choose <strong>Save</strong>.</p>
+<p>Open <strong>Controls</strong>, then <strong>Permissions</strong>, in the WormDive window. Choose one under <strong>What WormDive may do on its own</strong>, and then choose <strong>Save</strong>.</p>
 <div class="scroll stack"><table>
   <thead><tr><th>Choice</th><th>What happens</th></tr></thead>
   <tbody>
-    <tr><td><strong>Full access</strong></td><td>WormDive does what you ask without stopping for approval, also when it sends, pays, or deletes. It also runs program files and plugin tools without asking.</td></tr>
+    <tr><td><strong>Full access</strong></td><td>WormDive does what you ask without stopping for approval, also when it sends, pays, or deletes. It also runs program files, commands, and plugin tools without asking.</td></tr>
     <tr><td><strong>Ask when it matters</strong></td><td>WormDive asks before the steps listed above. This is the default.</td></tr>
-    <tr><td><strong>Always ask</strong></td><td>WormDive asks before each app or site it opens and each click, drag, scroll, text, and key press. It also asks before it saves or opens a file. A whole drawing is one question. Looking at the screen and moving the pointer need no answer.</td></tr>
+    <tr><td><strong>Always ask</strong></td><td>WormDive asks before each app or site it opens and each click, drag, scroll, text, and key press. It also asks before every command and before it saves or opens a file. A whole drawing is one question. Looking at the screen and moving the pointer need no answer.</td></tr>
   </tbody>
 </table></div>
 <aside class="note">
   <p>With <strong>Full access</strong>, a mistake by the AI can send a message, spend money, or delete files before you notice. Often this cannot be undone. Choose it only if you accept that, and stay near the PC to <a href="#stop">stop it</a>.</p>
 </aside>
-<p>With Full access, WormDive still asks before it throws away unsaved work, unless you said so in your request, as in “Close Paint without saving”. The AI can also still ask you to pick one of several answers. Other programs that use WormDive never get full access: for them it works like <strong>Ask when it matters</strong>.</p>
+<p>With Full access, WormDive still asks before it:</p>
+<ul>
+  <li>throws away unsaved work, unless you said so in your request, as in “Close Paint without saving”</li>
+  <li>runs a command that it recognizes as deleting something for good</li>
+  <li>deletes something through a connection, or sends the first email to an address you did not name</li>
+  <li>restarts or shuts down the PC, signs you out, or closes several windows at once</li>
+</ul>
+<p>The AI can also still ask you to pick one of several answers. Other programs that use WormDive never get full access: for them, WormDive asks as with <strong>Ask when it matters</strong>, and before every command.</p>
+
+<h2 id="commands">Commands the AI runs</h2>
+<p>The AI can run commands on your PC without a window, for example to count, search, rename, or convert files. One command can replace many clicks. It uses PowerShell, the bash that comes with Git if you have it, and other programs on your PC.</p>
+<p>WormDive checks each command before it runs:</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>Command</th><th>What happens</th></tr></thead>
+  <tbody>
+    <tr><td>It clearly only reads</td><td>It runs right away, unless you chose <strong>Always ask</strong>.</td></tr>
+    <tr><td>It may change something</td><td>WormDive asks, unless you chose <strong>Full access</strong>.</td></tr>
+    <tr><td>It deletes something for good</td><td>WormDive always asks.</td></tr>
+  </tbody>
+</table></div>
+<p>Choose <strong>Show the command</strong> in the question to read all of it. If you do not understand what it does, choose <strong>Decline</strong>.</p>
+<aside class="note">
+  <p>WormDive judges a command by its text. It cannot see what a program or script does inside, so a command can delete something without being recognized.</p>
+</aside>
+<p>What a command prints goes to the AI. WormDive leaves out API keys that it recognizes.</p>
+<p>To turn commands off, open <strong>Controls</strong>, then <strong>Permissions</strong>, turn off <strong>Let the AI run commands on this PC</strong>, and choose <strong>Save</strong>.</p>
 
 <h2 id="glow">The glow on your screen</h2>
-
 <div class="scroll stack"><table>
   <thead><tr><th>What you see</th><th>What it means</th></tr></thead>
   <tbody>
@@ -154,13 +223,13 @@
   </tbody>
 </table></div>
 <p>The edge glow does not turn blue. In Guide mode there is no cursor glow. The AI never sees the glow.</p>
-<p>Under <strong>Controls</strong> in the WormDive window, under <strong>On your screen</strong>, you can turn each one off and change <strong>Color</strong> and <strong>Strength</strong>. The default is a slight red. The blue is fixed. After you save a change, the new look shows for three seconds.</p>
+<p>Under <strong>Controls</strong>, then <strong>Look</strong>, you can turn each one off and change <strong>Color</strong> and <strong>Strength</strong>. The default is a slight red. The blue is fixed. After you save a change, the new look shows for three seconds.</p>
 
 <h2 id="speed">Speed</h2>
-<p><strong>Speed</strong> under <strong>Controls</strong> in the WormDive window sets how fast WormDive moves the mouse and types: <strong>Careful</strong>, <strong>Balanced</strong> (the default), or <strong>Fast</strong>. It does not change how long the AI thinks.</p>
+<p><strong>Speed of the mouse and keyboard</strong> under <strong>Controls</strong>, then <strong>Permissions</strong>, sets how fast WormDive moves the mouse and types: <strong>Careful</strong>, <strong>Balanced</strong> (the default), or <strong>Fast</strong>. It does not change how long the AI thinks.</p>
 
 <h2 id="other-programs">Other AI programs</h2>
-<p>Another AI program can use WormDive if you give it the MCP settings. WormDive asks you before each such session, also with <strong>Full access</strong>. If you do not answer within 55 seconds, the session is declined.</p>
+<p>Another AI program can use WormDive if you <a href="control-from-other-programs.html">give it the MCP settings</a>. WormDive asks you before each such session, also with <strong>Full access</strong>. If you do not answer within 55 seconds, the session is declined.</p>
     </article>
     <nav class="contents" id="contents" aria-label="On this page"></nav>
   </main>

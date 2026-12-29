@@ -39,13 +39,17 @@
         <li><a href="control.html">Stay in control</a></li>
         <li><a href="voice.html">Voice and sound</a></li>
         <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
         <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
       </ul>
       <h2>Make it yours</h2>
       <ul>
         <li><a href="personality.html">Personality</a></li>
         <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
         <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
         <li><a href="plugins.html">Use plugins</a></li>
       </ul>
       <h2>For developers</h2>
@@ -66,7 +70,25 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Troubleshooting and limits</h1>
-<p>Find what you see below. The second half says what WormDive cannot do and where it keeps your data.</p>
+<p>Find what you see below. The end of the page says what WormDive cannot do and where it keeps your data.</p>
+
+<h2 id="this-pc">When something on this PC is missing or blocked</h2>
+<p>WormDive checks the PC when it starts. If it finds a problem, <strong>Overview</strong> shows it under <strong>This PC</strong>, with what still works and a button that helps to fix it. Choose <strong>Check again</strong> when you are done. <strong>Hide</strong> puts the list away until something else is found.</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>What it says</th><th>What to do</th></tr></thead>
+  <tbody>
+    <tr><td>WormDive runs inside the zip file</td><td>Extract the whole .zip to a folder and start <strong>WormDive.exe</strong> there.</td></tr>
+    <tr><td>WormDive cannot see or use your apps</td><td>Read the reason below it. If Windows or an antivirus blocks a part of WormDive and you trust WormDive, allow it there, then restart WormDive. If Smart App Control blocks it, you can only turn Smart App Control off for the whole PC. If .NET Framework 4 is off, turn it on.</td></tr>
+    <tr><td>WormDive cannot understand speech, cannot speak, cannot tell voices apart, or understands fewer wordings</td><td>Files are missing. Download WormDive again and extract all of it.</td></tr>
+    <tr><td>Microphone access is off, or another problem with the microphone</td><td>Choose <strong>Open microphone settings</strong> and do what the text says.</td></tr>
+    <tr><td>WormDive cannot save anything</td><td>Make sure that you may change files in the folder it names.</td></tr>
+    <tr><td>The disk is almost full</td><td>Free some space. Below 500 MB, recordings, downloads, and saving can fail.</td></tr>
+    <tr><td>This Windows is old</td><td>Update Windows. WormDive is made for Windows 10 version 2004 and newer.</td></tr>
+    <tr><td>The download of more languages is not finished</td><td>Open <strong>Plugins</strong>, then <strong>Languages</strong>, and choose <strong>Go on with the download</strong>.</td></tr>
+    <tr><td>There is no internet connection</td><td>Connect to the internet. Simple commands, speech, and an AI on this PC work without it.</td></tr>
+  </tbody>
+</table></div>
+<p>It also says when no AI is <a href="connect-ai.html">connected</a>.</p>
 
 <h2 id="start">Starting and finding WormDive</h2>
 <h3 id="smartscreen">Windows says it protected your PC</h3>
@@ -76,12 +98,12 @@
 <h3 id="not-in-screenshots">WormDive is missing from screenshots</h3>
 <p>This is on purpose. Its windows are hidden from screen capture so the AI does not see them. They can also be missing when you record or share your screen.</p>
 <h3 id="shortcut-in-use">A shortcut does not work</h3>
-<p>Another app may use it. Choose other keys under <strong>Controls</strong> in the WormDive window. If WormDive says “The emergency shortcut is in use”, use the Stop button or press <kbd>Esc</kbd> twice.</p>
+<p>Another app may use it. Choose other keys under <strong>Controls</strong>, then <strong>Keys</strong>. If WormDive says “The emergency shortcut is in use”, use the Stop button or press <kbd>Esc</kbd> twice.</p>
 
 <h2 id="voice-problems">Voice</h2>
 <h3 id="does-not-hear">It does not hear me</h3>
 <ol>
-  <li>Open <strong>Voice</strong> and choose <strong>Test microphone</strong>.</li>
+  <li>Open <strong>Voice</strong>, then <strong>Sound</strong>, and choose <strong>Test microphone</strong>.</li>
   <li>If the bars do not move, choose another microphone or check that it is not muted.</li>
   <li>If a notification appears, click it and follow <a href="voice.html#sound-notifications">what it says</a>.</li>
 </ol>
@@ -90,16 +112,16 @@
 <h3 id="keeps-recording">Talk keeps recording after I stop</h3>
 <p>WormDive listens for a voice, so other people, a TV, or a song with singing can keep it going. Press Talk again to end it, or hold it while you talk.</p>
 <h3 id="no-replies">Replies are not read aloud</h3>
-<p>Choose <strong>Test speakers</strong>. Typed requests are answered in text only unless you turn on <strong>Read replies aloud when I type too</strong>.</p>
+<p>Open <strong>Voice</strong>, then <strong>Sound</strong>, and choose <strong>Test speakers</strong>. Typed requests are answered in text only unless you turn on <strong>Read replies aloud when I type too</strong> under <strong>Speaking</strong>.</p>
 
 <h2 id="ai-problems">The AI</h2>
 <div class="scroll stack"><table>
   <thead><tr><th>What WormDive tells you</th><th>What to do</th></tr></thead>
   <tbody>
-    <tr><td>There is no key yet</td><td>Add an API key under <strong>AI</strong> in the WormDive window, or choose another connection.</td></tr>
+    <tr><td>There is no key yet</td><td>Add an API key under <strong>AI</strong>, or choose another connection.</td></tr>
     <tr><td>Your API key was not accepted</td><td>Check the key, then choose <strong>Save and test</strong>.</td></tr>
-    <tr><td>The AI program is not signed in on this PC</td><td>Choose <strong>Open it to sign in</strong> under <strong>AI</strong> in the WormDive window.</td></tr>
-    <tr><td>Your plan is used up, or your account is out of credit</td><td>Wait, add credit, or choose a <strong>Backup</strong> under <strong>AI</strong> in the WormDive window. Simple commands still work.</td></tr>
+    <tr><td>The AI program is not signed in on this PC</td><td>Choose <strong>Open it to sign in</strong> under <strong>AI</strong>.</td></tr>
+    <tr><td>Your plan is used up, or your account is out of credit</td><td>Wait, add credit, or choose another AI under <strong>AI</strong>, then <strong>Backup</strong>. Simple commands still work.</td></tr>
     <tr><td>The AI asks it to slow down</td><td>Try again in a minute.</td></tr>
     <tr><td>It could not reach the AI</td><td>Check your internet connection.</td></tr>
   </tbody>
@@ -114,19 +136,19 @@
 <p>Say the words that are on the button, and name the app. If the button has no text, choose a model that can see the screen.</p>
 
 <h3 id="asks-too-much">It asks too often, or not at all</h3>
-<p>Check <strong>What WormDive may do on its own</strong> under <strong>Controls</strong> in the WormDive window. <strong>Always ask</strong> asks before every step, and <strong>Full access</strong> asks almost nothing. See <a href="control.html#ask-every-time">Choose how much it asks</a> for the risk.</p>
+<p>Check <strong>What WormDive may do on its own</strong> under <strong>Controls</strong>, then <strong>Permissions</strong>. <strong>Always ask</strong> asks before every step, and <strong>Full access</strong> asks almost nothing. See <a href="control.html#ask-every-time">Choose how much it asks</a> for the risk.</p>
 <h3 id="no-highlight">It does not highlight what I asked for</h3>
 <p>Bring the window to the front and use words that are on the page. Some apps do not report their text to Windows.</p>
 
 <h2 id="errors">See what went wrong</h2>
-<p><strong>About</strong> in the WormDive window lists errors with their date and time, newest first. Under <strong>Show</strong>, choose <strong>App</strong> for WormDive itself or <strong>Plugins</strong>.</p>
-<figure><a href="../assets/shots/about.webp"><img src="../assets/shots/about.webp" width="1300" height="916" loading="lazy" alt="The About tab with the version and a list of errors, each with its date and time"></a></figure>
-<p><strong>Copy</strong> puts the list on the clipboard, for example for a <a href="https://github.com/WormDive/WormDive/issues">bug report</a>. WormDive leaves out keys and passwords that it recognizes, but the list can name your files and apps. Read it before you share it.</p>
+<p><strong>About</strong>, then <strong>Troubleshooting</strong>, lists errors with their date and time, newest first. Choose <strong>App</strong> for WormDive itself or <strong>Plugins</strong>.</p>
+<figure><a href="../assets/shots/about.webp"><img src="../assets/shots/about.webp" width="1300" height="916" loading="lazy" alt="About, Troubleshooting: a list of errors, each with its date and time"></a></figure>
+<p><strong>Copy</strong> puts the list on the clipboard, for example for a <a href="https://github.com/WormDive/WormDive/issues">bug report</a>. WormDive leaves out keys and passwords that it recognizes, but the list can name your files and apps. Read it before you share it. <strong>Clear</strong> empties the list.</p>
 
 <h2 id="limits">What WormDive cannot do</h2>
 <ul>
+  <li>When you talk to it, WormDive understands English and 24 other European languages, but not others. For meetings and for “what did they just say?”, you can add more, such as Chinese, Arabic, or Hindi, under <strong>Plugins</strong>, then <strong>Languages</strong>.</li>
   <li>Windows blocks it from programs that run as administrator, and from sign-in and permission screens. Do those steps yourself.</li>
-  <li>Voice and meetings understand only English.</li>
   <li>A model that cannot see the screen cannot play games, draw, or judge pictures. It can still use apps and pages by the names of their controls.</li>
   <li>Decisions by the AI take seconds, so it is not suited to fast competitive games. Some games forbid automation. Check their rules first.</li>
   <li>It cannot undo a whole task. “Undo” takes back the last change in the app, or the last picture it drew.</li>
@@ -134,23 +156,7 @@
 </ul>
 
 <h2 id="your-data">Where your data is</h2>
-<p>Your WormDive data folder is <code>%LOCALAPPDATA%\WormDive</code>. Paste that into the address bar of File Explorer to open it.</p>
-<div class="scroll stack"><table>
-  <thead><tr><th>What</th><th>File or folder</th></tr></thead>
-  <tbody>
-    <tr><td><a href="shortcuts-and-bar.html#history">History</a></td><td><code>history.jsonl</code></td></tr>
-    <tr><td><a href="#errors">Errors</a></td><td><code>problems.jsonl</code></td></tr>
-    <tr><td><a href="memory.html">Memory</a></td><td><code>memory.json</code></td></tr>
-    <tr><td><a href="personality.html">Personality</a></td><td><code>WORMDIVE.md</code></td></tr>
-    <tr><td><a href="macros.html">Macros</a></td><td><code>macros.json</code></td></tr>
-    <tr><td><a href="meetings.html">Meetings</a></td><td><code>meetings</code></td></tr>
-    <tr><td>Settings</td><td><code>preferences.json</code></td></tr>
-  </tbody>
-</table></div>
-<p>API keys in the settings are encrypted with Windows credential protection. The rest is not encrypted.</p>
-
-<h3 id="what-is-sent">What is sent to the AI</h3>
-<p>The AI you choose gets your request, recent messages, what the last task was, your memory and personality text, and what it needs from the screen, files, and apps for the task. Tasks send nothing to it when none is running. Your voice is turned into text on this PC, and meetings are not sent to it. <a href="asking.html#simple-commands">Simple commands</a> that WormDive finishes by itself send it nothing.</p>
+<p>WormDive keeps your data in <code>%LOCALAPPDATA%\WormDive</code>. Paste that into the address bar of File Explorer to open it. <a href="privacy.html#data-folder">Privacy</a> lists every file in it, <a href="privacy.html#ai">what the AI receives</a>, and <a href="privacy.html#delete">how to delete your data</a>.</p>
     </article>
     <nav class="contents" id="contents" aria-label="On this page"></nav>
   </main>

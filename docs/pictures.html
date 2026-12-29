@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pictures and drawing: WormDive guides</title>
+  <meta name="description" content="Screenshots, pictures in a request, drawing in your paint app, and making pictures.">
+  <meta name="author" content="WormDive">
+  <meta name="theme-color" content="#2b2d32">
+  <link rel="canonical" href="https://wormdive.github.io/docs/pictures.html">
+  <meta property="og:title" content="Pictures and drawing: WormDive guides">
+  <meta property="og:description" content="Screenshots, pictures in a request, drawing in your paint app, and making pictures.">
+  <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
+  <meta property="og:url" content="https://wormdive.github.io/docs/pictures.html">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="../assets/icon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<div class="guide">
+  <nav class="side" id="side" popover aria-label="Guides">
+    <a class="side-title" href="./">Guides</a>
+    <form class="search" id="search" role="search" hidden onsubmit="return false"><label class="hidden-label" for="find">Search the guides</label><input id="find" type="search" placeholder="Search the guides" autocomplete="off"></form>
+    <p class="search-note" id="search-note" role="status" hidden></p>
+    <ul class="found" id="found" hidden></ul>
+    <div id="pages">
+      <h2>Start</h2>
+      <ul>
+        <li><a href="getting-started.html">Getting started</a></li>
+        <li><a href="connect-ai.html">Connect an AI</a></li>
+        <li><a href="asking.html">What you can say</a></li>
+      </ul>
+      <h2>Everyday use</h2>
+      <ul>
+        <li><a href="control.html">Stay in control</a></li>
+        <li><a href="voice.html">Voice and sound</a></li>
+        <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
+        <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
+      </ul>
+      <h2>Make it yours</h2>
+      <ul>
+        <li><a href="personality.html">Personality</a></li>
+        <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
+        <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="plugins.html">Use plugins</a></li>
+      </ul>
+      <h2>For developers</h2>
+      <ul>
+        <li><a href="write-a-plugin.html">Write a plugin</a></li>
+        <li><a href="control-from-other-programs.html">Control from other programs</a></li>
+        <li><a href="build-from-source.html">Build from source</a></li>
+      </ul>
+      <h2>Good to know</h2>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="troubleshooting-and-limits.html">Troubleshooting and limits</a></li>
+        <li><a href="licenses.html">Licenses</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="reading" id="text" tabindex="-1">
+    <article>
+<h1>Pictures and drawing</h1>
+<p>WormDive can take screenshots, answer questions about a picture, draw in your paint app, and have an AI make a finished picture. Choose <a href="asking.html#guide-and-control"><strong>Control</strong></a> first for anything on this page that does more than answer a question.</p>
+
+<h2 id="screenshots">Take a screenshot</h2>
+<div class="scroll stack"><table>
+  <thead><tr><th>To take</th><th>Say or type</th></tr></thead>
+  <tbody>
+    <tr><td>The screen with the window in front</td><td>“Take a screenshot”</td></tr>
+    <tr><td>Only the window in front</td><td>“Screenshot this window”</td></tr>
+    <tr><td>All screens, in one picture</td><td>“Screenshot all my screens”</td></tr>
+    <tr><td>A part that you mark</td><td>“Snip”</td></tr>
+  </tbody>
+</table></div>
+<p>The first three use no AI. WormDive saves the picture as a .png file in <strong>Screenshots</strong> in your Pictures folder, copies it, and opens it. While another task runs, it does not open. WormDive’s own bar is not in the picture. To see the folder, say “open my screenshots”.</p>
+<p>“Snip” opens the snipping tool of Windows. Mark the part with your mouse. Windows decides what happens with that picture.</p>
+
+<h2 id="ask-about-a-picture">Ask about a picture</h2>
+<ol>
+  <li>Click the text box in the bar.</li>
+  <li>Press <kbd>Ctrl</kbd>+<kbd>V</kbd> to paste a copied picture, or drop picture files onto the box. A small copy of each appears. The <strong>×</strong> on it removes it.</li>
+  <li>Type your request and press <kbd>Enter</kbd>. Without words, WormDive asks the AI what the picture shows.</li>
+</ol>
+<ul>
+  <li>One request can have up to 4 pictures of up to 40 MB each, as PNG, JPEG, WebP, GIF, or BMP.</li>
+  <li>The AI must be able to see pictures. If yours cannot, WormDive says so. Choose another model under <strong>AI</strong>.</li>
+  <li>The AI you chose gets a copy, made smaller if the picture is large. WormDive keeps the original until it starts again, so that a task can also open, upload, or send it.</li>
+  <li>For about 10 minutes, you can go on about the same picture, as in “What does the sign in it say?”</li>
+</ul>
+
+<h2 id="shapes">Draw plain shapes</h2>
+<p>Say “Draw a heart”, or “Draw two small blue stars and a green octagon”. WormDive opens your drawing app and draws them in an empty place, without the AI. It uses the app’s own shape tools and draws other plain shapes by their outline. One request can have up to 12 shapes.</p>
+<p>To change what it just drew, say:</p>
+<ul>
+  <li>“Make it bigger”, “Move it to the left”</li>
+  <li>“Rotate it 45 degrees”, “Flip it”</li>
+  <li>“Make the star green”, “Just the outline”</li>
+</ul>
+<p>This works for 15 minutes, as long as you ask for nothing else in between and do not change the picture yourself. After that, the AI makes the change.</p>
+<p>If you name no app, WormDive picks one you have, such as Paint. To change that, say “use Krita instead” or “I don’t like Paint”. It remembers your choice.</p>
+
+<h2 id="words">Put words in a picture</h2>
+<p>Say “Write "Happy Birthday" in big bold red Comic Sans in Paint”. WormDive types the words with the text tool of the app. In an app without one, it draws the letters.</p>
+<p>Right after that, you can say “Change the font to Impact”, “Make it size 40”, “Make it italic and blue”, “Make it say Goodbye”, or “Move the text down”. The font has to be installed on this PC.</p>
+
+<h2 id="whole-picture">Turn or resize a whole picture</h2>
+<p>Open the picture in an app that can edit it and keep that window in front. Then say:</p>
+<ul>
+  <li>“Rotate this picture to the left”</li>
+  <li>“Flip the image”</li>
+  <li>“Resize the photo to 800 by 600”, “Resize the picture to 50 percent”</li>
+</ul>
+<p>WormDive uses the commands of that app. If it does not find them, the AI tries. The picture is not saved until you save it or ask for it.</p>
+
+<h2 id="draw-by-hand">Have a picture drawn in your paint app</h2>
+<p>Say “draw”, “paint”, or “sketch”, as in “Draw a fox in the snow”. The AI plans the picture as shapes, and WormDive paints it with the mouse while you watch. This usually takes a minute or two and needs a model that can see the screen.</p>
+<p>You can ask for a tool by name, as in “Add a star and use the airbrush for the clouds”. Say “undo that” right after a picture to take all of it back, as far as the paint app remembers. “Step back” takes back one step.</p>
+
+<h2 id="make-a-picture">Have an AI make a finished picture</h2>
+<p>Say “Make me a logo for my bakery” or “Generate a picture of a fox”. WormDive saves the result in <strong>WormDive</strong> in your Pictures folder, copies it, and opens it.</p>
+<p>It uses the first of these that you have:</p>
+<ol>
+  <li><strong>Your ChatGPT plan.</strong> This needs Codex on this PC, signed in. It counts toward the limits of your plan.</li>
+  <li><strong>An OpenAI or Google API key</strong> that you added under <strong>AI</strong>. A picture usually costs a few cents, which the company charges to your account. WormDive asks before it uses a key for the first time and remembers a yes.</li>
+  <li><strong>An AI app on this PC that makes pictures</strong>, such as ChatGPT or Gemini. WormDive asks for the picture in the window of that app.</li>
+</ol>
+<p>If one reaches its limit or does not work, WormDive goes on with the next. If you have none of them, it draws the picture in your paint app and says so.</p>
+<p>To choose for one picture, name it: “Make a picture of a dog with ChatGPT”.</p>
+
+<h3 id="change-a-picture">Change a picture</h3>
+<p>Within 10 minutes and before you ask for something else, say what to change, such as “make it blue”. To change a picture of your own, <a href="#ask-about-a-picture">put it in the text box</a> and write “Turn this into a cartoon” or “Remove the background”. The changed picture is a new file. This needs one of the three ways above.</p>
+
+<h3 id="which-way">Which way?</h3>
+<p>Some requests can mean both, such as “Make me an illustration of a fox”. WormDive then asks once whether to draw it in your paint app or to make a finished picture. If you talk to it, it asks out loud. It remembers the answer for later pictures. “Draw” always means by hand.</p>
+<p>To change the answer, say:</p>
+<ul>
+  <li>“Use ChatGPT for pictures from now on”</li>
+  <li>“Don’t use my API key for pictures”</li>
+  <li>“Ask me again about pictures”</li>
+</ul>
+    </article>
+    <nav class="contents" id="contents" aria-label="On this page"></nav>
+  </main>
+</div>
+<nav class="taskbar" aria-label="Site">
+  <a class="start" href="../"><img src="../assets/icon-64.png" alt="" width="30" height="30"><span>WormDive</span></a>
+  <button type="button" class="menu-button" popovertarget="side">All guides</button>
+  <a class="wide" href="./" aria-current="true">Guides</a>
+  <a class="wide" href="https://github.com/WormDive/WormDive">Source code</a>
+  <a class="get" href="../#download">Download</a>
+</nav>
+</body>
+</html>

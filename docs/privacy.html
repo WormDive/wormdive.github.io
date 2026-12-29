@@ -39,13 +39,17 @@
         <li><a href="control.html">Stay in control</a></li>
         <li><a href="voice.html">Voice and sound</a></li>
         <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
         <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
       </ul>
       <h2>Make it yours</h2>
       <ul>
         <li><a href="personality.html">Personality</a></li>
         <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
         <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
         <li><a href="plugins.html">Use plugins</a></li>
       </ul>
       <h2>For developers</h2>
@@ -70,77 +74,123 @@
 
 <h2 id="stays">What stays on your PC</h2>
 <ul>
-<li><strong>Your voice.</strong> Speech becomes text on this PC. Hands-free ignores speech that is not addressed to WormDive. During a task and shortly after it, the AI you chose can receive the text of a sentence that may be about the task, also when you said it to someone else. If you turn the <a href="voice.html#activation-term">activation term</a> off, that is so whenever hands-free is on. No sound is saved.</li>
+<li><strong>Your voice.</strong> Speech becomes text on this PC, and no sound of it is saved. Hands-free ignores speech that is not addressed to WormDive. During a task and shortly after it, the AI you chose can receive the text of a sentence that may be about the task, also when you said it to someone else. If you turn the <a href="voice.html#activation-term">activation term</a> off, that is so whenever hands-free is on.</li>
 <li><strong>The reply voice.</strong> It is made on this PC.</li>
-<li><strong><a href="meetings.html">Meetings</a>.</strong> They are written down on this PC and are not sent to an AI. No sound is kept.</li>
-<li><strong>Simple commands</strong>, such as “open Notepad”. They use no AI.</li>
+<li><strong><a href="meetings.html">Meetings</a>.</strong> They are written down on this PC, and no sound is kept. Nothing of them goes to an AI unless you choose a language to translate them into.</li>
+<li><strong>The last half minute of this PC’s sound.</strong> This is off until you <a href="sound.html">turn it on</a>. The sound stays in memory, is written over all the time, and is never saved. It becomes text only when you ask, and the AI gets that text only as described <a href="#ai">below</a>.</li>
+<li><strong><a href="sound.html">Recordings</a>.</strong> They are files on this PC. WormDive sends them nowhere.</li>
+<li><strong>Simple commands</strong>, such as “open Notepad”, and what WormDive looks up by itself, such as the time, your unread emails, or what you copied. They use no AI.</li>
+<li><strong><a href="games.html">Game training</a>.</strong> WormDive learns a game on this PC. A file leaves it only if you share it yourself.</li>
 <li><strong>Your settings and history.</strong></li>
 </ul>
 
 <h2 id="ai">What the AI receives</h2>
-<p>While a task runs, the AI you chose receives what it needs for that task:</p>
+<p>For each task, the AI you chose receives what it needs:</p>
 <ul>
-<li>your request, and the last few messages between you and WormDive since it started</li>
+<li>your request, the date and time, and the parts of your conversation since WormDive started that fit it</li>
 <li>what the last task was: your request, its last steps, and the title of its window. WormDive keeps this until you quit it, so that you can ask for a change later</li>
-<li>pictures of the display it works on, without WormDive’s own windows. They are taken when a task needs them, not at every step</li>
+<li>the requests of other tasks that run at the same time</li>
+<li>pictures of the display it works on, without WormDive’s own windows. They are taken when a task needs them, not at every step. A task that runs beside another one gets none</li>
+<li>pictures you add to a request, in a smaller size, and where their files are. They are sent again with changes you ask for shortly after</li>
 <li>the names of windows, buttons, and fields, and text it reads from pages and documents</li>
 <li>the names and places of files it finds, when it searches your files</li>
+<li>the commands it runs on this PC and what they print, and the names of the command programs you have. Keys that WormDive recognizes are left out</li>
+<li>the names and descriptions of your <a href="connections.html">connections</a>, and what it reads through them, such as an email or a file. It never gets their passwords, keys, or sign-ins</li>
+<li>what was said on this PC in the last half minute, if you asked about it and the AI is needed for the answer or for a later request in the same conversation</li>
 <li>your <a href="personality.html">WORMDIVE.md</a> and everything in <a href="memory.html">memory</a>. To leave memory out, turn off <strong>Use memory in tasks</strong></li>
+<li>steps and notes from earlier tasks that fit the request</li>
 <li>the names and descriptions of your plugins’ tools and skills, and what they return</li>
 </ul>
-<p>Nothing is sent to the AI while no task runs, except for <strong>Save and test</strong> and the request for the list of models.</p>
-<p>What the company does with it depends on its own terms. On Google’s free tier, Google may use what you send, including screens, to improve its products. With a <a href="connect-ai.html#local">local model</a>, all of this stays on your PC.</p>
+<p>While no task runs, the AI receives only this:</p>
+<ul>
+<li>a small test picture, when you choose <strong>Save and test</strong></li>
+<li>a request for the list of models</li>
+<li>lines of a meeting that are in another language, as text, if you chose a language to translate them into</li>
+</ul>
+<p>When you ask for a <a href="pictures.html">finished picture</a>, the company that makes it receives your description. If you ask to change a picture, it receives that picture too. This can be another company than that of your AI. WormDive asks you before it uses an API key that costs money for this.</p>
+<p>What a company does with all this depends on its own terms. On Google’s free tier, Google may use what you send, including screens, to improve its products. OpenCode passes everything on to the company of the model you chose in it. With a <a href="connect-ai.html#local">local model</a>, tasks send nothing to an AI company.</p>
 <aside class="note"><p>A picture shows everything on that display. Close private windows before you start a task.</p></aside>
 
 <h2 id="connections">What WormDive connects to</h2>
 <div class="scroll stack"><table>
 <thead><tr><th>Where</th><th>When</th><th>What it sends</th></tr></thead>
 <tbody>
-<tr><td>The AI you connected</td><td>During tasks, for <strong>Save and test</strong>, and to list models when you open the settings in the WormDive window. At the very first start, WormDive also asks Codex or Claude Code for its models</td><td data-label="What it sends">See <a href="#ai">above</a>. The list of models needs only your key</td></tr>
-<tr><td>Your backup AI</td><td>When the first one runs out or does not work during a task</td><td data-label="What it sends">The same</td></tr>
-<tr><td><code>openrouter.ai</code> and <code>inference-api.nousresearch.com</code></td><td>At most once a day, when you open the settings in the WormDive window</td><td data-label="What it sends">A request for public lists of prices and ratings. It says nothing about you</td></tr>
+<tr><td>The AI you connected</td><td>During tasks, to translate meetings, for <strong>Save and test</strong>, and to list models when you open a page of the WormDive window other than <strong>Overview</strong>. At the very first start, WormDive also asks AI programs on this PC, such as Codex or Claude Code, for their models</td><td data-label="What it sends">See <a href="#ai">above</a>. The list of models needs only your key</td></tr>
+<tr><td>Your backup AI, or another one you agreed to when WormDive asked</td><td>When the first one runs out or does not work during a task</td><td data-label="What it sends">The same</td></tr>
+<tr><td>OpenAI or Google</td><td>When one of them makes a picture for you</td><td data-label="What it sends">Your description, and the picture to change</td></tr>
+<tr><td>Your <a href="connections.html">connections</a></td><td>When a task or your question uses one, and when you choose <strong>Test</strong></td><td data-label="What it sends">What you asked for, with the login you saved</td></tr>
+<tr><td><code>registry.modelcontextprotocol.io</code></td><td>When you look for a service to add as an MCP server</td><td data-label="What it sends">The name you typed</td></tr>
+<tr><td><code>autoconfig.thunderbird.net</code>, your email provider, and the internet’s address book (DNS)</td><td>When you add a mailbox</td><td data-label="What it sends">The part of your address after the @, to find the mail servers</td></tr>
+<tr><td><code>openrouter.ai</code> and <code>inference-api.nousresearch.com</code></td><td>At most once a day, when WormDive lists models</td><td data-label="What it sends">A request for public lists of prices and ratings. It says nothing about you</td></tr>
 <tr><td><code>api.github.com</code></td><td>After WormDive starts and every six hours. You can <a href="updates.html#check">turn it off</a></td><td data-label="What it sends">A request for the newest release</td></tr>
+<tr><td><code>raw.githubusercontent.com</code></td><td>For the list of plugins: together with the check for a new version, when you open <strong>Plugins</strong> or <strong>Personal</strong>, and when something on those pages changes. For the list of trained games: when you open <strong>Games</strong></td><td data-label="What it sends">A request for the list, and for a plugin or game you get from it</td></tr>
 <tr><td>GitHub’s downloads</td><td>When you install an update</td><td data-label="What it sends">A request for the file</td></tr>
+<tr><td><code>huggingface.co</code></td><td>When you download more languages under <strong>Plugins</strong>, then <strong>Languages</strong></td><td data-label="What it sends">A request for the speech model</td></tr>
 <tr><td>AI servers on this PC</td><td>When you choose <strong>Local or other server</strong> under <strong>AI</strong></td><td data-label="What it sends">A request for their models. It does not leave the PC</td></tr>
 <tr><td>Services of your plugins</td><td>During AI tasks, if you allowed a plugin that uses one</td><td data-label="What it sends">What the AI asks the plugin to do</td></tr>
 </tbody>
 </table></div>
-<p>As with any internet connection, each of these can see your internet address. Websites and web searches that a task opens go through your own browser. Searches use the search engine that is chosen in that browser, unless you name another one. If WormDive cannot tell your browser to search, it opens Google there. A plugin that runs its own program can connect to anything.</p>
-<p>With <a href="control.html#ask-every-time"><strong>Full access</strong></a>, a task can also send messages, files, or payments in your apps and on websites without asking you first.</p>
+<p>As with any internet connection, each of these can see your internet address.</p>
+<p>Websites and searches that a task opens go through your own browser. Searches use the search engine that is chosen in that browser, unless you name another one. If WormDive cannot tell your browser to search, it opens Google there. “Play … on YouTube” finds the video through DuckDuckGo. The AI can also search the web on its company’s own servers. To stop that, untick <strong>Let OpenAI, Claude, Grok, and Meta search the web directly</strong> under <strong>AI</strong>.</p>
+<p>Commands and plugins that run their own program can connect to anything.</p>
+<p>With <a href="control.html#ask-every-time"><strong>Full access</strong></a>, a task can also send messages, files, or payments without asking you first.</p>
 <p>If you let <a href="control-from-other-programs.html#approval">another AI program</a> use WormDive, that program receives the screen instead of the AI you chose here.</p>
 
 <h2 id="data-folder">The data folder</h2>
 <p>WormDive keeps its data in one folder. Paste this into the address bar of File Explorer to open it:</p>
 <div class="code short"><pre><code>%LOCALAPPDATA%\WormDive</code></pre></div>
+<p>Some of these files appear only when you use what they are for.</p>
 <div class="scroll stack"><table>
 <thead><tr><th>File or folder</th><th>What is in it</th></tr></thead>
 <tbody>
 <tr><td><code>preferences.json</code></td><td>Your settings and AI accounts. API keys in it are encrypted</td></tr>
+<tr><td><code>connections.json</code></td><td>Your <a href="connections.html">connections</a>: names, addresses, user names, and what each is for. Passwords, keys, and sign-ins in it are encrypted. For a mailbox, it also holds up to 500 addresses you have agreed to write to</td></tr>
+<tr><td><code>replaced-on-servers</code></td><td>The earlier version of files that WormDive replaced on a file server, up to 100 MB each. Versions older than 30 days are deleted the next time a file is replaced</td></tr>
 <tr><td><code>history.jsonl</code></td><td>Your finished tasks. See <a href="#history">History</a></td></tr>
 <tr><td><code>activity.json</code></td><td>The last 600 moves, clicks, drags, and key presses that WormDive made, for the <a href="shortcuts-and-bar.html#map">map</a>. It can name apps and buttons and holds the start of your request. For typed text it holds only the length</td></tr>
-    <tr><td><code>problems.jsonl</code></td><td>The last 600 errors and plugin messages, as listed in <a href="troubleshooting-and-limits.html#errors">About</a>. They can name files and apps</td></tr>
+<tr><td><code>problems.jsonl</code></td><td>The last 600 errors and plugin messages, as listed in <a href="troubleshooting-and-limits.html#errors">About, then Troubleshooting</a>. They can name files and apps</td></tr>
 <tr><td><code>memory.json</code></td><td>What WormDive remembers</td></tr>
 <tr><td><code>WORMDIVE.md</code></td><td>What to call you, how to talk, and your standing wishes</td></tr>
+<tr><td><code>skills.json</code></td><td>Up to 300 tasks whose steps worked, so that WormDive can repeat them. It holds names of apps and buttons and small pictures of the places that were clicked. The text of messages is not kept</td></tr>
+<tr><td><code>wordings.json</code></td><td>Ways you say a command that WormDive has learned</td></tr>
+<tr><td><code>lessons.json</code></td><td>What works in your apps, up to 300 notes, if you use the plugin for it</td></tr>
+<tr><td><code>words.json</code></td><td>Your own words and what they mean, up to 500, if you use the plugin for it</td></tr>
+<tr><td><code>app-choices.json</code></td><td>Which apps you like or turned down, and what you chose when WormDive asked which way to do something</td></tr>
+<tr><td><code>reminders.json</code></td><td>Timers, alarms, and reminders that are still to come, up to 200</td></tr>
 <tr><td><code>meetings</code></td><td>Two files for each meeting: <code>.md</code> to read, and <code>.jsonl</code> that WormDive uses</td></tr>
 <tr><td><code>macros.json</code></td><td>Your macros and how their last run went. If it is damaged, the old file is kept as <code>macros.json.bad-…</code></td></tr>
-<tr><td><code>plugins</code></td><td>Your plugins, one folder each. <code>approved.json</code> says which files you allowed</td></tr>
+<tr><td><code>games</code></td><td>For each <a href="games.html">game</a>, what WormDive learned, a few small still pictures, and the recording of your play: small gray pictures of the game’s window with the keys you held and the places you clicked</td></tr>
+<tr><td><code>plugins</code></td><td>Your plugins and skills, one folder each. <code>approved.json</code> says which files you allowed</td></tr>
+<tr><td><code>languages</code></td><td>The speech model for more languages, about 1 GB, if you downloaded it</td></tr>
+<tr><td><code>attached</code></td><td>Copies of pictures you added to requests. They are deleted the next time WormDive starts</td></tr>
 <tr><td><code>model-guide.json</code></td><td>The last public list of prices and ratings</td></tr>
-<tr><td><code>client</code></td><td>An empty folder in which Codex or Claude Code starts</td></tr>
-<tr><td><code>connection.json</code></td><td>How other programs on this PC reach WormDive. It is made anew at each start</td></tr>
-<tr><td><code>Local State</code></td><td>Made by Electron, which WormDive is built on. It holds the encrypted key that unlocks your API keys. Without it, you have to enter them again</td></tr>
+<tr><td><code>client</code></td><td>An empty folder in which Codex, Claude Code, or OpenCode starts</td></tr>
+<tr><td><code>connection.json</code></td><td>How other programs on this PC reach WormDive. It is made anew at each start and deleted when you quit</td></tr>
+<tr><td><code>Local State</code></td><td>Made by Electron, which WormDive is built on. It holds the encrypted key that unlocks your API keys and logins. Without it, you have to enter them again</td></tr>
 <tr><td>Other files and folders, such as <code>Cache</code></td><td>Working files of Electron</td></tr>
 </tbody>
 </table></div>
-<p>Only API keys are encrypted, with the credential protection of Windows. The rest is plain text. Anyone who can use your Windows account can read it.</p>
-<p>Files that you ask WormDive to make, such as notes, are saved where you asked and not in this folder. Codex and Claude Code keep their sign-in in their own folders.</p>
+<p>Only API keys and the logins of your connections are encrypted, with the credential protection of Windows. The rest is plain text. Anyone who can use your Windows account can read it.</p>
+
+<h3 id="other-places">Files in other places</h3>
+<ul>
+<li>Recordings are in <code>WormDive recordings</code> in your Music folder.</li>
+<li>Pictures that an AI made for you are in <code>WormDive</code> in your Pictures folder. Screenshots are in <code>Screenshots</code> there.</li>
+<li>Files and attachments from your connections go to Downloads.</li>
+<li>Files that you ask WormDive to make, such as notes, are saved where you asked.</li>
+<li>Codex, Claude Code, and OpenCode keep their sign-in in their own folders.</li>
+</ul>
+
+<h3 id="until-you-quit">What is kept only until you quit</h3>
+<p>WormDive holds your conversation, the last 20 texts you copied, and the last half minute of sound in memory. Texts that a password manager marks as private are left out.</p>
 
 <h3 id="history">History</h3>
 <p>History keeps about the last 500 tasks. For each one it saves:</p>
 <ul>
 <li>the text of your request and of what you added, up to 2000 characters</li>
-<li>the final reply or the error, up to 2000 characters</li>
-<li>up to 200 steps, which can name apps, windows, controls, and files</li>
-<li>the time, how long it took, and how much the AI was used</li>
+<li>the final reply or the error, up to 2000 characters. Replies about what you copied or what was said on this PC are left out</li>
+<li>up to 200 steps, which can name apps, windows, controls, files, connections, and the start of commands</li>
+<li>the time, how long it took, how much the AI was used, and which tools it used last</li>
 </ul>
 <p>For text that WormDive types, the steps record only its length. The request or reply can still contain the same words. No pictures or sound are saved.</p>
 
@@ -149,12 +199,19 @@
 <thead><tr><th>To delete</th><th>Do this</th></tr></thead>
 <tbody>
 <tr><td>History</td><td><strong>History &gt; Clear history</strong>. This also clears the map of mouse and keyboard inputs. To stop keeping one, untick <strong>Keep a history of tasks on this PC</strong> there and choose <strong>Save</strong></td></tr>
-<tr><td>Memory</td><td><strong>Personal</strong>: remove single items, or choose <strong>Clear memory</strong></td></tr>
-<tr><td>Personality</td><td>Empty the text under <strong>Personal</strong> and choose <strong>Save</strong></td></tr>
-<tr><td>A meeting</td><td>Open it under <strong>Past meetings</strong> in the meeting window and delete it</td></tr>
-<tr><td>An API key</td><td>Tick <strong>Remove saved key</strong> under <strong>AI</strong> in the WormDive window and choose <strong>Save</strong>. To make the key useless everywhere, also cancel it on the company’s website</td></tr>
-<tr><td>The error lists</td><td><strong>About</strong>, then <strong>Clear</strong>, once for the app and once for plugins</td></tr>
-<tr><td>A plugin</td><td><strong>Plugins</strong> in the WormDive window, then <strong>Remove</strong></td></tr>
+<tr><td>Memory</td><td><strong>Personal &gt; Memory</strong>: remove single items, or choose <strong>Clear memory</strong></td></tr>
+<tr><td>Learned steps and wordings, and what works in your apps</td><td><strong>Personal &gt; Learned</strong>: remove single items, or choose <strong>Delete all</strong> in each list</td></tr>
+<tr><td>Personality and your words</td><td><strong>Personal &gt; About you</strong>: empty the text and choose <strong>Save</strong>. Delete your words one by one</td></tr>
+<tr><td>A meeting</td><td>Open <strong>Past meetings</strong> in the meeting window and choose <strong>Delete</strong> next to it</td></tr>
+<tr><td>A recording</td><td><strong>Voice &gt; Recording &gt; Open folder</strong>, then delete the file</td></tr>
+<tr><td>A game</td><td><strong>Games</strong>: <strong>Delete recording</strong> keeps what WormDive learned, <strong>Delete</strong> removes everything</td></tr>
+<tr><td>A connection and its login</td><td><strong>Connections</strong>, then <strong>Remove</strong></td></tr>
+<tr><td>An API key</td><td>Tick <strong>Remove saved key</strong> under <strong>AI</strong> and choose <strong>Save</strong>. To make the key useless everywhere, also cancel it on the company’s website</td></tr>
+<tr><td>A timer, alarm, or reminder</td><td>Say “cancel my reminders”, or the same with timers or alarms</td></tr>
+<tr><td>The error lists</td><td><strong>About &gt; Troubleshooting &gt; Clear</strong>, once for the app and once for plugins</td></tr>
+<tr><td>A plugin or skill</td><td><strong>Plugins</strong>, then <strong>Remove</strong></td></tr>
+<tr><td>The download for more languages</td><td><strong>Plugins &gt; Languages &gt; Remove</strong></td></tr>
+<tr><td>App choices, or files replaced on servers</td><td>Quit WormDive, then delete <code>app-choices.json</code> or <code>replaced-on-servers</code> in the <a href="#data-folder">data folder</a></td></tr>
 </tbody>
 </table></div>
 <h3 id="remove-all">Remove WormDive completely</h3>
@@ -162,8 +219,9 @@
 <li>Right-click the WormDive icon by the clock and choose <strong>Quit</strong>.</li>
 <li>Delete the data folder, <code>%LOCALAPPDATA%\WormDive</code>. This cannot be undone.</li>
 <li>Delete the folder with <strong>WormDive.exe</strong>. There is no uninstaller, because WormDive installs nothing in Windows.</li>
+<li>Delete what you no longer want of the <a href="#other-places">files in other places</a>.</li>
 </ol>
-<p>This does not delete what an AI company already received. Ask that company, or look in its settings.</p>
+<p>This does not delete what an AI company or another service already received. Ask that company, or look in its settings.</p>
     </article>
     <nav class="contents" id="contents" aria-label="On this page"></nav>
   </main>

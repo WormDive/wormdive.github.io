@@ -39,13 +39,17 @@
         <li><a href="control.html">Stay in control</a></li>
         <li><a href="voice.html">Voice and sound</a></li>
         <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
         <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
       </ul>
       <h2>Make it yours</h2>
       <ul>
         <li><a href="personality.html">Personality</a></li>
         <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
         <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
         <li><a href="plugins.html">Use plugins</a></li>
       </ul>
       <h2>For developers</h2>
@@ -74,19 +78,20 @@
   <li>Extract all of it to a folder of your own, such as Documents. Keep the files together.</li>
   <li>Open <strong>WormDive.exe</strong>.</li>
 </ol>
-<p>There is no installer.</p>
+<p>There is no installer. WormDive is made for Windows 10 version 2004 and newer.</p>
 <aside class="note">
   <p>WormDive is not code-signed yet, so Windows may show “Windows protected your PC”. If your copy came from the Releases page linked above, choose <strong>More info</strong>, then <strong>Run anyway</strong>. Do not do this for a copy from anywhere else.</p>
 </aside>
 
 <h2 id="the-bar">The bar</h2>
 <p>A small dark bar opens at the top of the screen. It has a text box and these buttons:</p>
-<figure><a href="../assets/shots/hud-rest.webp"><img src="../assets/shots/hud-rest.webp" width="1040" height="116" loading="lazy" alt="WormDive’s bar with a text box and buttons for the microphone, meetings, hands-free, the WormDive window, and hiding the bar"></a></figure>
+<figure><a href="../assets/shots/hud-rest.webp"><img src="../assets/shots/hud-rest.webp" width="1036" height="108" loading="lazy" alt="WormDive’s bar with a text box and buttons for the microphone, meetings, recording, hands-free, the WormDive window, and hiding the bar"></a></figure>
 <div class="scroll stack"><table>
   <thead><tr><th>Button</th><th>What it does</th></tr></thead>
   <tbody>
     <tr><td>Microphone</td><td>Click it and talk. See <a href="voice.html#talk">Talk</a>.</td></tr>
     <tr><td>People</td><td>Writes down a meeting. It starts at once. See <a href="meetings.html">Meetings</a>.</td></tr>
+    <tr><td>Round</td><td>Records sound. See <a href="sound.html">Listen, translate, and record</a>.</td></tr>
     <tr><td>Ear</td><td>Turns hands-free on or off. See <a href="voice.html#hands-free">Hands-free</a>.</td></tr>
     <tr><td>Gear</td><td>Opens the WormDive window, with your desktop, the activity, and all settings.</td></tr>
     <tr><td>X</td><td>Hides the bar. WormDive keeps running by the clock.</td></tr>
@@ -94,11 +99,15 @@
 </table></div>
 <p>While a task runs, <strong>Pause</strong> and <strong>Stop</strong> buttons appear and the X goes away.</p>
 
+<h2 id="missing">Check that nothing is missing</h2>
+<p>WormDive checks your PC when it starts. If something is missing or blocked, <strong>Overview</strong> in the WormDive window shows it under <strong>This PC</strong>, with what still works without it. The button beside it opens the place to fix it.</p>
+<p>After you fix it, choose <strong>Check again</strong>. <strong>Hide</strong> removes the list until something else is found. If you do not see <strong>This PC</strong>, nothing was found.</p>
+
 <h2 id="connect-an-ai">Connect an AI</h2>
-<p>If Codex or Claude Code is already installed and signed in, WormDive looks for it the first time it starts and uses it. To choose or check the connection yourself:</p>
+<p>If Codex or Claude Code is already installed and signed in, WormDive finds it the first time it starts and uses it. To choose or check the connection yourself:</p>
 <ol>
-  <li>Press the gear, then <strong>AI</strong>.</li>
-  <li>Choose a company under <strong>AI</strong>, and a plan, an API key, or a server under <strong>Connect with</strong>. Enter the key if it asks for one.</li>
+  <li>Press the gear, then <strong>AI</strong>. You start on <strong>Your AI</strong>.</li>
+  <li>Choose a company under <strong>AI</strong>, and how to connect under <strong>Connect with</strong>. Enter the key if it asks for one.</li>
   <li>Pick a <strong>Model</strong>. Choose one that can see the screen if you want help with games, drawings, or pictures.</li>
   <li>Choose <strong>Save and test</strong>. The result appears at the bottom of the window.</li>
 </ol>
@@ -111,6 +120,7 @@
   <li>Make sure <strong>Control</strong> is chosen. <strong>Guide</strong> only shows you how to do something.</li>
   <li>Type “Open Notepad and type hello” and press <kbd>Enter</kbd>.</li>
 </ol>
+<p>Until your first request, <strong>Activity</strong> in the WormDive window shows examples to try. Choosing one puts it into the bar, and you send it.</p>
 <p>The answer appears in a bubble near the bar and leaves by itself. To speak instead, click the microphone and say the request. It is sent when you stop talking.</p>
 <aside class="note">
   <p>Learn how to stop a task before you try something bigger: press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Esc</kbd>. See <a href="control.html#stop">Stop a task</a>.</p>
@@ -123,7 +133,7 @@
 <h2 id="next">Where to go next</h2>
 <ul>
   <li><a href="asking.html">What you can say</a></li>
-  <li><a href="control.html">Pausing, stopping, and approvals</a></li>
+  <li><a href="control.html">Pausing, stopping, approvals, and several tasks at once</a></li>
   <li><a href="voice.html">Voice and sound</a></li>
   <li><a href="troubleshooting-and-limits.html">Troubleshooting and limits</a></li>
 </ul>

@@ -39,13 +39,17 @@
         <li><a href="control.html">Stay in control</a></li>
         <li><a href="voice.html">Voice and sound</a></li>
         <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
         <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
       </ul>
       <h2>Make it yours</h2>
       <ul>
         <li><a href="personality.html">Personality</a></li>
         <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
         <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
         <li><a href="plugins.html">Use plugins</a></li>
       </ul>
       <h2>For developers</h2>
@@ -66,40 +70,68 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Use plugins</h1>
-<p>Plugins add abilities to WormDive: ready-made macros, advice for the AI, and tools that connect it to other programs. A new plugin stays off until you allow it.</p>
+<p>Plugins add abilities to WormDive, such as macros, training for games, and tools that connect it to other programs. Skills teach the AI how to do something well. You find both under <strong>Plugins</strong> in the WormDive window.</p>
+<div class="scroll stack"><table>
+<thead><tr><th>Page in Plugins</th><th>What it is for</th></tr></thead>
+<tbody>
+<tr><td><strong>Installed</strong></td><td>Your plugins. Turn them on or off, update them, or remove them</td></tr>
+<tr><td><strong>Skills</strong></td><td>Your <a href="#skills">skills</a></td></tr>
+<tr><td><strong>Get more</strong></td><td>Plugins you can download</td></tr>
+<tr><td><strong>Languages</strong></td><td>A <a href="#languages">download for more spoken languages</a></td></tr>
+<tr><td><strong>Macros</strong></td><td>Your <a href="macros.html">macros</a>. This page is there only while the Macros plugin is on</td></tr>
+</tbody>
+</table></div>
 
-<h2 id="included">What is already there</h2>
-<p>WormDive comes with one plugin, <strong>Macros</strong>, which is turned on. It lets you save, repeat, and schedule tasks (see <a href="macros.html">Macros</a>), and brings six macros to start from. None of them runs by itself.</p>
-
-<h2 id="install">Install a plugin</h2>
+<h2 id="get-more">Get a plugin</h2>
+<p>WormDive starts without plugins.</p>
 <ol>
-<li>Open <strong>Plugins</strong> in the WormDive window and choose <strong>Add plugin</strong>.</li>
+<li>Open <strong>Plugins</strong>, then <strong>Get more</strong>.</li>
+<li>Read what the plugin can do. Its version, its size, and who made it are shown too.</li>
+<li>Choose <strong>Download</strong>. WormDive checks the files and turns the plugin on.</li>
+</ol>
+
+<h3 id="offered">What you can get</h3>
+<div class="scroll stack"><table>
+<thead><tr><th>Plugin</th><th>What it adds</th></tr></thead>
+<tbody>
+<tr><td><strong>Macros</strong></td><td>Tasks that you save, repeat, and run at set times. See <a href="macros.html">Macros</a></td></tr>
+<tr><td><strong>Dictionary</strong></td><td>Slang such as “fire up Chrome”, which then works without the AI, and <a href="personality.html#your-words">your own words</a></td></tr>
+<tr><td><strong>Learning</strong></td><td>Notes about what worked in your apps, so that later tasks need fewer tries. See <a href="memory.html#learned-list">what it learned</a></td></tr>
+<tr><td><strong>AI team</strong></td><td>Has the AI apps on your PC, such as Claude or ChatGPT, work on one task together or on tasks of their own. Each message uses your own plan in that app</td></tr>
+<tr><td><strong>Game training</strong></td><td>Teaches WormDive to play a game. See <a href="games.html">Games</a></td></tr>
+</tbody>
+</table></div>
+
+<h2 id="install">Add a plugin from a file</h2>
+<ol>
+<li>Open <strong>Plugins</strong>, then <strong>Installed</strong>, and choose <strong>Add from file</strong>.</li>
 <li>Pick the plugin’s .zip file, or the <code>plugin.json</code> in its folder. WormDive copies it to its own plugins folder.</li>
-<li>Read <strong>What it can do</strong>.</li>
+<li>Read what it can do, below its description.</li>
 <li>Choose <strong>Allow and turn on</strong> if you trust it.</li>
 </ol>
-<figure><a href="../assets/shots/plugins.webp"><img src="../assets/shots/plugins.webp" width="1233" height="334" loading="lazy" alt="A plugin called Dice that is still off. What it can do is open, and the button says Allow and turn on"></a></figure>
-<p>Nothing in the plugin runs before step 4.</p>
+<figure><a href="../assets/shots/plugins.webp"><img src="../assets/shots/plugins.webp" width="1200" height="356" loading="lazy" alt="A plugin called Dice that is still off. What it can do is listed, and the button says Allow and turn on"></a></figure>
+<p>Nothing in the plugin runs before step 4. The names of its authors are marked <strong>(name not checked)</strong>, because anyone can write any name into a file.</p>
 
 <h2 id="approve">Decide if you trust it</h2>
 <aside class="note"><p>A plugin that runs a program can do anything you can do on this PC, including reading and changing your files and using the internet. WormDive does not check what the program does. Allow it only if you trust the person who made it.</p></aside>
 <div class="scroll stack"><table>
-<thead><tr><th>What it can do says</th><th>What it means</th></tr></thead>
+<thead><tr><th>The plugin says</th><th>What it means</th></tr></thead>
 <tbody>
-<tr><td>Turns on macros</td><td>Turns on the macros part of WormDive</td></tr>
+<tr><td>Turns on macros, learning, the dictionary, or training for games</td><td>Turns on that part of WormDive</td></tr>
 <tr><td>Runs a program on this PC</td><td>Starts the program shown, with your rights. This needs the most trust</td></tr>
 <tr><td>Connects to an address</td><td>Sends that service what the AI asks it to do</td></tr>
 <tr><td>Adds macros that can control this PC</td><td>Adds the named macros. The list says when each one runs. A macro with a schedule can start by itself</td></tr>
+<tr><td>Gives words and phrases a meaning in your requests</td><td>Makes them stand for something WormDive can do. One example is shown</td></tr>
 <tr><td>Adds instructions the AI can read and follow</td><td>Gives the AI advice for certain tasks</td></tr>
 </tbody>
 </table></div>
-<p>To read everything first, choose <strong>Open plugins folder</strong>. Each plugin is an ordinary folder there.</p>
+<p>After you turn a plugin on, this list is under <strong>What it can do</strong>. To read all its files, choose <strong>Open folder</strong>. Each plugin is an ordinary folder there.</p>
 
 <h3 id="changed">When its files change</h3>
-<p>WormDive remembers every file you approved. If one of them changes, the plugin turns off and says so. Check it and turn it on again. This also happens when you install a new version.</p>
+<p>WormDive remembers every file you approved. If one of them changes, the plugin turns off and says so. Check it and turn it on again.</p>
 
 <h2 id="use">Use a plugin</h2>
-<p>Ask for what you want in your own words, such as “roll a 20-sided die”. The AI sees the tools of every plugin that is on and picks one that fits. Run a macro from a plugin by its name.</p>
+<p>Ask for what you want in your own words, such as “roll a 20-sided die”. The AI sees the tools of every plugin that is on and picks one that fits.</p>
 <p>A plugin’s programs start with the first AI task after you turn it on. They end when you turn the plugin off or quit WormDive.</p>
 
 <h3 id="tool-approval">When it asks you</h3>
@@ -107,21 +139,43 @@
 <p>A tool that its author marked as read-only runs without this question. That mark is the author’s promise. WormDive does not check it.</p>
 <p>With <a href="control.html#ask-every-time"><strong>Full access</strong></a>, WormDive does not ask this question for any tool.</p>
 
-<h2 id="manage">Turn off, remove, or update</h2>
+<h2 id="updates">Update a plugin</h2>
+<p>When a plugin from <strong>Get more</strong> has a newer version, a <strong>!</strong> appears on <strong>Plugins</strong>. In <strong>Installed</strong>, choose <strong>Update to</strong> and the version. To look right away, open <strong>Get more</strong> and choose <strong>Check for updates</strong>.</p>
+<ul>
+<li>The plugin stays on if the new version can do the same as before. If it can do something else, it turns off until you allow it.</li>
+<li>If you changed the files of the plugin, WormDive asks before it replaces them.</li>
+<li>To update a plugin from a file, add the new version the same way. It replaces the old folder and needs your approval again.</li>
+</ul>
+
+<h2 id="manage">Turn off or remove</h2>
 <ul>
 <li><strong>Turn off</strong> stops the plugin and its programs. Its files stay.</li>
 <li><strong>Remove</strong> deletes its folder, with anything the plugin saved there.</li>
-<li>To update a plugin, add the new version the same way. It replaces the old folder and needs your approval again.</li>
-<li>Macros that a plugin added are your own copies. They stay when you turn it off or remove it. Delete them in the list of macros.</li>
-<li>If you turn off, remove, or edit the Macros plugin, app updates leave it that way.</li>
+<li>Macros, notes, and your own words are kept when you turn off or remove the plugin they belong to. They are back when you turn it on again.</li>
 </ul>
 
+<h2 id="skills">Skills</h2>
+<p>A skill is a folder with instructions for the AI in a file called <code>SKILL.md</code>. Skills made for other AI programs work here as they are.</p>
+<ol>
+<li>Open <strong>Plugins</strong>, then <strong>Skills</strong>.</li>
+<li>Choose <strong>Add folder</strong> and pick the folder. For a .zip file, a .skill file, or the <code>SKILL.md</code> itself, choose <strong>Add from file</strong>. A folder or .zip with several skills adds each of them, up to 50.</li>
+<li>Read what the skill says about itself, then choose <strong>Allow and turn on</strong>.</li>
+</ol>
+<p>The AI sees the name and a short description of each skill that is on. It reads the rest when your request fits.</p>
+<aside class="note"><p>A skill can lead the AI to use apps, files, and commands on this PC, within <a href="control.html#ask-every-time">what you let WormDive do</a>. It can also bring programs that the AI may run. WormDive lists some of them before you allow it. Add only skills you trust.</p></aside>
+
+<h2 id="languages">More languages</h2>
+<p>WormDive understands English and 24 other European languages. Under <strong>Languages</strong>, you can download a speech model for more, such as Chinese, Japanese, Korean, Arabic, Hindi, and Turkish. It takes about 1 GB of disk space and runs on this PC. It is used for <a href="meetings.html">meetings</a> and for <a href="sound.html">“what did they just say?”</a>.</p>
+<p>Under <strong>Listen for</strong>, choose only the languages you need. Fewer languages mean fewer wrong guesses.</p>
+
 <h2 id="problems">If something does not work</h2>
-<p><strong>About</strong> shows the errors of plugins with their date and time when you choose <strong>Plugins</strong> under <strong>Show</strong>.</p>
+<p>Errors of plugins are listed with their date and time under <strong>About</strong>, then <strong>Troubleshooting</strong>, then <strong>Plugins</strong>.</p>
 <div class="scroll stack"><table>
 <thead><tr><th>Message</th><th>What to do</th></tr></thead>
 <tbody>
-<tr><td>There is no plugin.json here, so this is not a WormDive plugin.</td><td>Pick the plugin’s own .zip or folder. A plugin for another app does not work here</td></tr>
+<tr><td>Could not reach the list of plugins.</td><td>Check your internet connection, then choose <strong>Check for updates</strong></td></tr>
+<tr><td>Version … of WormDive or newer is needed.</td><td><a href="updates.html">Update WormDive</a> first</td></tr>
+<tr><td>There is no plugin.json and no SKILL.md here, so this is neither a plugin nor a skill.</td><td>Pick the plugin’s own .zip or folder. A plugin for another app does not work here</td></tr>
 <tr><td>This plugin.json is not valid.</td><td>The message names the field. Tell the author, or see <a href="write-a-plugin.html#fields">the fields</a></td></tr>
 <tr><td>Its files changed since you allowed it.</td><td>Check the plugin, then turn it on again</td></tr>
 <tr><td>… could not start. The program it needs may not be installed on this PC.</td><td>Install what the plugin asks for, such as Node.js or Python, and restart WormDive</td></tr>

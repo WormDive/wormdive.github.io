@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Listen, translate, and record: WormDive guides</title>
+  <meta name="description" content="Ask what was just said, translate it, and record the sound of your PC.">
+  <meta name="author" content="WormDive">
+  <meta name="theme-color" content="#2b2d32">
+  <link rel="canonical" href="https://wormdive.github.io/docs/sound.html">
+  <meta property="og:title" content="Listen, translate, and record: WormDive guides">
+  <meta property="og:description" content="Ask what was just said, translate it, and record the sound of your PC.">
+  <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
+  <meta property="og:url" content="https://wormdive.github.io/docs/sound.html">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="../assets/icon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<div class="guide">
+  <nav class="side" id="side" popover aria-label="Guides">
+    <a class="side-title" href="./">Guides</a>
+    <form class="search" id="search" role="search" hidden onsubmit="return false"><label class="hidden-label" for="find">Search the guides</label><input id="find" type="search" placeholder="Search the guides" autocomplete="off"></form>
+    <p class="search-note" id="search-note" role="status" hidden></p>
+    <ul class="found" id="found" hidden></ul>
+    <div id="pages">
+      <h2>Start</h2>
+      <ul>
+        <li><a href="getting-started.html">Getting started</a></li>
+        <li><a href="connect-ai.html">Connect an AI</a></li>
+        <li><a href="asking.html">What you can say</a></li>
+      </ul>
+      <h2>Everyday use</h2>
+      <ul>
+        <li><a href="control.html">Stay in control</a></li>
+        <li><a href="voice.html">Voice and sound</a></li>
+        <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
+        <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
+      </ul>
+      <h2>Make it yours</h2>
+      <ul>
+        <li><a href="personality.html">Personality</a></li>
+        <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
+        <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="plugins.html">Use plugins</a></li>
+      </ul>
+      <h2>For developers</h2>
+      <ul>
+        <li><a href="write-a-plugin.html">Write a plugin</a></li>
+        <li><a href="control-from-other-programs.html">Control from other programs</a></li>
+        <li><a href="build-from-source.html">Build from source</a></li>
+      </ul>
+      <h2>Good to know</h2>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="troubleshooting-and-limits.html">Troubleshooting and limits</a></li>
+        <li><a href="licenses.html">Licenses</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="reading" id="text" tabindex="-1">
+    <article>
+<h1>Listen, translate, and record</h1>
+<p>WormDive can tell you what was just said on this PC, translate it, and record sound to a file. All three work with any app that plays sound.</p>
+
+<h2 id="what-did-they-say">What did they just say?</h2>
+<p>First let WormDive keep the last half minute of this PC’s sound. It is off until you turn it on:</p>
+<ul>
+  <li>Say “listen to this PC”.</li>
+  <li>Or open <strong>Voice</strong>, then <strong>Listening</strong>, turn on <strong>Keep the last half minute of this PC’s sound, so that I can ask</strong>, and choose <strong>Save</strong>.</li>
+</ul>
+<p>When you miss something in a call, video, or stream, ask “What did that person say?” or “What was said in the last 20 seconds?” WormDive answers with the words, without the AI. If you ask for more, such as “Explain what he just meant”, the AI you chose gets the words.</p>
+<p>While this is on, the bar shows a speaker button. Press it to turn this off, or say “stop listening to this PC”. It stays on when you restart WormDive.</p>
+<ul>
+  <li>It hears what the PC plays, not the room and not your microphone.</li>
+  <li>It does not say who spoke. For that, use <a href="meetings.html">Meetings</a>.</li>
+  <li>The sound stays in memory and is written over all the time. It becomes words only when you ask, and those words are not in the history.</li>
+</ul>
+
+<h2 id="translate">Translate</h2>
+<p>Translating needs an <a href="connect-ai.html">AI</a>. This PC turns the speech into text, and only the text goes to the AI you chose. Text that is clearly in the language you want is not sent. If you name no language, WormDive translates into the language of your Windows.</p>
+
+<h3 id="translate-last">The last seconds</h3>
+<p>Turn on <a href="#what-did-they-say">“listen to this PC”</a> first. Then ask “What did he just say in English?” or “Translate the last 20 seconds into Spanish”. It reaches back about half a minute.</p>
+
+<h3 id="translate-call">A call, video, or stream</h3>
+<ol>
+  <li>Say “Translate this call”, or name a language, as in “Translate this call to German”.</li>
+  <li>The meeting window opens and writes down what is said, with the translation below each line.</li>
+  <li>To end only the translation, say “stop translating”. To end all of it, press <strong>Stop</strong> in that window.</li>
+</ol>
+<p>The translation comes a few seconds after the words. It is text only and is not read aloud. For meetings that are running or finished, see <a href="meetings.html#translate-a-meeting">Translate a meeting</a>.</p>
+
+<h2 id="languages">Languages</h2>
+<p>For meetings and “What did they just say?”, WormDive understands English and 24 other European languages. To add Arabic, Cantonese, Chinese, Filipino, Hindi, Indonesian, Japanese, Korean, Macedonian, Malay, Persian, Thai, Turkish, and Vietnamese:</p>
+<ol>
+  <li>Open <strong>Plugins</strong>, then <strong>Languages</strong>.</li>
+  <li>Choose <strong>Download</strong>. It is one download of about 1 GB for all of them. You can keep using WormDive meanwhile.</li>
+  <li>Under <strong>Listen for</strong>, clear the languages you do not need. Fewer languages mean fewer wrong guesses.</li>
+</ol>
+<p>If you choose <strong>Cancel</strong> or lose the connection, <strong>Go on with the download</strong> continues where it stopped. <strong>Remove</strong> deletes the download. It runs on this PC and needs about 1 GB of memory while it is used. It does not change the languages in which you can talk to WormDive.</p>
+
+<h2 id="record">Record sound to a file</h2>
+<aside class="note">
+  <p>If you record a call, tell the other people. Many places require it. WormDive does not tell them for you.</p>
+</aside>
+<ol>
+  <li>Press the round button in the bar, or say “start recording”. The button turns red and shows the time.</li>
+  <li>Press it again, or say “stop recording”. WormDive saves the file and tells you its name.</li>
+</ol>
+<p>It records this PC and your microphone together. For one recording of only one of them, say “record my voice” or “record the sound of my PC”. To change it for all recordings, open <strong>Voice</strong>, then <strong>Recording</strong>, and choose under <strong>Record</strong>.</p>
+<p>The files are in <strong>WormDive recordings</strong> in your Music folder. Say “open my recordings”, or choose <strong>Open folder</strong> under <strong>Voice</strong>, then <strong>Recording</strong>.</p>
+<ul>
+  <li>A recording is an .m4a file of about 60 MB for an hour. It is not encrypted and is not sent to an AI.</li>
+  <li>It has only sound, not the screen.</li>
+  <li>Stopping a task does not stop a recording.</li>
+  <li>Only you can start or stop one. An AI or another program cannot do it through WormDive.</li>
+  <li>If WormDive or the PC goes off in between, WormDive finishes the file at its next start.</li>
+</ul>
+    </article>
+    <nav class="contents" id="contents" aria-label="On this page"></nav>
+  </main>
+</div>
+<nav class="taskbar" aria-label="Site">
+  <a class="start" href="../"><img src="../assets/icon-64.png" alt="" width="30" height="30"><span>WormDive</span></a>
+  <button type="button" class="menu-button" popovertarget="side">All guides</button>
+  <a class="wide" href="./" aria-current="true">Guides</a>
+  <a class="wide" href="https://github.com/WormDive/WormDive">Source code</a>
+  <a class="get" href="../#download">Download</a>
+</nav>
+</body>
+</html>

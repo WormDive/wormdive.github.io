@@ -39,13 +39,17 @@
         <li><a href="control.html">Stay in control</a></li>
         <li><a href="voice.html">Voice and sound</a></li>
         <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
         <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
       </ul>
       <h2>Make it yours</h2>
       <ul>
         <li><a href="personality.html">Personality</a></li>
         <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
         <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
         <li><a href="plugins.html">Use plugins</a></li>
       </ul>
       <h2>For developers</h2>
@@ -66,7 +70,7 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Personality</h1>
-<p>Tell WormDive what to call you, how to talk, and how you like it to work. It keeps this in a plain text file named <code>WORMDIVE.md</code>.</p>
+<p>Tell WormDive what to call you, how to talk, and how you like it to work. It keeps this in a plain text file named <code>WORMDIVE.md</code>. You can also teach it your own words for things.</p>
 
 <h2 id="say-it">Say it</h2>
 <div class="scroll stack"><table>
@@ -75,6 +79,7 @@
     <tr><td>“Call me Sam”</td><td>WormDive uses this name. A new name replaces the old one.</td></tr>
     <tr><td>“Talk like a pirate”</td><td>Replies use this style. A new style replaces the old one.</td></tr>
     <tr><td>“From now on, keep answers short”</td><td>Adds a lasting wish.</td></tr>
+    <tr><td>“Greet me with good to see you”</td><td>Changes the hello when hands-free turns on.</td></tr>
     <tr><td>“Stop calling me that”</td><td>Removes the name.</td></tr>
     <tr><td>“Talk normally”</td><td>Removes the style.</td></tr>
   </tbody>
@@ -82,13 +87,13 @@
 <p>When no task is running, WormDive saves these phrases without the AI. You can ask for other lasting changes in your own words, and the AI writes them down.</p>
 
 <h2 id="edit-it">Edit it</h2>
-<p>Open <strong>Personal</strong> in the WormDive window, change the text, and choose <strong>Save</strong>. Or choose <strong>Open WORMDIVE.md</strong> to use your own editor. Put each wish on its own line, starting with a dash:</p>
+<p>Open <strong>Personal</strong>, then <strong>About you</strong>, in the WormDive window, change the text, and choose <strong>Save</strong>. Or choose <strong>Open as file</strong> to use your own editor. Put each wish on its own line, starting with a dash:</p>
 <ul>
   <li><code>- Call me Sam.</code></li>
   <li><code>- Talk like a surfer.</code></li>
   <li><code>- I use metric units.</code></li>
 </ul>
-<figure><a href="../assets/shots/personality.webp"><img src="../assets/shots/personality.webp" width="1248" height="903" loading="lazy" alt="The personality text with lines such as Call me Sam, and Keep answers short"></a></figure>
+<figure><a href="../assets/shots/personality.webp"><img src="../assets/shots/personality.webp" width="1230" height="900" loading="lazy" alt="The personality text with lines such as Call me Sam, and Keep answers short"></a></figure>
 <p>The file can hold up to 4,000 characters. To remove a wish, delete its line.</p>
 
 <h2 id="what-it-affects">What it affects</h2>
@@ -102,6 +107,20 @@
 <aside class="note">
   <p>The file is not encrypted. Do not put passwords or codes in it. WormDive refuses text that looks like one when you ask by voice or text, but it does not check what you write in the file yourself.</p>
 </aside>
+
+<h2 id="your-words">Your words</h2>
+<p>Teach WormDive what you mean by a word, such as “lab” for Visual Studio Code. This needs the <strong>Dictionary</strong> <a href="plugins.html#get-more">plugin</a>. Then:</p>
+<ul>
+  <li>Say or type “When I say lab, I mean Visual Studio Code”.</li>
+  <li>Or open <strong>Personal</strong>, then <strong>About you</strong>. Under <strong>Your words</strong>, fill in <strong>When I say</strong> and <strong>I mean</strong>, and choose <strong>Add</strong>.</li>
+</ul>
+<p>From then on, “open lab” opens Visual Studio Code. A word can also stand for a whole request, such as “lights out” for “lock the PC”.</p>
+<ul>
+  <li>Text you type, send, or search for is not changed.</li>
+  <li>Very common words, such as “open”, cannot get another meaning.</li>
+  <li>You can have up to 500 entries. <strong>Delete</strong> removes one.</li>
+  <li>If you turn the plugin off, your words stay on this PC but are not used.</li>
+</ul>
 <p>For facts, such as where your notes are, use <a href="memory.html">Memory</a>.</p>
     </article>
     <nav class="contents" id="contents" aria-label="On this page"></nav>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connections: WormDive guides</title>
+  <meta name="description" content="Add email, file servers, APIs, and MCP servers.">
+  <meta name="author" content="WormDive">
+  <meta name="theme-color" content="#2b2d32">
+  <link rel="canonical" href="https://wormdive.github.io/docs/connections.html">
+  <meta property="og:title" content="Connections: WormDive guides">
+  <meta property="og:description" content="Add email, file servers, APIs, and MCP servers.">
+  <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
+  <meta property="og:url" content="https://wormdive.github.io/docs/connections.html">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/png" href="../assets/icon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
+  <link rel="stylesheet" href="../base.css">
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the text</a>
+<div class="guide">
+  <nav class="side" id="side" popover aria-label="Guides">
+    <a class="side-title" href="./">Guides</a>
+    <form class="search" id="search" role="search" hidden onsubmit="return false"><label class="hidden-label" for="find">Search the guides</label><input id="find" type="search" placeholder="Search the guides" autocomplete="off"></form>
+    <p class="search-note" id="search-note" role="status" hidden></p>
+    <ul class="found" id="found" hidden></ul>
+    <div id="pages">
+      <h2>Start</h2>
+      <ul>
+        <li><a href="getting-started.html">Getting started</a></li>
+        <li><a href="connect-ai.html">Connect an AI</a></li>
+        <li><a href="asking.html">What you can say</a></li>
+      </ul>
+      <h2>Everyday use</h2>
+      <ul>
+        <li><a href="control.html">Stay in control</a></li>
+        <li><a href="voice.html">Voice and sound</a></li>
+        <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
+        <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
+      </ul>
+      <h2>Make it yours</h2>
+      <ul>
+        <li><a href="personality.html">Personality</a></li>
+        <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
+        <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="plugins.html">Use plugins</a></li>
+      </ul>
+      <h2>For developers</h2>
+      <ul>
+        <li><a href="write-a-plugin.html">Write a plugin</a></li>
+        <li><a href="control-from-other-programs.html">Control from other programs</a></li>
+        <li><a href="build-from-source.html">Build from source</a></li>
+      </ul>
+      <h2>Good to know</h2>
+      <ul>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="updates.html">Updates</a></li>
+        <li><a href="troubleshooting-and-limits.html">Troubleshooting and limits</a></li>
+        <li><a href="licenses.html">Licenses</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="reading" id="text" tabindex="-1">
+    <article>
+<h1>Connections</h1>
+<p>Connections let WormDive work with your email, your file servers, and services such as Notion directly, without clicking through their apps or websites. This is quicker and uses less of your AI. Add a connection once, and then ask for what you want.</p>
+<figure><a href="../assets/shots/connections.webp"><img src="../assets/shots/connections.webp" width="1300" height="916" loading="lazy" alt="The Connections page with an email account, a file server, and an MCP server"></a></figure>
+<p>Things to say once a connection is there:</p>
+<ul>
+  <li>“Answer the last email from Sam.”</li>
+  <li>“Upload the new photos to my website.”</li>
+  <li>“How many orders came in today?”</li>
+  <li>“Add this to my Notion.”</li>
+</ul>
+
+<h2 id="add">Add a connection</h2>
+<ol>
+  <li>Open <strong>Connections</strong> in the WormDive window.</li>
+  <li>Choose <strong>Add email</strong>, <strong>Add file server</strong>, <strong>Add API</strong>, or <strong>Add MCP server</strong>.</li>
+  <li>Fill in the fields. The sections below explain them.</li>
+  <li>Under <strong>What it is for</strong>, you can add a few words, such as “Orders and products of my shop”. They help the AI pick the right connection.</li>
+  <li>Choose <strong>Save</strong>. For an MCP server, choose <strong>Connect</strong>.</li>
+</ol>
+
+<h3 id="test">Test it</h3>
+<p><strong>Test</strong> tries the connection without saving it. <strong>Save</strong> tries it too. If that does not work, you see the reason, and the button changes to <strong>Save anyway</strong>. An MCP server has no Test button, because <strong>Connect</strong> saves it only when it works.</p>
+
+<h3 id="only-look">Only look</h3>
+<p>Turn on <strong>Only look, never change or send anything</strong> if WormDive should read but never change anything through this connection.</p>
+
+<h2 id="email">Email</h2>
+<p>Enter your email address and your password. WormDive looks up the mail servers for you. If it had to guess them, <strong>Mail servers</strong> opens, so that you can compare them with what your provider says.</p>
+<ul>
+  <li>Many providers, such as Gmail, Yahoo, and iCloud, want an app password instead of your normal one. You make it in the security settings of your account there.</li>
+  <li>Microsoft has turned off passwords for mail programs on most of its accounts. For those, ask WormDive to use the Outlook app or website.</li>
+  <li>WormDive can read, search, answer, send, move, and mark messages, write drafts, and save attachments to your Downloads folder. Attachments you send can have up to 20 MB together.</li>
+  <li>It never deletes a message for good. It moves it to the trash.</li>
+</ul>
+
+<h2 id="file-server">File server</h2>
+<p>Choose the type that your provider names: SFTP, FTPS, or FTP. FTP is not encrypted, so use it only if the server offers nothing else. Then enter the server, your user name, and your password.</p>
+<ul>
+  <li>Under <strong>More settings</strong>, you can keep WormDive to one folder, set the port, or choose a key file for SFTP.</li>
+  <li>The first time, WormDive shows the key of an SFTP server and asks if you trust it. Your login is sent only after you agree. If the key changes later, WormDive stops. To see the new key and decide, choose <strong>Edit</strong> and then <strong>Save</strong>.</li>
+  <li>Before WormDive replaces a file on the server, it keeps the old version on this PC for about a month. A file over 100 MB is not kept, so WormDive always asks before it replaces one.</li>
+  <li>One upload or download can have up to 500 files. Downloads go to your Downloads folder and never replace a file there.</li>
+</ul>
+
+<h2 id="api">API</h2>
+<p>An API is an address that programs use to talk to a service. The help pages of the service tell you the address and how to get a key.</p>
+<ul>
+  <li><strong>Address</strong> has to start with <code>https://</code>. Plain <code>http://</code> works only for this PC and your own network.</li>
+  <li><strong>Login</strong> says how the key is sent: as a bearer token, in a header, in the address, as a name and password, or not at all.</li>
+  <li><strong>Path to test with</strong>, under <strong>More settings</strong>, is a page of the API that needs the key. With it, <strong>Test</strong> can tell if the key works.</li>
+  <li>One answer can be up to 5 MB.</li>
+</ul>
+
+<h2 id="mcp">MCP servers</h2>
+<p>Many services have an MCP server, which is made for AI apps. Notion, Canva, and Hugging Face are examples.</p>
+<ol>
+  <li>Choose <strong>Add MCP server</strong> and enter the name of the service. You can also say “connect my Notion”, which opens the same form. That needs the AI.</li>
+  <li>WormDive looks for the address that the maker of the service has published. Check that it belongs to the service.</li>
+  <li>If it finds none, look for “MCP” in the help of the service. Paste the address, the command, or the JSON text from there under <strong>Address or command</strong>.</li>
+  <li>Choose <strong>Connect</strong>.</li>
+</ol>
+<aside class="note"><p>A command starts a program on this PC that can do anything you can do. Use only commands from people you trust.</p></aside>
+
+<h3 id="sign-in">Sign in in the browser</h3>
+<p>If the service has its own sign-in page, it opens in your browser. Sign in there and go back to WormDive. WormDive does not see your password. It gets a key for this connection. If the sign-in ends later, choose <strong>Edit</strong> and then <strong>Connect</strong> again.</p>
+<p>If you have a key instead, enter it under <strong>Key, if you have one</strong>. Some services let only registered apps sign in. They need a key, or the ID of an app you registered there, under <strong>More settings</strong>.</p>
+
+<h2 id="approval">What asks for your approval</h2>
+<div class="scroll stack"><table>
+  <thead><tr><th>What WormDive wants to do</th><th>Does it ask?</th></tr></thead>
+  <tbody>
+    <tr><td>Look something up</td><td>No, unless you chose <strong>Always ask</strong></td></tr>
+    <tr><td>Change or send something</td><td>Yes, unless you chose <strong>Full access</strong></td></tr>
+    <tr><td>Send an email to an address that is not in your request and that you have not agreed to before</td><td>Always</td></tr>
+    <tr><td>Delete something, or use a tool of an MCP server that pays, orders, or cancels</td><td>Always</td></tr>
+  </tbody>
+</table></div>
+<p>You choose between these under <strong>Controls</strong>, then <strong>Permissions</strong>. See <a href="control.html#ask-every-time">Choose how much it asks</a>. The question shows what will be sent or changed.</p>
+<p>An MCP server says itself which of its tools only look. WormDive recognizes tools that delete or pay by their names, so it can miss one with an unusual name.</p>
+
+<h2 id="logins">Where your logins are kept</h2>
+<ul>
+  <li>Windows encrypts them for your account on this PC. The page never shows a saved login again.</li>
+  <li>A login goes only to the server it belongs to. The AI never gets it, and WormDive takes it out of what the server sends back.</li>
+  <li>The AI you chose does get what you ask for, such as the text of an email.</li>
+  <li>Names, addresses, and other settings are saved without encryption. See <a href="privacy.html#data-folder">The data folder</a>.</li>
+</ul>
+
+<h2 id="change-or-remove">Change or remove a connection</h2>
+<p><strong>Edit</strong> opens the fields again. Leave the password or key empty to keep the saved one. If you change the server or the user name, enter it again. <strong>Remove</strong> deletes the connection and its login from WormDive. Your account with the service stays. You can have up to 50 connections.</p>
+<p>To let another AI app use WormDive instead, see <a href="control-from-other-programs.html">Control from other programs</a>.</p>
+    </article>
+    <nav class="contents" id="contents" aria-label="On this page"></nav>
+  </main>
+</div>
+<nav class="taskbar" aria-label="Site">
+  <a class="start" href="../"><img src="../assets/icon-64.png" alt="" width="30" height="30"><span>WormDive</span></a>
+  <button type="button" class="menu-button" popovertarget="side">All guides</button>
+  <a class="wide" href="./" aria-current="true">Guides</a>
+  <a class="wide" href="https://github.com/WormDive/WormDive">Source code</a>
+  <a class="get" href="../#download">Download</a>
+</nav>
+</body>
+</html>

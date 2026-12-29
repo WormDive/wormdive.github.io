@@ -39,13 +39,17 @@
         <li><a href="control.html">Stay in control</a></li>
         <li><a href="voice.html">Voice and sound</a></li>
         <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
         <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
       </ul>
       <h2>Make it yours</h2>
       <ul>
         <li><a href="personality.html">Personality</a></li>
         <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
         <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
         <li><a href="plugins.html">Use plugins</a></li>
       </ul>
       <h2>For developers</h2>
@@ -66,20 +70,28 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Memory</h1>
-<p>Memory holds facts and preferences that help in later tasks, such as where your notes are. You can add them yourself, and WormDive also keeps some that it notices.</p>
+<p>WormDive keeps facts and preferences that help in later tasks, such as where your notes are. It also learns steps it can repeat and what you mean by your words. You can see and remove all of it under <strong>Personal</strong> in the WormDive window.</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>Page in Personal</th><th>What is there</th></tr></thead>
+  <tbody>
+    <tr><td><strong>About you</strong></td><td>How WormDive talks and works with you. See <a href="personality.html">Personality</a></td></tr>
+    <tr><td><strong>Memory</strong></td><td>Facts and preferences</td></tr>
+    <tr><td><strong>Learned</strong></td><td>Steps and wordings, and what works in your apps</td></tr>
+  </tbody>
+</table></div>
 
 <h2 id="add">Add something</h2>
 <ul>
   <li>Say or type “Remember that my notes are in Documents”.</li>
-  <li>Or open <strong>Personal</strong> in the WormDive window, write one short sentence under <strong>What WormDive remembers</strong>, and choose <strong>Add</strong>.</li>
+  <li>Or open <strong>Personal</strong>, then <strong>Memory</strong>, write one short sentence, and choose <strong>Add</strong>.</li>
 </ul>
 
 <h2 id="noticed">What WormDive notices</h2>
 <p>During tasks, the AI can keep something you said that will clearly help later, such as how you like things done. It is told to skip one-time details, and to learn only from your own words, not from what is on the screen. These items are marked <strong>(noticed)</strong> in the list.</p>
 
 <h2 id="see-and-remove">See and remove</h2>
-<p>Ask “What do you remember?” to get the list as a reply. In <strong>Personal</strong>, under <strong>What WormDive remembers</strong>:</p>
-<figure><a href="../assets/shots/memory.webp"><img src="../assets/shots/memory.webp" width="1248" height="796" loading="lazy" alt="The memory list with four items. Two of them are marked (noticed)"></a></figure>
+<p>Ask “What do you remember?” to get the list as a reply. In <strong>Personal</strong>, then <strong>Memory</strong>:</p>
+<figure><a href="../assets/shots/memory.webp"><img src="../assets/shots/memory.webp" width="1230" height="840" loading="lazy" alt="The memory list with four items. Two of them are marked (noticed)"></a></figure>
 <ul>
   <li><strong>Remove</strong> deletes one item.</li>
   <li><strong>Clear memory</strong> deletes all of them.</li>
@@ -96,7 +108,34 @@
   <li>WormDive refuses text that looks like a password, code, key, or card number.</li>
   <li>The list is saved on this PC without encryption, and goes to the AI you chose with each task.</li>
 </ul>
-<p>Names and ways of talking belong in <a href="personality.html">Personality</a>.</p>
+
+<h2 id="steps">Steps it repeats without the AI</h2>
+<p>When the AI finishes a task, WormDive can keep the steps, with blanks for names and words that change. If you ask for the same thing again, also with another name or message, it does the steps at once, without the AI. Some steps have to work twice before it repeats them.</p>
+<ul>
+  <li>It repeats steps only when your words clearly fit.</li>
+  <li>If a step no longer works, the AI takes over, and WormDive keeps the new steps.</li>
+  <li>Tasks that depend on the moment, such as “open the newest email”, always go to the AI. So does anything it has to read for you.</li>
+  <li>Your <a href="control.html#approvals">approval</a> is needed for the same steps as before.</li>
+  <li>What you write in messages is not kept. Names are, on this PC, to recognize them again. So are small pictures of places it clicked that have no name.</li>
+</ul>
+<p>To stop this, open <strong>Personal</strong>, then <strong>Learned</strong>, turn off <strong>Repeat steps that worked</strong>, and choose <strong>Save</strong>. WormDive then learns no new steps or wordings either.</p>
+
+<h2 id="wordings">What you mean by your words</h2>
+<p>You do not need special words for <a href="asking.html#simple-commands">simple commands</a>. “My ears hurt” turns the volume down, and “get Chrome out of my face” hides Chrome. If WormDive is not sure, the AI decides, and WormDive remembers what your words meant. This works in English and stays on this PC. To give a word a meaning yourself, see <a href="personality.html#your-words">Your words</a>.</p>
+
+<h3 id="not-that">If it got you wrong</h3>
+<p>Say “no, not that” within two minutes. If it misunderstood your words, the AI decides about them from then on. If it repeated steps that were wrong, that counts as a failed try. After two failed tries in a row, the AI does the task again.</p>
+
+<h3 id="learned-list">See and remove what it learned</h3>
+<p><strong>Personal</strong>, then <strong>Learned</strong>, lists the steps with how often they worked, and the wordings.</p>
+<ul>
+  <li><strong>Remove</strong> deletes one entry, and <strong>Delete all</strong> deletes every step and wording.</li>
+  <li><strong>Use earlier steps</strong> goes back to the steps from before the last change.</li>
+</ul>
+<p>With the <strong>Learning</strong> <a href="plugins.html#offered">plugin</a>, <strong>What works in your apps</strong> is there too. These are short notes by the AI about what worked. Up to four that fit your request go to the AI with it.</p>
+
+<h2 id="long-chats">Long chats</h2>
+<p>In a long chat, WormDive sends the AI the newest messages, the older parts that fit your request, and a short outline of the rest. So “what was the address I gave you?” also works much later. The chat is gone when you quit WormDive. What should last longer belongs in Memory.</p>
     </article>
     <nav class="contents" id="contents" aria-label="On this page"></nav>
   </main>

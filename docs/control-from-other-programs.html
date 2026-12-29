@@ -39,13 +39,17 @@
         <li><a href="control.html">Stay in control</a></li>
         <li><a href="voice.html">Voice and sound</a></li>
         <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="pictures.html">Pictures and drawing</a></li>
+        <li><a href="sound.html">Listen, translate, and record</a></li>
         <li><a href="shortcuts-and-bar.html">Shortcuts and the bar</a></li>
       </ul>
       <h2>Make it yours</h2>
       <ul>
         <li><a href="personality.html">Personality</a></li>
         <li><a href="memory.html">Memory</a></li>
+        <li><a href="connections.html">Connections</a></li>
         <li><a href="macros.html">Macros</a></li>
+        <li><a href="games.html">Games</a></li>
         <li><a href="plugins.html">Use plugins</a></li>
       </ul>
       <h2>For developers</h2>
@@ -71,12 +75,11 @@
 
 <h2 id="setup">Set it up</h2>
 <ol>
-<li>Open <strong>About</strong> in the WormDive window and choose <strong>Copy MCP settings</strong>.</li>
+<li>Open <strong>Connections</strong> in the WormDive window. Under <strong>Let other AI apps use WormDive</strong>, choose <strong>Copy MCP settings</strong>.</li>
 <li>Paste it into the MCP settings of the other program. Its own help says where they are.</li>
 <li>Restart the other program if it does not show the new tools.</li>
 <li>Keep WormDive running while you use it.</li>
 </ol>
-<figure><a href="../assets/shots/about.webp"><img src="../assets/shots/about.webp" width="1300" height="916" loading="lazy" alt="The About tab with the version, the button Copy MCP settings, and the errors"></a></figure>
 <p>What you paste looks like this, with the paths of your own PC:</p>
 <div class="code"><pre><code class="language-json">{
   "mcpServers": {
@@ -100,12 +103,12 @@
 
 <h2 id="approval">Approve a session</h2>
 <p>When the other program wants to start, WormDive shows “Another program wants to control your desktop for …” with its task. Choose <strong>Allow</strong> or <strong>Decline</strong>. Without an answer in 55 seconds, it is declined.</p>
-<figure><a href="../assets/shots/hud-mcp.webp"><img src="../assets/shots/hud-mcp.webp" width="1040" height="352" loading="lazy" alt="The bar asks: Another program wants to control your desktop for “Rename the photos from the trip”. The buttons are Decline and Allow"></a></figure>
+<figure><a href="../assets/shots/hud-mcp.webp"><img src="../assets/shots/hud-mcp.webp" width="1036" height="316" loading="lazy" alt="The bar asks: Another program wants to control your desktop for “Rename the photos from the trip”. The buttons are Decline and Allow"></a></figure>
 <div class="scroll stack"><table>
 <thead><tr><th>Mode</th><th>The question says</th><th>What the program can do</th></tr></thead>
 <tbody>
 <tr><td>Guide</td><td>see your screen</td><td data-label="What the program can do">Look at the screen, read windows, find files by name or content, and draw marks to show you where to click</td></tr>
-<tr><td>Control</td><td>control your desktop</td><td data-label="What the program can do">All of that, plus use the mouse and keyboard, open files and apps, and save new files</td></tr>
+<tr><td>Control</td><td>control your desktop</td><td data-label="What the program can do">All of that, plus use the mouse and keyboard, open files and apps, save new files, run commands, and use your <a href="connections.html">connections</a></td></tr>
 </tbody>
 </table></div>
 <aside class="note"><p>During a session, the other program receives pictures of your screen and text from your windows. It may send them to its own AI company. Close what it should not see before you allow it.</p></aside>
@@ -113,16 +116,18 @@
 
 <h2 id="during">During a session</h2>
 <ul>
-<li>WormDive still asks before a click or key that sends, buys, deletes, or accepts terms, and before it runs a program file. Another program never gets <strong>Full access</strong>, also when you chose it for WormDive. If you chose <a href="control.html#ask-every-time"><strong>Always ask</strong></a>, that applies here too.</li>
+<li>WormDive still asks before a click or key that sends, buys, deletes, or accepts terms, and before it runs a program file.</li>
+<li>It asks before every command and every use of a connection, also when that only reads. The other program never gets your passwords and keys, and it cannot add a connection.</li>
+<li>Another program never gets <strong>Full access</strong>, also when you chose it for WormDive. If you chose <a href="control.html#ask-every-time"><strong>Always ask</strong></a>, that applies here too.</li>
 <li>It still pauses when you use the mouse or keyboard.</li>
 <li>What you type or say to WormDive goes to the other program as a new instruction. The program has to read it before it can do anything else.</li>
 <li><strong>Stop</strong> or <strong>Ctrl+Alt+Esc</strong> ends the session at once. It also ends when the other program closes.</li>
 <li>The session is listed in <strong>History</strong>, if you keep a history.</li>
 </ul>
-<p>Your plugins, macros, memory, and personality are not shared with the other program.</p>
+<p>Your plugins, macros, memory, and personality are not shared with the other program. It also cannot make pictures with your AI or ask what was said on this PC.</p>
 
 <h2 id="tools">The tools</h2>
-<p>There are 28. The program starts with <code>begin_session</code>, works, and ends with <code>finish_session</code>. Tools marked “Control” are refused in Guide mode.</p>
+<p>There are 30. The program starts with <code>begin_session</code>, works, and ends with <code>finish_session</code>. Tools marked “Control” are refused in Guide mode.</p>
 <div class="scroll stack"><table>
 <thead><tr><th>Tool</th><th>What it does</th><th>Mode</th></tr></thead>
 <tbody>
@@ -150,6 +155,8 @@
 <tr><td><code>press_keys</code></td><td>Presses a key or up to 5 keys together</td><td data-label="Mode">Control</td></tr>
 <tr><td><code>open_item</code></td><td>Opens a file or folder</td><td data-label="Mode">Control</td></tr>
 <tr><td><code>write_file</code></td><td>Saves text as a new file in Documents, Desktop, or Downloads. It never replaces a file</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>run_command</code></td><td>Runs a PowerShell or bash command without a window, also in the background</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>use_connection</code></td><td>Uses an API, a file server, a mailbox, or an MCP server that you added to WormDive</td><td data-label="Mode">Control</td></tr>
 <tr><td><code>draw</code></td><td>Draws lines with the mouse</td><td data-label="Mode">Control</td></tr>
 <tr><td><code>draw_picture</code></td><td>Draws a whole picture in a paint program</td><td data-label="Mode">Control</td></tr>
 <tr><td><code>react</code></td><td>Watches the screen and reacts at once by set rules, for up to 60 seconds</td><td data-label="Mode">Control</td></tr>
@@ -163,7 +170,7 @@
 <li>Positions go from 0 to 1000 across the screen and from 0 to 1000 down, whatever the size of the picture.</li>
 <li>Tools that use a position or the focused field need the <code>frameId</code> from the last <code>observe</code>. Each input makes it out of date, so observe again before the next one. <code>run_plan</code> needs none.</li>
 <li>Results are one text part with JSON, plus a JPEG image if there is one.</li>
-<li>A call can take up to 125 seconds. <code>draw_picture</code> can take up to 10 minutes. Give your client a limit that is long enough.</li>
+<li>A call can take up to 125 seconds. <code>draw_picture</code> and <code>run_command</code> can take up to 10 minutes. Give your client a limit that is long enough. A command that needs longer has to run in the background.</li>
 <li>The full input schema of each tool is in <code>tools/list</code>.</li>
 </ul>
 
