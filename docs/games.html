@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Games: WormDive guides</title>
-  <meta name="description" content="Teach WormDive a single-player game on your PC.">
+  <meta name="description" content="Teach WormDive a single-player game, or to recognize things in it.">
   <meta name="author" content="WormDive">
   <meta name="theme-color" content="#2b2d32">
   <link rel="canonical" href="https://wormdive.github.io/docs/games.html">
   <meta property="og:title" content="Games: WormDive guides">
-  <meta property="og:description" content="Teach WormDive a single-player game on your PC.">
+  <meta property="og:description" content="Teach WormDive a single-player game, or to recognize things in it.">
   <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
   <meta property="og:url" content="https://wormdive.github.io/docs/games.html">
   <meta property="og:type" content="article">
@@ -70,7 +70,7 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Games</h1>
-<p>WormDive can learn to play a game by watching you and then practicing. All of this runs on this PC and needs no AI account.</p>
+<p>WormDive can learn to play a game by watching you and then practicing. That runs on this PC and needs no AI account. It can also <a href="#objects">recognize things in a game</a>, so that your AI can play with them.</p>
 
 <h2 id="which-games">Which games work</h2>
 <ul>
@@ -108,6 +108,30 @@
 
 <h2 id="play">Let it play</h2>
 <p>Open the game and say “play” and its name, such as “play Snake”. Or choose <strong>Play</strong> beside it. WormDive plays until you touch the mouse or keyboard.</p>
+
+<h2 id="objects">Recognize things in a game</h2>
+<p>Show WormDive one coin, door, or enemy, and it finds the others, also from another side or farther away. This works in games seen through the eyes of your character too. To act on what it finds, you need a <a href="connect-ai.html">connected AI</a>.</p>
+<ol>
+  <li>In <strong>Games</strong>, under <strong>Objects</strong>, choose <strong>Download</strong>. It is 89 MB and needed once.</li>
+  <li>Open the game and choose its window in the list.</li>
+  <li>Choose <strong>Take a picture</strong> and draw a tight box around one of the things.</li>
+  <li>Enter a name, confirm that you play this game alone, and choose <strong>Save</strong>.</li>
+</ol>
+<p>Your AI can do these steps for you. Point at something with your words, such as “the red thing on the left is a barrel, remember it”. Then ask for what you want:</p>
+<ul>
+  <li>“Collect the coins.”</li>
+  <li>“Turn toward the nearest enemy.”</li>
+  <li>“Where are the chests?”</li>
+</ul>
+<p>Your AI sets the rules. WormDive then looks many times a second and reacts by itself.</p>
+<h3>Make it surer</h3>
+<ul>
+  <li>Show it two or three examples, from different sides and distances. Use the same name each time.</li>
+  <li>If it takes something else for it, tell your AI, such as “that is a rock, not a coin”.</li>
+  <li>Things that are very small or mostly hidden are missed. Go closer.</li>
+  <li>Without a fast graphics card it looks only about once a second.</li>
+</ul>
+<aside class="note"><p>This is only for games you play alone. WormDive asks once for each game. It refuses online games such as Roblox, and games that bring a program against cheating.</p></aside>
 
 <h2 id="shared">Download a shared game</h2>
 <p><strong>Games shared by others</strong> lists games that people have trained and shared. The list can be empty. Choose <strong>Download</strong> beside a game, open that game, and let WormDive play it. When a better version is in the list, WormDive downloads it by itself. It never replaces a game that you trained.</p>

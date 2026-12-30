@@ -82,6 +82,7 @@
 <li><strong>The last moments of your screen.</strong> This is off until you <a href="sound.html#clips">turn it on</a>. Picture and sound stay in memory and the oldest part is dropped all the time. Only what you save becomes a file on this PC. WormDive sends neither to an AI. The AI can save a clip when you ask in unusual words, but it cannot turn this on.</li>
 <li><strong>Simple commands</strong>, such as “open Notepad”, and what WormDive looks up by itself, such as the time, your unread emails, or what you copied. They use no AI.</li>
 <li><strong><a href="games.html">Game training</a>.</strong> WormDive learns a game on this PC. A file leaves it only if you share it yourself.</li>
+<li><strong><a href="games.html#objects">Recognizing objects</a> in games.</strong> The vision model runs on this PC. An AI that you use in the game still gets pictures of the screen, as with any other task.</li>
 <li><strong>Your settings and history.</strong></li>
 </ul>
 
@@ -126,7 +127,7 @@
 <tr><td><code>api.github.com</code></td><td>After WormDive starts and every six hours. You can <a href="updates.html#check">turn it off</a></td><td data-label="What it sends">A request for the newest release</td></tr>
 <tr><td><code>raw.githubusercontent.com</code></td><td>For the list of plugins: together with the check for a new version, when you open <strong>Plugins</strong> or <strong>Personal</strong>, and when something on those pages changes. For the list of trained games: when you open <strong>Games</strong></td><td data-label="What it sends">A request for the list, and for a plugin or game you get from it</td></tr>
 <tr><td>GitHub’s downloads</td><td>When you install an update</td><td data-label="What it sends">A request for the file</td></tr>
-<tr><td><code>huggingface.co</code></td><td>When you download more languages under <strong>Plugins</strong>, then <strong>Languages</strong></td><td data-label="What it sends">A request for the speech model</td></tr>
+<tr><td><code>huggingface.co</code></td><td>When you download more languages under <strong>Plugins</strong>, then <strong>Languages</strong>, or object recognition under <strong>Games</strong></td><td data-label="What it sends">A request for the model</td></tr>
 <tr><td>AI servers on this PC</td><td>When you choose <strong>Local or other server</strong> under <strong>AI</strong></td><td data-label="What it sends">A request for their models. It does not leave the PC</td></tr>
 <tr><td>Services of your plugins</td><td>During AI tasks, if you allowed a plugin that uses one</td><td data-label="What it sends">What the AI asks the plugin to do</td></tr>
 </tbody>
@@ -161,6 +162,7 @@
 <tr><td><code>meetings</code></td><td>Two files for each meeting: <code>.md</code> to read, and <code>.jsonl</code> that WormDive uses</td></tr>
 <tr><td><code>macros.json</code></td><td>Your macros and how their last run went. If it is damaged, the old file is kept as <code>macros.json.bad-…</code></td></tr>
 <tr><td><code>games</code></td><td>For each <a href="games.html">game</a>, what WormDive learned, a few small still pictures, and the recording of your play: small gray pictures of the game’s window with the keys you held and the places you clicked</td></tr>
+<tr><td><code>objects</code></td><td>For each <a href="games.html#objects">object</a> you taught, numbers that describe it and its surroundings, and a small picture. Also which games you said you play alone</td></tr>
 <tr><td><code>plugins</code></td><td>Your plugins and skills, one folder each. <code>approved.json</code> says which files you allowed</td></tr>
 <tr><td><code>languages</code></td><td>The speech model for more languages, about 1 GB, if you downloaded it</td></tr>
 <tr><td><code>attached</code></td><td>Copies of pictures you added to requests. They are deleted the next time WormDive starts</td></tr>
@@ -206,6 +208,7 @@
 <tr><td>A meeting</td><td>Open <strong>Past meetings</strong> in the meeting window and choose <strong>Delete</strong> next to it</td></tr>
 <tr><td>A recording</td><td><strong>Voice &gt; Recording &gt; Open folder</strong>, then delete the file</td></tr>
 <tr><td>A game</td><td><strong>Games</strong>: <strong>Delete recording</strong> keeps what WormDive learned, <strong>Delete</strong> removes everything</td></tr>
+<tr><td>An object in a game</td><td><strong>Games</strong>, then <strong>Objects</strong>: <strong>Remove</strong> beside it</td></tr>
 <tr><td>A connection and its login</td><td><strong>Connections</strong>, then <strong>Remove</strong></td></tr>
 <tr><td>An API key</td><td>Tick <strong>Remove saved key</strong> under <strong>AI</strong> and choose <strong>Save</strong>. To make the key useless everywhere, also cancel it on the company’s website</td></tr>
 <tr><td>A timer, alarm, or reminder</td><td>Say “cancel my reminders”, or the same with timers or alarms</td></tr>
