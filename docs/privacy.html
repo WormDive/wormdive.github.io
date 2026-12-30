@@ -93,6 +93,7 @@
 <li>what the last task was: your request, its last steps, and the title of its window. WormDive keeps this until you quit it, so that you can ask for a change later</li>
 <li>the requests of other tasks that run at the same time</li>
 <li>pictures of the display it works on, without WormDive’s own windows. They are taken when a task needs them, not at every step. A task that runs beside another one gets none</li>
+<li>with the <a href="connections.html#browser">browser extension</a>, the text of the pages it reads for your request, and the titles and addresses of your open tabs when it needs them. What stands in fields for passwords, codes, and cards is left out</li>
 <li>pictures you add to a request, in a smaller size, and where their files are. They are sent again with changes you ask for shortly after</li>
 <li>the names of windows, buttons, and fields, and text it reads from pages and documents</li>
 <li>the names and places of files it finds, when it searches your files</li>
@@ -146,6 +147,7 @@
 <thead><tr><th>File or folder</th><th>What is in it</th></tr></thead>
 <tbody>
 <tr><td><code>preferences.json</code></td><td>Your settings and AI accounts. API keys in it are encrypted</td></tr>
+<tr><td><code>browser</code>, <code>browser-connection.json</code></td><td>The <a href="connections.html#browser">browser extension</a>, the small helper that your browser starts for it, and how the two find WormDive. Only there after you set it up</td></tr>
 <tr><td><code>connections.json</code></td><td>Your <a href="connections.html">connections</a>: names, addresses, user names, and what each is for. Passwords, keys, and sign-ins in it are encrypted. For a mailbox, it also holds up to 500 addresses you have agreed to write to</td></tr>
 <tr><td><code>replaced-on-servers</code></td><td>The earlier version of files that WormDive replaced on a file server, up to 100 MB each. Versions older than 30 days are deleted the next time a file is replaced</td></tr>
 <tr><td><code>history.jsonl</code></td><td>Your finished tasks. See <a href="#history">History</a></td></tr>
