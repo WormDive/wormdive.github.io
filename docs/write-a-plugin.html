@@ -191,6 +191,7 @@
 <li>If they already have a macro with that name, yours is not added.</li>
 <li>Macros work only while a plugin with <code>"features": ["macros"]</code> is on. The Macros plugin does this, but not everyone has it. Add the feature to your plugin if it needs macros.</li>
 <li>A scheduled macro waits until nobody is using the PC. If the PC stays busy for 10 minutes, that run is skipped.</li>
+<li>A plugin cannot make a macro start <a href="macros.html#when-something-happens">when something happens</a>. People can set that themselves in their copy.</li>
 </ul>
 <p>Write each step so that it stands alone, because each one is its own request. Name the app or file every time, and say what must not happen.</p>
 
@@ -392,14 +393,14 @@ readline.createInterface({ input: process.stdin }).on('line', (line) =&gt; {
 <thead><tr><th>Part</th><th>What WormDive does</th></tr></thead>
 <tbody>
 <tr><td>Name</td><td>The AI sees <code>plugin__server__tool</code>, here <code>dice__roller__roll</code>. A name over 64 characters, or with characters other than letters, numbers, hyphens, and underscores, is shortened and gets a code at the end</td></tr>
-<tr><td>Description</td><td>The first 2000 characters reach the AI</td></tr>
-<tr><td>Number of tools</td><td>The first 100 of each server</td></tr>
+<tr><td>Description</td><td>The AI gets up to 2000 characters. Begin with a short sentence that says what the tool does. Of a large server, the AI sees only that at first</td></tr>
+<tr><td>Number of tools</td><td>The first 100 of each server. Tools of a small server are given to the AI directly. A large server is reached through one tool, <code>plugin_tool</code>: the AI sees the names of its tools with the start of each description, and gets the rest when it needs one. You do not have to do anything for this</td></tr>
 <tr><td>Input schema</td><td>A tool with a schema over 30,000 characters is left out</td></tr>
 <tr><td><code>readOnlyHint</code></td><td>With <code>true</code>, the tool runs without a question and also works in Guide mode. Set it only for tools that change nothing. Without it, WormDive asks once per task, unless the user chose <strong>Full access</strong></td></tr>
 <tr><td>Text results</td><td>The first 50,000 characters reach the AI</td></tr>
 <tr><td>Image results</td><td>PNG, JPEG, WebP, or GIF. The AI gets the first one. The image data can be up to 5 MB</td></tr>
 <tr><td>Errors</td><td>Return <code>isError: true</code> with a text that says what to do. The AI reads it and can try again</td></tr>
-<tr><td>Starting</td><td>The server starts with the first AI task after the plugin is turned on, and stays on. It has 30 seconds to start. A task waits up to 10 seconds for it. After that, its tools join a later task</td></tr>
+<tr><td>Starting</td><td>The server starts when the plugin is turned on and each time WormDive starts, and stays on. It has 30 seconds to start. A task hardly waits for it. If the server is ready later, the AI can still use its tools in the same task</td></tr>
 <tr><td>Calls</td><td>A call can take up to 60 seconds</td></tr>
 <tr><td>Failed start</td><td>WormDive tries again after 30 seconds, with the next AI task. <strong>Installed</strong> shows the reason</td></tr>
 </tbody>

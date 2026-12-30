@@ -77,10 +77,11 @@
 <li><strong>Your voice.</strong> Speech becomes text on this PC, and no sound of it is saved. Hands-free ignores speech that is not addressed to WormDive. During a task and shortly after it, the AI you chose can receive the text of a sentence that may be about the task, also when you said it to someone else. If you turn the <a href="voice.html#activation-term">activation term</a> off, that is so whenever hands-free is on.</li>
 <li><strong>The reply voice.</strong> It is made on this PC.</li>
 <li><strong><a href="meetings.html">Meetings</a>.</strong> They are written down on this PC, and no sound is kept. Nothing of them goes to an AI unless you choose a language to translate them into.</li>
-<li><strong>The last half minute of this PC’s sound.</strong> This is off until you <a href="sound.html">turn it on</a>. The sound stays in memory, is written over all the time, and is never saved. It becomes text only when you ask, and the AI gets that text only as described <a href="#ai">below</a>.</li>
+<li><strong>The last half minute of this PC’s sound.</strong> This is off until you <a href="sound.html">turn it on</a>. The sound stays in memory, is written over all the time, and is never saved. It becomes text only when you ask, and the AI gets that text only as described <a href="#ai">below</a>. WormDive also keeps this sound while it <a href="sound.html#listen-for-a-word">listens for a word</a> you asked for. This PC then turns it into text every few seconds, and that text is not kept.</li>
 <li><strong><a href="sound.html">Recordings</a>.</strong> They are files on this PC. WormDive sends them nowhere.</li>
 <li><strong>The screen diary.</strong> This is off until you <a href="asking.html#missed">turn it on</a>. The words on your screen stay in memory for up to an hour and never become a file. The AI gets them only when your request is about them.</li>
-<li><strong>What it watches for.</strong> When you ask to be <a href="asking.html#tell-me-when">told when something happens</a>, this PC reads that one window or page every few seconds. It sends nothing of that to an AI, and keeps nothing when it ends.</li>
+<li><strong>What it watches for.</strong> When you ask to be <a href="asking.html#tell-me-when">told when something happens</a>, WormDive checks for it every few seconds on this PC. Depending on what you asked for, it reads the text or the picture of that one window or page, your notifications, the sound of this PC, the names in your Downloads folder, which apps are open, or the state of the battery. What it read is never saved, and is gone within a few minutes after it ends. While it watches, pictures go to your AI only if you agreed to that when WormDive asked. If you let it <a href="asking.html#covered">watch windows that others cover</a>, chat apps may mark messages as read meanwhile.</li>
+<li><strong>Words in pictures.</strong> Where an app gives no text, such as a game or a remote desktop, this PC reads the words in the picture. The AI gets them when a task needs them.</li>
 <li><strong>The last moments of your screen.</strong> This is off until you <a href="sound.html#clips">turn it on</a>. Picture and sound stay in memory and the oldest part is dropped all the time. Only what you save becomes a file on this PC. WormDive sends neither to an AI. The AI can save a clip when you ask in unusual words, but it cannot turn this on.</li>
 <li><strong>Simple commands</strong>, such as “open Notepad”, and what WormDive looks up by itself, such as the time, your unread emails, or what you copied. They use no AI.</li>
 <li><strong><a href="games.html">Game training</a>.</strong> WormDive learns a game on this PC. A file leaves it only if you share it yourself.</li>
@@ -94,10 +95,10 @@
 <li>your request, the date and time, and the parts of your conversation since WormDive started that fit it</li>
 <li>what the last task was: your request, its last steps, and the title of its window. WormDive keeps this until you quit it, so that you can ask for a change later</li>
 <li>the requests of other tasks that run at the same time</li>
-<li>pictures of the display it works on, without WormDive’s own windows. They are taken when a task needs them, not at every step. A task that runs beside another one gets none</li>
+<li>pictures of the display it works on, without WormDive’s own windows. WormDive sends names and text first, and a picture only when the AI has to look. A task that runs beside another one gets none</li>
 <li>with the <a href="connections.html#browser">browser extension</a>, the text of the pages it reads for your request, and the titles and addresses of your open tabs when it needs them. What stands in fields for passwords, codes, and cards is left out</li>
 <li>pictures you add to a request, in a smaller size, and where their files are. They are sent again with changes you ask for shortly after</li>
-<li>the names of windows, buttons, and fields, and text it reads from pages and documents</li>
+<li>the names of windows, buttons, and fields, and text it reads from pages, documents, and the picture of a window</li>
 <li>the names and places of files it finds, when it searches your files</li>
 <li>the commands it runs on this PC and what they print, and the names of the command programs you have. Keys that WormDive recognizes are left out</li>
 <li>the names and descriptions of your <a href="connections.html">connections</a>, and what it reads through them, such as an email or a file. It never gets their passwords, keys, or sign-ins</li>
@@ -109,6 +110,7 @@
 </ul>
 <p>While no task runs, the AI receives only this:</p>
 <ul>
+<li>small pictures of one window and a line about what to look for, if you agreed that your AI <a href="asking.html#ai-looks">looks for something</a> there</li>
 <li>a small test picture, when you choose <strong>Save and test</strong></li>
 <li>a request for the list of models</li>
 <li>lines of a meeting that are in another language, as text, if you chose a language to translate them into</li>
@@ -121,7 +123,7 @@
 <div class="scroll stack"><table>
 <thead><tr><th>Where</th><th>When</th><th>What it sends</th></tr></thead>
 <tbody>
-<tr><td>The AI you connected</td><td>During tasks, to translate meetings, for <strong>Save and test</strong>, and to list models when you open a page of the WormDive window other than <strong>Overview</strong>. At the very first start, WormDive also asks AI programs on this PC, such as Codex or Claude Code, for their models</td><td data-label="What it sends">See <a href="#ai">above</a>. The list of models needs only your key</td></tr>
+<tr><td>The AI you connected</td><td>During tasks, to translate meetings, to <a href="asking.html#ai-looks">look for something</a> if you agreed to that, for <strong>Save and test</strong>, and to list models when you open a page of the WormDive window other than <strong>Overview</strong>. At the very first start, WormDive also asks AI programs on this PC, such as Codex or Claude Code, for their models. Such a program may start while you type or talk, and stay open for up to 4 minutes after a task. WormDive gives it nothing of your request before you send it. Claude Code and OpenCode can already get the instructions of your last task again, which include your saved memories</td><td data-label="What it sends">See <a href="#ai">above</a>. The list of models needs only your key</td></tr>
 <tr><td>Your backup AI, or another one you agreed to when WormDive asked</td><td>When the first one runs out or does not work during a task</td><td data-label="What it sends">The same</td></tr>
 <tr><td>OpenAI or Google</td><td>When one of them makes a picture for you</td><td data-label="What it sends">Your description, and the picture to change</td></tr>
 <tr><td>Your <a href="connections.html">connections</a></td><td>When a task or your question uses one, and when you choose <strong>Test</strong></td><td data-label="What it sends">What you asked for, with the login you saved</td></tr>
@@ -133,7 +135,7 @@
 <tr><td>GitHub’s downloads</td><td>When you install an update</td><td data-label="What it sends">A request for the file</td></tr>
 <tr><td><code>huggingface.co</code></td><td>When you download more languages under <strong>Plugins</strong>, then <strong>Languages</strong>, or object recognition under <strong>Games</strong></td><td data-label="What it sends">A request for the model</td></tr>
 <tr><td>AI servers on this PC</td><td>When you choose <strong>Local or other server</strong> under <strong>AI</strong></td><td data-label="What it sends">A request for their models. It does not leave the PC</td></tr>
-<tr><td>Services of your plugins</td><td>During AI tasks, if you allowed a plugin that uses one</td><td data-label="What it sends">What the AI asks the plugin to do</td></tr>
+<tr><td>Services of your plugins</td><td>When WormDive starts, when you turn on a plugin that uses one, and during AI tasks</td><td data-label="What it sends">At the start, a request for its list of tools. In a task, what the AI asks the plugin to do</td></tr>
 </tbody>
 </table></div>
 <p>As with any internet connection, each of these can see your internet address.</p>
@@ -190,7 +192,7 @@
 </ul>
 
 <h3 id="until-you-quit">What is kept only until you quit</h3>
-<p>WormDive holds your conversation, the last 20 texts you copied, the last half minute of sound, and the screen diary in memory. The last two only if you turned them on. Texts that a password manager marks as private are left out.</p>
+<p>WormDive holds your conversation, the last 20 texts you copied, the last half minute of sound, and the screen diary in memory. The last two are there only if you turned them on, and the sound also while WormDive listens for a word you asked for. It also holds the list of <a href="asking.html#tell-me-when">what it watches for</a>, and up to four small pictures of a window in which your AI looks for something. Texts that a password manager marks as private are left out.</p>
 
 <h3 id="history">History</h3>
 <p>History keeps about the last 500 tasks. For each one it saves:</p>
@@ -216,6 +218,7 @@
 <tr><td>An object in a game</td><td><strong>Games</strong>, then <strong>Objects</strong>: <strong>Remove</strong> beside it</td></tr>
 <tr><td>A connection and its login</td><td><strong>Connections</strong>, then <strong>Remove</strong></td></tr>
 <tr><td>An API key</td><td>Tick <strong>Remove saved key</strong> under <strong>AI</strong> and choose <strong>Save</strong>. To make the key useless everywhere, also cancel it on the company’s website</td></tr>
+<tr><td>The screen diary, or something it watches for</td><td>Press the eye in the bar. This ends both, and pauses <a href="macros.html#when-something-happens">macros that wait for something</a>. For one of them, use <strong>Personal &gt; Memory</strong></td></tr>
 <tr><td>A timer, alarm, or reminder</td><td>Say “cancel my reminders”, or the same with timers or alarms</td></tr>
 <tr><td>The error lists</td><td><strong>About &gt; Troubleshooting &gt; Clear</strong>, once for the app and once for plugins</td></tr>
 <tr><td>A plugin or skill</td><td><strong>Plugins</strong>, then <strong>Remove</strong></td></tr>

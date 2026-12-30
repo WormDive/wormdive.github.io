@@ -124,7 +124,7 @@
 <li><strong>Stop</strong> or <strong>Ctrl+Alt+Esc</strong> ends the session at once. It also ends when the other program closes.</li>
 <li>The session is listed in <strong>History</strong>, if you keep a history.</li>
 </ul>
-<p>Your plugins, macros, memory, and personality are not shared with the other program. It also cannot make pictures with your AI or ask what was said on this PC.</p>
+<p>Your plugins, macros, memory, and personality are not shared with the other program. It also cannot make pictures with your AI, ask what was said on this PC or what was on the screen before, or have WormDive watch for something.</p>
 
 <h2 id="tools">The tools</h2>
 <p>There are 30. The program starts with <code>begin_session</code>, works, and ends with <code>finish_session</code>. Tools marked “Control” are refused in Guide mode.</p>
@@ -135,7 +135,7 @@
 <tr><td><code>get_updates</code></td><td>Reads what you told WormDive during the session</td><td data-label="Mode">Both</td></tr>
 <tr><td><code>finish_session</code></td><td>Ends the session and shows you a <code>summary</code> of up to 2400 characters</td><td data-label="Mode">Both</td></tr>
 <tr><td><code>observe</code></td><td>Takes a picture of the screen. It can wait up to 15 seconds first, or switch to another display</td><td data-label="Mode">Both</td></tr>
-<tr><td><code>read_controls</code></td><td>Reads the active window as text: buttons, fields, page text, and links</td><td data-label="Mode">Both</td></tr>
+<tr><td><code>read_controls</code></td><td>Reads the active window as text: buttons, fields, page text, and links. If the app gives none, it reads the words in the picture</td><td data-label="Mode">Both</td></tr>
 <tr><td><code>find_windows</code></td><td>Finds open windows by title or app</td><td data-label="Mode">Both</td></tr>
 <tr><td><code>find_files</code></td><td>Finds files and folders by name or content</td><td data-label="Mode">Both</td></tr>
 <tr><td><code>watch_motion</code></td><td>Returns four moments in one picture, to see movement</td><td data-label="Mode">Both</td></tr>
@@ -144,7 +144,7 @@
 <tr><td><code>clear_annotations</code></td><td>Removes those marks</td><td data-label="Mode">Both</td></tr>
 <tr><td><code>say</code></td><td>Shows you a short message</td><td data-label="Mode">Both</td></tr>
 <tr><td><code>confirm</code></td><td>Asks you to approve one important action, or to pick one of 2 to 4 answers</td><td data-label="Mode">Both</td></tr>
-<tr><td><code>run_plan</code></td><td>Does up to 20 steps in one call, by the names of apps and controls</td><td data-label="Mode">Control</td></tr>
+<tr><td><code>run_plan</code></td><td>Does up to 20 steps in one call, by the names of apps and controls, or by words in the picture of a window</td><td data-label="Mode">Control</td></tr>
 <tr><td><code>perform_steps</code></td><td>Does 2 to 6 clicks, texts, keys, or scrolls from one picture</td><td data-label="Mode">Control</td></tr>
 <tr><td><code>focus_window</code></td><td>Brings a window to the front</td><td data-label="Mode">Control</td></tr>
 <tr><td><code>move</code></td><td>Moves the mouse pointer</td><td data-label="Mode">Control</td></tr>

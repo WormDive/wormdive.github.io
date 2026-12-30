@@ -106,7 +106,7 @@
 <p>Reasoning is how long the model thinks before it answers. More of it can help with hard tasks, but is slower and uses more. <strong>Automatic</strong> leaves the choice to the provider. The other levels are None, Minimal, Low, Medium, High, Extra high, and Maximum. You see only the ones the model offers.</p>
 
 <h3 id="text-only">Models that cannot see the screen</h3>
-<p>Some models read only text. They still work in apps and web pages by the names of buttons and fields. They cannot play games, draw, or judge pictures. WormDive says so when you choose one. To find one that can see, look under <strong>Sees screen</strong> in <a href="#compare">Compare models</a>.</p>
+<p>Some models read only text. They still work in apps and web pages by the names of buttons and fields. Where an app gives no names, as in the menus of a game, a remote desktop, or a scanned page, WormDive reads the words in the picture on your PC, and the model works with those. Colorful or fancy lettering can be missed. These models cannot play games, draw, judge pictures, or <a href="asking.html#ai-looks">watch for something without words</a>. WormDive says so when you choose one. To find one that can see, look under <strong>Sees screen</strong> in <a href="#compare">Compare models</a>.</p>
 
 <h2 id="plans">Use a ChatGPT or Claude plan</h2>
 <p>WormDive starts the Codex or Claude Code that is on your PC and gives it WormDive’s tools. You sign in inside that program. WormDive never sees, stores, or asks for that sign-in.</p>
@@ -116,6 +116,7 @@
 <li><strong>Choose its program file</strong> is for a program that WormDive did not find. Pick its .exe or .cmd file.</li>
 </ul>
 <p>For WormDive’s tasks, the client’s own file, shell, and connected tools are turned off. Only WormDive’s tools can act, so <a href="control.html#ask-every-time">what you chose about approvals</a> always applies. API keys for OpenAI or Claude that are set in Windows are hidden from the client, so your plan is used and not the key.</p>
+<p>To save you time, WormDive may already start the program while you type or talk. It gives the program nothing of that before you send your request. After a task, the program can stay open for up to 4 minutes, to be ready for the next one. This is the same with OpenCode.</p>
 <aside class="note"><p>Claude’s terms let people use their own Claude Code with their own account. They do not let an app offer Claude plan sign-in to its users. Check with Anthropic before you publish your own version of WormDive with this connection.</p></aside>
 
 <h2 id="opencode">Use OpenCode</h2>
@@ -251,9 +252,10 @@
 <li><strong>Plan:</strong> tasks count toward the limits of your plan.</li>
 <li><strong>API key:</strong> you pay the company for the text and images that go in and the text that comes out. Longer tasks and more reasoning cost more.</li>
 <li><strong>Web search:</strong> about 1 cent per search with an OpenAI, Claude, Grok, or Meta API key. Turn it off under <strong>Your AI</strong>, in <strong>Saving and searching</strong>. WormDive can then still search in your browser.</li>
+<li><strong>Tell me when:</strong> watching is free after the first request, unless your AI <a href="asking.html#ai-looks">has to look</a>. Then each look is a small request with a picture, up to 120 of them. WormDive asks you before it starts.</li>
 <li><strong>Local model:</strong> free, apart from electricity.</li>
 </ul>
-<p>WormDive keeps requests small. It sends a picture of the screen only if the task needs one, and tools for special work, such as drawing, only if the request is about it.</p>
+<p>WormDive keeps requests small. It sends names and text from the screen first and a picture only when the AI has to look, and it sends tools for special work, such as drawing, only if the request is about it.</p>
 <p>To spend less:</p>
 <ul>
 <li>Keep <strong>Do simple commands on this PC without using the AI</strong> on. Commands such as “open Notepad” then cost nothing.</li>

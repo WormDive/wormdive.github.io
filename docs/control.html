@@ -70,7 +70,7 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Stay in control</h1>
-<p>You can use the PC while WormDive works, pause it, change what it does, or stop it at any time. It asks before steps that look risky, unless you turn that off, and a glow shows when it can see the screen.</p>
+<p>You can use the PC while WormDive works, pause it, change what it does, or stop it at any time. It asks before steps that look risky, unless you turn that off, and a glow shows when it looks at the screen or works on it.</p>
 
 <h2 id="stop">Stop a task</h2>
 <div class="scroll stack"><table>
@@ -83,7 +83,7 @@
     <tr><td>Say “stop”</td><td>Works while WormDive is listening hands-free or for changes. In a task that you typed, say “WormDive, stop”.</td></tr>
   </tbody>
 </table></div>
-<p>The keys and the button also turn off hands-free. Saying “stop” leaves it on. Stopping does not undo what was already done, and it does not end a <a href="meetings.html">meeting</a>.</p>
+<p>The keys and the button also turn off hands-free. Saying “stop” leaves it on. Stopping does not undo what was already done, and it does not end a <a href="meetings.html">meeting</a> or what WormDive <a href="asking.html#tell-me-when">watches for</a>. For that, say “stop watching”.</p>
 <aside class="note">
   <p>Use the keys or the button when it is urgent. Hands-free also hears you while WormDive is speaking.</p>
 </aside>
@@ -106,10 +106,15 @@
 <h2 id="change-a-task">Change a task</h2>
 <p>While a task runs, type in the bar or speak:</p>
 <ul>
-  <li><strong>“Also open the calculator”</strong> adds to the task. WormDive finishes what it was doing first.</li>
+  <li><strong>“Also open the calculator”</strong> adds to the task.</li>
   <li><strong>“Actually, make it blue”</strong> changes it.</li>
   <li><strong>“Slow down”</strong> or <strong>“Faster”</strong> changes the speed of the mouse and typing. The new speed stays for later tasks.</li>
   <li><strong>“Say that again”</strong> repeats the last reply aloud.</li>
+</ul>
+<p>The AI stops what it is doing and hears you right away. A <a href="asking.html#simple-commands">simple command</a> that runs without the AI is finished first.</p>
+<ul>
+  <li>With an API key or a server, your words join the same conversation, so the AI still knows everything it has seen.</li>
+  <li>A program such as Codex or Claude Code starts the task again, with your words and what is already done.</li>
 </ul>
 <p>For when you need to say the name first, see <a href="voice.html#when-to-say-the-name">Voice and sound</a>.</p>
 <h3 id="change-later">Change it later</h3>
@@ -191,6 +196,8 @@
   <li>throws away unsaved work, unless you said so in your request, as in “Close Paint without saving”</li>
   <li>runs a command that it recognizes as deleting something for good</li>
   <li>deletes something through a connection, or sends the first email to an address you did not name</li>
+  <li>lets your AI <a href="asking.html#ai-looks">look at a window again and again</a>, to tell you when something happens there</li>
+  <li>plans to <a href="asking.html#do-it-then">do something later</a>, when something you wait for happens</li>
   <li>restarts or shuts down the PC, signs you out, or closes several windows at once</li>
 </ul>
 <p>The AI can also still ask you to pick one of several answers. Other programs that use WormDive never get full access: for them, WormDive asks as with <strong>Ask when it matters</strong>, and before every command.</p>
@@ -217,11 +224,12 @@
 <div class="scroll stack"><table>
   <thead><tr><th>What you see</th><th>What it means</th></tr></thead>
   <tbody>
-    <tr><td>A soft glow around the screen</td><td>A task can see this screen.</td></tr>
+    <tr><td>A soft glow around the screen</td><td>A task has looked at this screen or works on it. The glow starts at that moment, not with the task, and stays until the task ends.</td></tr>
     <tr><td>A glow at the cursor with a short trail</td><td>A task can move the mouse.</td></tr>
     <tr><td>The cursor glow and trail are blue</td><td>You have the mouse. They change back when WormDive takes over again.</td></tr>
   </tbody>
 </table></div>
+<p>There is no glow while WormDive only <a href="asking.html#tell-me-when">watches for something</a> you asked for. The bar then shows an eye.</p>
 <p>The edge glow does not turn blue. In Guide mode there is no cursor glow. The AI never sees the glow.</p>
 <p>Under <strong>Controls</strong>, then <strong>Look</strong>, you can turn each one off and change <strong>Color</strong> and <strong>Strength</strong>. The default is a slight red. The blue is fixed. After you save a change, the new look shows for three seconds.</p>
 

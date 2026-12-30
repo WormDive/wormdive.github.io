@@ -133,20 +133,26 @@
 <h3 id="keeps-pausing">It keeps pausing</h3>
 <p>WormDive waits while you move the mouse or type. Let go of both for a second or two. If the bubble says “Paused. Say “continue” when ready”, say or type “continue”, or press the button in the bar.</p>
 <h3 id="wrong-button">It cannot find a button, or picks the wrong one</h3>
-<p>Say the words that are on the button, and name the app. If the button has no text, choose a model that can see the screen.</p>
+<p>Say the words that are on the button, and name the app. If the button has no text, or only fancy lettering, choose a model that can see the screen.</p>
 
 <h3 id="asks-too-much">It asks too often, or not at all</h3>
 <p>Check <strong>What WormDive may do on its own</strong> under <strong>Controls</strong>, then <strong>Permissions</strong>. <strong>Always ask</strong> asks before every step, and <strong>Full access</strong> asks almost nothing. See <a href="control.html#ask-every-time">Choose how much it asks</a> for the risk.</p>
 <h3 id="no-highlight">It does not highlight what I asked for</h3>
-<p>Bring the window to the front and use words that are on the page. Some apps do not report their text to Windows.</p>
+<p>Bring the window to the front and use words that are on the page. Some apps do not report their text to Windows. WormDive then reads the words in the picture, and can miss some.</p>
 
 <h3 id="did-not-tell">It did not tell me when something happened</h3>
 <ul>
-  <li>Browsers, and apps made like them, stop updating while they are minimized or fully covered. Leave a part of the window in view, or set up the <a href="connections.html#browser">browser extension</a> for pages.</li>
-  <li>Without the extension, leave the page open as the front tab of its window.</li>
-  <li>Say the words you wait for as the window shows them, such as “tell me when it says Ready”.</li>
-  <li>It stops after an hour. For something longer, say how long: “watch it for the next 5 hours”.</li>
+  <li>Check that the bar still shows an eye. Without it, WormDive watches for nothing. Say “what are you watching for?” to hear the list.</li>
+  <li>Do not minimize the window, and leave a part of it in view. Browsers, and apps made like them, stop updating while other windows cover them. The <a href="connections.html#browser">browser extension</a> solves this for the text of pages and most videos. For other apps, turn on <a href="asking.html#covered"><strong>Also watch apps and pages that other windows cover</strong></a>.</li>
+  <li>Some full-screen games are minimized when you switch to another app. If the game can run in a window, choose that in its settings.</li>
+  <li>For a chat or mail app, say “tell me when I get a notification from Sam”. The app has to show Windows notifications. Many show none while that chat is open. If WormDive says that Windows does not let it see notifications, allow it in Windows Settings under <strong>Privacy</strong>, then <strong>Notifications</strong>.</li>
+  <li>Say the words as the window shows them, such as “tell me when it says Ready”. If a game draws them in fancy letters, describe what it looks like instead: “tell me when you see the victory screen”. Your AI then <a href="asking.html#ai-looks">has to look</a>, if you agree.</li>
+  <li>To <a href="sound.html#listen-for-a-word">listen for a word</a>, choose a clear one. A short name can be missed, and one that sounds like an everyday word can give false alarms.</li>
+  <li>While the PC is locked, WormDive watches only for downloads, commands, the battery, and the charger. While it is asleep, it watches for nothing.</li>
+  <li>For most things it stops after an hour. For something longer, say how long: “watch it for the next 5 hours”.</li>
 </ul>
+<h3 id="macro-did-not-start">A macro did not start when something happened</h3>
+<p>Look under <strong>Plugins</strong>, then <strong>Macros</strong>. If it says “paused”, choose <strong>Resume</strong>. “Stop watching” and the eye in the bar pause such macros, and so do 20 starts within an hour. A macro also waits until you have not used the PC for 15 seconds, and is skipped after 10 minutes.</p>
 <h3 id="browser-not-connected">The browser extension does not connect</h3>
 <ol>
   <li>Make sure that WormDive is running, and click the WormDive button in your browser. It says what is wrong. <strong>Let WormDive use this browser</strong> must be on.</li>
@@ -164,7 +170,9 @@
 <ul>
   <li>When you talk to it, WormDive understands English and 24 other European languages, but not others. For meetings and for “what did they just say?”, you can add more, such as Chinese, Arabic, or Hindi, under <strong>Plugins</strong>, then <strong>Languages</strong>.</li>
   <li>Windows blocks it from programs that run as administrator, and from sign-in and permission screens. Do those steps yourself.</li>
-  <li>A model that cannot see the screen cannot play games, draw, or judge pictures. It can still use apps and pages by the names of their controls.</li>
+  <li>A model that cannot see the screen cannot play games, draw, judge pictures, or watch for something without words, except an <a href="games.html#objects">object you taught WormDive</a> in a game. It can still use apps and pages by the names of their controls, and by words that WormDive reads in the picture.</li>
+  <li>It can <a href="asking.html#tell-me-when">tell you when something happens</a>, but not while the PC is asleep, and for most things not while it is locked. It can miss what shows for only a few seconds.</li>
+  <li>To read words in pictures, it needs a Windows language with a text reader, such as English. You can add one in Windows Settings under <strong>Time &amp; language</strong>, then <strong>Language</strong>. Read words can have wrong letters.</li>
   <li>Decisions by the AI take seconds, so it is not suited to fast competitive games. Some games forbid automation. Check their rules first.</li>
   <li>The browser extension does not work in Firefox or Safari. WormDive uses those through the screen.</li>
   <li>It cannot undo a whole task. “Undo” takes back the last change in the app, or the last picture it drew.</li>

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Macros: WormDive guides</title>
-  <meta name="description" content="Save steps you repeat, and run them by name or by the clock.">
+  <meta name="description" content="Save steps you repeat, and run them by name, at set times, or when something happens.">
   <meta name="author" content="WormDive">
   <meta name="theme-color" content="#2b2d32">
   <link rel="canonical" href="https://wormdive.github.io/docs/macros.html">
   <meta property="og:title" content="Macros: WormDive guides">
-  <meta property="og:description" content="Save steps you repeat, and run them by name or by the clock.">
+  <meta property="og:description" content="Save steps you repeat, and run them by name, at set times, or when something happens.">
   <meta property="og:image" content="https://wormdive.github.io/assets/share.png">
   <meta property="og:url" content="https://wormdive.github.io/docs/macros.html">
   <meta property="og:type" content="article">
@@ -70,7 +70,7 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Macros</h1>
-<p>A macro is a list of steps in your own words. Run it by name, repeat it, or set times for it. They are a <a href="plugins.html">plugin</a> that you download once.</p>
+<p>A macro is a list of steps in your own words. Run it by name, repeat it, set times for it, or let it start when something happens. Macros are a <a href="plugins.html">plugin</a> that you download once.</p>
 
 <h2 id="get-macros">Get macros</h2>
 <ol>
@@ -116,26 +116,49 @@
   <li>Never put passwords or codes in a step.</li>
 </ul>
 
-<h2 id="schedule">Run it at set times</h2>
+<h2 id="schedule">Let it start by itself</h2>
+<p>Choose this under <strong>Run it</strong> in the macro editor:</p>
 <div class="scroll stack"><table>
   <thead><tr><th>Run it</th><th>What you set</th></tr></thead>
   <tbody>
     <tr><td><strong>When I ask</strong></td><td>Nothing. This is the default.</td></tr>
     <tr><td><strong>Every so often</strong></td><td>Minutes between runs</td></tr>
     <tr><td><strong>At a set time</strong></td><td>A time and the days of the week</td></tr>
+    <tr><td><strong>When something happens</strong></td><td>What it waits for. See <a href="#when-something-happens">below</a></td></tr>
   </tbody>
 </table></div>
 <ul>
   <li>WormDive must be running. A time that passes while it is closed or the PC sleeps is missed, not made up later.</li>
-  <li>A scheduled macro waits until you have not used the PC for about 15 seconds and no other task runs. After 10 minutes of waiting, that run is skipped.</li>
-  <li>To end a schedule, edit the macro and choose <strong>When I ask</strong>.</li>
+  <li>A macro that starts by itself waits until you have not used the PC for about 15 seconds and no other task runs. After 10 minutes of waiting, that run is skipped.</li>
+  <li>To stop it for a while, choose <strong>Pause</strong> beside the macro, and later <strong>Resume</strong>. To end it, edit the macro and choose <strong>When I ask</strong>.</li>
 </ul>
+
+<h3 id="when-something-happens">When something happens</h3>
+<p>Choose <strong>When something happens</strong>, and then one of these under <strong>Each time</strong>:</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>Each time</th><th>What you can set</th></tr></thead>
+  <tbody>
+    <tr><td>a download is done</td><td>Nothing. It watches your Downloads folder</td></tr>
+    <tr><td>a notification comes</td><td>The app, and words that must be in it</td></tr>
+    <tr><td>an app starts, or an app ends</td><td>The app</td></tr>
+    <tr><td>the battery is down to, or up to</td><td>The percent</td></tr>
+    <tr><td>the PC is plugged in, or unplugged</td><td>Nothing</td></tr>
+  </tbody>
+</table></div>
+<p>With a <a href="connect-ai.html">connected AI</a>, you can also say it, such as “Run my backup macro each time a download is done”. WormDive asks you first.</p>
+<ul>
+  <li>The bar shows an eye while such a macro waits.</li>
+  <li>If it starts 20 times within an hour, WormDive pauses it and tells you.</li>
+  <li>“Stop watching” and the eye in the bar pause it too. To go on, choose <strong>Resume</strong> beside it.</li>
+  <li>If something happens while the PC is locked, the macro waits for you to come back, for 10 minutes at most.</li>
+</ul>
+<p>To be told about something once, you need no macro. See <a href="asking.html#tell-me-when">Tell me when something happens</a>.</p>
 <aside class="note">
-  <p>A step that sends, buys, or deletes can still ask for your <a href="control.html#approvals">approval</a>. If nobody answers, it counts as declined. With <a href="control.html#ask-every-time"><strong>Full access</strong></a> it runs without asking, also while you are away. Do not schedule such steps.</p>
+  <p>A step that sends, buys, or deletes can still ask for your <a href="control.html#approvals">approval</a>. If nobody answers, it counts as declined. With <a href="control.html#ask-every-time"><strong>Full access</strong></a> it runs without asking, also while you are away. Do not put such steps in a macro that starts by itself.</p>
 </aside>
 
 <h2 id="when-it-stops">When a macro stops</h2>
-<p>If a step does not work, the macro stops there, and the reason is shown under its name. You can also press <strong>Stop</strong> beside it, or <a href="control.html#stop">stop the task</a> as usual. A macro cannot start while another task runs.</p>
+<p>If a step does not work, the macro stops there, and the reason is shown under its name. This is also so when a step waits for something that does not happen. You can also press <strong>Stop</strong> beside it, or <a href="control.html#stop">stop the task</a> as usual. A macro cannot start while another task runs.</p>
 <p>You can keep up to 200 macros, with up to 50 steps each. Steps that are not <a href="asking.html#simple-commands">simple commands</a> use your AI each time they run.</p>
     </article>
     <nav class="contents" id="contents" aria-label="On this page"></nav>

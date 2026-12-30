@@ -70,7 +70,7 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>What you can say</h1>
-<p>Ask in your own words, by voice or in the text box. Nothing is set up per app: WormDive works from what Windows reports about windows and buttons, and from the picture of the screen when the AI can see it.</p>
+<p>Ask in your own words, by voice or in the text box. Nothing is set up per app: WormDive works from what Windows reports about windows and buttons, and from words and pictures on the screen where that is not enough.</p>
 
 <h2 id="examples">Examples</h2>
 <ul>
@@ -110,11 +110,13 @@
     <tr><td>Control sound and music</td><td>“Set the volume to 40”, “Mute my microphone”, “Switch to my headphones”, “Next song”, “Play Thriller by Michael Jackson”</td></tr>
     <tr><td>Change the PC</td><td>“Lock my PC”, “Put the PC to sleep”, “Restart the PC”, “Turn on dark mode”, “Brightness to 60”, “Turn off Bluetooth”, “Open display settings”</td></tr>
     <tr><td>Get a quick answer</td><td>“What time is it?”, “What is 15% of 80?”, “How much battery do I have?”, “How much space is left?”, “What song is this?”</td></tr>
+    <tr><td>Hear when something <a href="#tell-me-when">happens on the PC</a></td><td>“Tell me when the battery is at 20%”, “Tell me when the app Blender closes”</td></tr>
+    <tr><td>Stop or check what it <a href="#tell-me-when">watches for</a></td><td>“Stop watching”, “What are you watching for?”</td></tr>
     <tr><td>Use earlier copies</td><td>“What’s on my clipboard?”, “What did I copy earlier?”, “Paste what I copied before that”</td></tr>
   </tbody>
 </table></div>
 <ul>
-  <li>They need <strong>Control</strong>, except quick answers, timers, and questions about your clipboard.</li>
+  <li>They need <strong>Control</strong>, except quick answers, timers, questions about your clipboard, and what it watches for.</li>
   <li>You can join up to eight of them, as in “Open Notepad and type hello”.</li>
   <li>To use a tab by its name, have its browser window in front.</li>
   <li>“Play” with a song and its artist uses Spotify if it is installed, and YouTube otherwise.</li>
@@ -148,20 +150,58 @@
 <p>They ring only while WormDive runs and the PC is awake. WormDive tells you about one that came due while it was closed when it starts again.</p>
 
 <h2 id="tell-me-when">Tell me when something happens</h2>
-<p>WormDive can watch a window or a page for you while you do something else:</p>
+<p>WormDive can watch a window, page, video, or game for you, wait for a notification or a download, or listen for a word, while you do something else:</p>
+<div class="scroll stack"><table>
+  <thead><tr><th>Say something like</th><th>How it watches</th></tr></thead>
+  <tbody>
+    <tr><td>“Tell me when the upload is finished.”</td><td>It reads the text of the window or page</td></tr>
+    <tr><td>“Tell me when it says Victory.”</td><td>It reads the words in the picture of the game or video</td></tr>
+    <tr><td>“Let me know when Sam writes in the chat.”</td><td>It waits for a new Windows notification</td></tr>
+    <tr><td>“Tell me when they say my name.”</td><td>It <a href="sound.html#listen-for-a-word">listens to what this PC plays</a></td></tr>
+    <tr><td>“Tell me when the boss is dead.”</td><td>Your AI looks at small pictures now and then, <a href="#ai-looks">if you agree</a></td></tr>
+    <tr><td>“Tell me when this window closes.”</td><td>It checks whether the window is still open</td></tr>
+    <tr><td>“Tell me when my downloads are done.”</td><td>It looks at your Downloads folder</td></tr>
+    <tr><td>“Tell me when that command is done.”</td><td>It waits for a command that WormDive runs in the background</td></tr>
+    <tr><td>“Tell me when the battery is at 80%.” “Tell me when the PC is plugged in.”</td><td>It checks the battery and the charger</td></tr>
+    <tr><td>“Tell me when the app Blender closes.”</td><td>It checks which apps are open. An app that only hides still counts as open</td></tr>
+    <tr><td>“Tell me when an enemy appears.”</td><td>It recognizes an <a href="games.html#objects">object you taught it</a>, in a game you play alone</td></tr>
+  </tbody>
+</table></div>
+<p>For downloads, the battery, the charger, and apps that open or close, a plain sentence is enough and no AI is needed. Everything else needs a <a href="connect-ai.html">connected AI</a>, which works out once what to look for. After that your PC watches by itself and does not use your AI, except for things <a href="#ai-looks">without words</a>. When it happens, WormDive shows a message and says it aloud.</p>
+<p>It tells you once. To hear about it more than once, say “every time”, as in “Tell me every time somebody writes”.</p>
+
+<h3 id="ai-looks">When your AI has to look</h3>
+<p>Some things have no words, such as a boss that falls. Only your AI can see those, unless it is an <a href="games.html#objects">object you taught WormDive</a> in a game. So WormDive asks you first and says how often it would look. Without a time from you, that is about every 10 seconds for 20 minutes. For an hour, it is about every 30 seconds. It never looks more than 120 times. It is never more often than every 10 seconds, and WormDive skips a look when the picture has not changed. If you open another page in that browser window, it waits until the first one is back.</p>
+<p>Each look counts toward your plan or bill. The model has to be one that <a href="connect-ai.html#text-only">can see the screen</a>.</p>
+
+<h3 id="do-it-then">Do something when it happens</h3>
+<p>Say what you want done: “When the render is done, close the app.” “When the download is through, put the PC to sleep.” It can also run one of your <a href="macros.html">macros</a>, or play a <a href="games.html#play">game it was trained for</a>. This needs <strong>Control</strong> and a connected AI.</p>
 <ul>
-  <li>“Tell me when the upload is finished.”</li>
-  <li>“Let me know when Sam answers in this chat.”</li>
-  <li>“Keep an eye on this page and tell me when it is in stock.”</li>
-  <li>“Tell me when this window closes.”</li>
+  <li>WormDive tells you first what it will do, and starts to watch only after you allow it.</li>
+  <li>When it happens, it starts when no other task runs. If one is still running after 30 minutes, WormDive does not start it and tells you.</li>
+  <li>With “every time”, it does this up to 20 times.</li>
+  <li>It still asks before important steps <a href="control.html#approvals">as usual</a>. If you do not answer within 55 seconds, it does not go ahead. Turning off the PC always asks, so that does not work while you are away. Putting it to sleep does not ask, unless you chose <a href="control.html#ask-every-time"><strong>Always ask</strong></a>.</li>
 </ul>
-<p>The AI finds out once what to look for. After that your PC watches by itself every few seconds, which uses nothing of your AI. When it happens, WormDive shows a message and says it aloud if replies are read aloud.</p>
+<p>To have the same thing done each time from now on, also after you restart WormDive, let a <a href="macros.html#when-something-happens">macro start when something happens</a>.</p>
+
+<h3 id="while-it-watches">While it watches</h3>
 <ul>
-  <li>While it watches, the bar shows an eye. Press it, or say “stop watching”, to end it. “What are you watching for?” lists it. You can also stop one of them under <strong>Personal</strong>, then <strong>Memory</strong>.</li>
-  <li>It watches for an hour unless you say how long, for 12 hours at most, and tells you when the time is over. It ends when you quit WormDive.</li>
-  <li>Keep a part of a browser window, or of an app made like one, in view. They stop updating when they are minimized or fully covered. With the <a href="connections.html#browser">browser extension</a>, a page is watched in the background, even in a tab behind others.</li>
-  <li>It reads words. It cannot watch games, videos, or other pictures without readable words, but it can tell you when their window closes.</li>
-  <li>It only tells you. It does not go on with something by itself when it happens.</li>
+  <li>The bar shows an eye. Say “stop watching” to end everything it watches for. Pressing the eye does the same, and also turns off the <a href="#missed">screen diary</a>. Both also pause the <a href="macros.html#when-something-happens">macros that wait for something</a>.</li>
+  <li>“What are you watching for?” lists it. To end only one, open <strong>Personal</strong>, then <strong>Memory</strong>, and choose <strong>Stop</strong> beside it under <strong>Watching for</strong>.</li>
+  <li>It watches for an hour unless you say how long, for 12 hours at most, and tells you when the time is over. For downloads, commands, the battery, the charger, and apps, it is 12 hours from the start. It can watch for up to 10 things at once.</li>
+  <li>While the PC is locked, it goes on only for downloads, commands, the battery, and the charger. It pauses while the PC is asleep, and ends when you quit WormDive.</li>
+  <li>Do not minimize the window. WormDive cannot see it then. It usually tells you so, and goes on when the window is back.</li>
+  <li>Browsers, and apps made like one, also stop updating while they are fully covered by other windows. Leave a part in view, or let WormDive <a href="#covered">keep them going</a>. With the <a href="connections.html#browser">browser extension</a>, the text of a page and most videos are watched even in a tab behind others. For a chat app, let it wait for the notification.</li>
+  <li>It does not watch private browser windows, password managers, or what you listed under <strong>Leave out these apps and pages</strong>.</li>
+  <li>It can miss words in fancy letters, and things that show for only a few seconds. On battery it looks less often.</li>
+</ul>
+
+<h3 id="covered">Watch windows that others cover</h3>
+<p>Browsers and many apps, such as Discord, stop updating as soon as another window covers them fully. To keep them going, open <strong>Personal</strong>, then <strong>Memory</strong>, and turn on <strong>Also watch apps and pages that other windows cover</strong> under <strong>Tell me when</strong>. It is off until you do.</p>
+<ul>
+  <li>It works only while WormDive waits for something in one of these apps. But then all browsers and apps of this kind go on at once, not only the one it watches.</li>
+  <li>That uses more power, and chat apps may mark messages as read although you did not see them.</li>
+  <li>Minimized windows still stop.</li>
 </ul>
 
 <h2 id="missed">What did I miss?</h2>
@@ -172,10 +212,10 @@
 </ul>
 <p>Then ask “What was that error I just closed?”, “Which site had the cheap flights?”, or “What was I doing before the call?” The AI you chose reads the diary for the answer.</p>
 <ul>
-  <li>It keeps the names of windows and pages that were in front, and the words in them, for the last 30 minutes. You can choose 10 minutes or an hour instead. It keeps no pictures.</li>
+  <li>It keeps the names of windows and pages that were in front, and the words in them, for the last 30 minutes. You can choose 10 minutes or an hour instead. In a game or a full-screen video, it reads the words in the picture. It keeps no pictures.</li>
   <li>It stays in memory on this PC. The AI gets it only when your request is about it. Everything is gone when you turn it off or quit WormDive.</li>
   <li>Password fields, private browser windows, and password managers are left out, and so are card numbers that it recognizes. Add other apps and pages under <strong>Leave out these apps and pages</strong>.</li>
-  <li>While it is on, the bar shows the eye. Press it, or say “turn off the screen diary”, to stop. It pauses while the PC is locked, and stays on when you restart WormDive.</li>
+  <li>While it is on, the bar shows an eye. Press it, or say “turn off the screen diary”, to stop. The eye also ends everything that WormDive <a href="#tell-me-when">watches for</a>. The diary pauses while the PC is locked, and stays on when you restart WormDive.</li>
 </ul>
 <aside class="note"><p>The diary can hold private messages that were on your screen. Leave out the apps you want to keep to yourself before you turn it on.</p></aside>
 
@@ -230,7 +270,7 @@
   <li>They go about 45 seconds after the task ends, or when a new task starts or you stop the task.</li>
   <li>They only lie on top of your screen. Nothing in the page or app changes.</li>
 </ul>
-<p>This works in Guide and in Control. In Control, WormDive can also scroll to the place. It needs a page or app that reports its words or buttons to Windows. Where it does not, an AI that can see the screen can draw marks by position. Those do not move with the page and stay until you clear them or a new task starts.</p>
+<p>This works in Guide and in Control. In Control, WormDive can also scroll to the place. It needs a page or app that reports its words or buttons to Windows, or words that WormDive can read in the picture of the window. Where there are neither, an AI that can see the screen can draw marks by position. Those do not move with the page and stay until you clear them or a new task starts.</p>
 
 <h2 id="messages">Send messages</h2>
 <ol>
