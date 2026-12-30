@@ -79,6 +79,8 @@
 <li><strong><a href="meetings.html">Meetings</a>.</strong> They are written down on this PC, and no sound is kept. Nothing of them goes to an AI unless you choose a language to translate them into.</li>
 <li><strong>The last half minute of this PC’s sound.</strong> This is off until you <a href="sound.html">turn it on</a>. The sound stays in memory, is written over all the time, and is never saved. It becomes text only when you ask, and the AI gets that text only as described <a href="#ai">below</a>.</li>
 <li><strong><a href="sound.html">Recordings</a>.</strong> They are files on this PC. WormDive sends them nowhere.</li>
+<li><strong>The screen diary.</strong> This is off until you <a href="asking.html#missed">turn it on</a>. The words on your screen stay in memory for up to an hour and never become a file. The AI gets them only when your request is about them.</li>
+<li><strong>What it watches for.</strong> When you ask to be <a href="asking.html#tell-me-when">told when something happens</a>, this PC reads that one window or page every few seconds. It sends nothing of that to an AI, and keeps nothing when it ends.</li>
 <li><strong>The last moments of your screen.</strong> This is off until you <a href="sound.html#clips">turn it on</a>. Picture and sound stay in memory and the oldest part is dropped all the time. Only what you save becomes a file on this PC. WormDive sends neither to an AI. The AI can save a clip when you ask in unusual words, but it cannot turn this on.</li>
 <li><strong>Simple commands</strong>, such as “open Notepad”, and what WormDive looks up by itself, such as the time, your unread emails, or what you copied. They use no AI.</li>
 <li><strong><a href="games.html">Game training</a>.</strong> WormDive learns a game on this PC. A file leaves it only if you share it yourself.</li>
@@ -100,6 +102,7 @@
 <li>the commands it runs on this PC and what they print, and the names of the command programs you have. Keys that WormDive recognizes are left out</li>
 <li>the names and descriptions of your <a href="connections.html">connections</a>, and what it reads through them, such as an email or a file. It never gets their passwords, keys, or sign-ins</li>
 <li>what was said on this PC in the last half minute, if you asked about it and the AI is needed for the answer or for a later request in the same conversation</li>
+<li>words from the <a href="asking.html#missed">screen diary</a>, if you turned it on and your request is about what was on the screen before</li>
 <li>your <a href="personality.html">WORMDIVE.md</a> and everything in <a href="memory.html">memory</a>. To leave memory out, turn off <strong>Use memory in tasks</strong></li>
 <li>steps and notes from earlier tasks that fit the request</li>
 <li>the names and descriptions of your plugins’ tools and skills, and what they return</li>
@@ -187,7 +190,7 @@
 </ul>
 
 <h3 id="until-you-quit">What is kept only until you quit</h3>
-<p>WormDive holds your conversation, the last 20 texts you copied, and the last half minute of sound in memory. Texts that a password manager marks as private are left out.</p>
+<p>WormDive holds your conversation, the last 20 texts you copied, the last half minute of sound, and the screen diary in memory. The last two only if you turned them on. Texts that a password manager marks as private are left out.</p>
 
 <h3 id="history">History</h3>
 <p>History keeps about the last 500 tasks. For each one it saves:</p>
