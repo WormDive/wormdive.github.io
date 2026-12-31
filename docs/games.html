@@ -125,6 +125,14 @@
   <li>“Tell me when an enemy appears.”</li>
 </ul>
 <p>For aiming, hitting, following, collecting, steering, and dodging, your AI says once what to go for and which keys the game has. WormDive then follows every target at each new picture, aims a moment ahead of what moves, and shoots only when it is on target. It asks your AI again only when the round ends or something goes wrong, so it needs few requests.</p>
+<h3>It looks after the round by itself</h3>
+<ul>
+  <li>In a replay, a loading screen, or a menu it presses nothing. It goes on when the game does. When the round is over, or the wait takes longer than about ten seconds, it ends.</li>
+  <li>When the view ends up at the sky, at the floor, or turned away, it looks around until it finds something to go for again.</li>
+  <li>It leaves out health bars and other things that only belong to the screen.</li>
+  <li>In games with jumps it learns how long a jump takes and when to begin it.</li>
+  <li>When a round went well, it keeps how it was done and begins with that the next time. <strong>What worked in your games</strong>, under <strong>Games</strong>, lists this, and you can delete it there.</li>
+</ul>
 <p>For everything else your AI sets the rules. WormDive then looks many times a second and reacts by itself, with clicks, keys, or mouse movements, until you stop it or nothing has happened for a while. When it only has to tell you, it looks less often, and no picture goes to your AI.</p>
 <h3>It plays while your AI thinks</h3>
 <p>An AI needs a few seconds for each decision, which is too slow for most games. So WormDive keeps playing by the rules on your PC the whole time. Your AI watches, sees small pictures of the last seconds, and improves the rules without stopping the game. When it is content, it stops looking, and WormDive plays on without using your plan or credit.</p>
