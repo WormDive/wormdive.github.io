@@ -128,7 +128,8 @@
 <h3>It looks after the round by itself</h3>
 <ul>
   <li>In a replay, a loading screen, or a menu it presses nothing. It goes on when the game does. When the round is over, or the wait takes longer than about ten seconds, it ends.</li>
-  <li>When the view ends up at the sky, at the floor, or turned away, it looks around until it finds something to go for again.</li>
+  <li>When the view ends up at the sky, at the floor, or turned away, it looks around in one smooth turn until it finds something to go for again. If the targets always came up in one area, it goes back there and waits.</li>
+  <li>For each game it tries and learns how far from the aim it takes targets, how softly it moves to them, and how long it waits before it looks around.</li>
   <li>It leaves out health bars and other things that only belong to the screen.</li>
   <li>In games with jumps it learns how long a jump takes and when to begin it.</li>
   <li>When a round went well, it keeps how it was done and begins with that the next time. <strong>What worked in your games</strong>, under <strong>Games</strong>, lists this, and you can delete it there.</li>
