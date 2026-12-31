@@ -70,7 +70,7 @@
   <main class="reading" id="text" tabindex="-1">
     <article>
 <h1>Games</h1>
-<p>WormDive can learn to play a game by watching you and then practicing. That runs on this PC and needs no AI account. It can also <a href="#objects">recognize things in a game</a>, so that your AI can play with them.</p>
+<p>WormDive <a href="#gets-better">gets better at a game by playing it</a>. It can also learn one by watching you and then practicing. That runs on this PC and needs no AI account. It can also <a href="#objects">recognize things in a game</a>, so that your AI can play with them.</p>
 <p>To hear when something happens in a game, such as “Tell me when it says Victory”, you do not have to teach it anything. For things without words, you can teach it an <a href="#objects">object</a> first. See <a href="asking.html#tell-me-when">Tell me when something happens</a>.</p>
 
 <h2 id="which-games">Which games work</h2>
@@ -133,6 +133,16 @@
   <li>In games with jumps it learns how long a jump takes and when to begin it.</li>
   <li>When a round went well, it keeps how it was done and begins with that the next time. <strong>What worked in your games</strong>, under <strong>Games</strong>, lists this, and you can delete it there.</li>
 </ul>
+<h3 id="gets-better">It gets better by playing</h3>
+<p>You do not have to start any training. Tell your AI to play, and WormDive learns from every round:</p>
+<ul>
+  <li>It scores itself by the points on the screen, or by hits, aim, or how long a round lasts.</li>
+  <li>It tries small changes, such as aiming further ahead or jumping earlier, and keeps those that do better.</li>
+  <li>When a round is over, it begins the next one by itself until you stop it. Say “play one round” if you want just one.</li>
+  <li>In games played with keys, it also trains a small player of its own on this PC. That one takes over once it plays better.</li>
+  <li>The next time, it begins with the best way so far.</li>
+</ul>
+<p>It takes many rounds, and some go worse because it tries something. In games seen through the eyes of your character, it improves how it aims, shoots, and finds targets, but not what it plans. This needs no extra AI calls. <strong>Gets better by playing</strong>, under <strong>Games</strong>, shows how it goes. There you can return to an earlier version, start over, or turn it off.</p>
 <p>For everything else your AI sets the rules. WormDive then looks many times a second and reacts by itself, with clicks, keys, or mouse movements, until you stop it or nothing has happened for a while. When it only has to tell you, it looks less often, and no picture goes to your AI.</p>
 <h3>It plays while your AI thinks</h3>
 <p>An AI needs a few seconds for each decision, which is too slow for most games. So WormDive keeps playing by the rules on your PC the whole time. Your AI watches, sees small pictures of the last seconds, and improves the rules without stopping the game. When it is content, it stops looking, and WormDive plays on without using your plan or credit.</p>
@@ -164,7 +174,7 @@
 <p>WormDive sends the file nowhere. To add it to the list for everyone, follow the <a href="https://github.com/WormDive/WormDive/tree/main/games">page about trained games</a> on GitHub. The list only takes games with a name of who made them.</p>
 
 <h2 id="what-it-keeps">What it keeps</h2>
-<p>While WormDive watches, it saves small gray pictures of the game, which game keys you hold, and where you click. It does so only while the game is in front. The recording stays on this PC.</p>
+<p>While WormDive watches, it saves small gray pictures of the game, which game keys you hold, and where you click. It does the same in the first rounds that it plays itself in a game with keys, also when you take over in between, unless <strong>Learn while it plays</strong> is off. It does so only while the game is in front. The recording stays on this PC.</p>
 <ul>
   <li><strong>Delete recording</strong> removes it. What WormDive learned stays.</li>
   <li><strong>Delete</strong> removes the game and everything learned about it.</li>
