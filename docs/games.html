@@ -137,12 +137,15 @@
 <p>You do not have to start any training. Tell your AI to play, and WormDive learns from every round:</p>
 <ul>
   <li>It scores itself by the points on the screen, or by hits, aim, or how long a round lasts.</li>
-  <li>It tries small changes, such as aiming further ahead or jumping earlier, and keeps those that do better.</li>
-  <li>When a round is over, it begins the next one by itself until you stop it. Say “play one round” if you want just one.</li>
+  <li>It learns how far ahead to aim from each of its shots, usually within a minute of shooting.</li>
+  <li>It tries small changes, such as jumping earlier or keeping more distance, and keeps those that do better.</li>
+  <li>In shooters it also tries tactics: stepping sideways, a better distance, backing off when the health is low, and reloading when nobody is there.</li>
+  <li>About every 10 rounds, your AI can suggest one change to try. That is one AI call each time. Turn it off with <strong>Let your AI suggest tactics</strong>.</li>
+  <li>When a round is over, it begins the next one by itself until you stop it. Say “play one round” if you want just one. If the screen does not show how to go on, begin the round once yourself, or let your AI do it. WormDive remembers how.</li>
   <li>In games played with keys, it also trains a small player of its own on this PC. That one takes over once it plays better.</li>
   <li>The next time, it begins with the best way so far.</li>
 </ul>
-<p>It takes many rounds, and some go worse because it tries something. In games seen through the eyes of your character, it improves how it aims, shoots, and finds targets, but not what it plans. This needs no extra AI calls. <strong>Gets better by playing</strong>, under <strong>Games</strong>, shows how it goes. There you can return to an earlier version, start over, or turn it off.</p>
+<p>It takes many rounds, and some go worse because it tries something. In games seen through the eyes of your character, it learns to aim, shoot, and move well in a fight, but it does not plan or learn maps. <strong>Gets better by playing</strong>, under <strong>Games</strong>, shows how it goes. There you can return to an earlier version, start over, or turn it off.</p>
 <p>For everything else your AI sets the rules. WormDive then looks many times a second and reacts by itself, with clicks, keys, or mouse movements, until you stop it or nothing has happened for a while. When it only has to tell you, it looks less often, and no picture goes to your AI.</p>
 <h3>It plays while your AI thinks</h3>
 <p>An AI needs a few seconds for each decision, which is too slow for most games. So WormDive keeps playing by the rules on your PC the whole time. Your AI watches, sees small pictures of the last seconds, and improves the rules without stopping the game. When it is content, it stops looking, and WormDive plays on without using your plan or credit.</p>
