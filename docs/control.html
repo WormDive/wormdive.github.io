@@ -120,6 +120,15 @@
 <h3 id="change-later">Change it later</h3>
 <p>When the task is over, press the push-to-talk keys or type, and give only the change, such as “make it bigger”. WormDive still knows what the last task was, what it did last, and which window it used, however long ago it ended. It forgets this when you quit WormDive.</p>
 
+<h3 id="undo">Take a task back</h3>
+<p>Say “undo that” right after a task. WormDive takes back everything the task changed, over all its apps: text it typed, switches and sliders, windows it opened or moved, files it moved or saved, the volume, and dark mode. Say it again for the task before.</p>
+<ul>
+  <li>It tells you what it could not take back, and why. What was sent, paid, or deleted for good stays.</li>
+  <li>What you changed yourself since then is left alone.</li>
+  <li>If you worked in an app in between, “undo that” is the normal undo of that app. “Undo everything you did” still means the last task.</li>
+  <li>WormDive remembers the last ten tasks until you quit it.</li>
+</ul>
+
 <h2 id="several-tasks">Several tasks at once</h2>
 <p>You can give WormDive another task while one is running:</p>
 <div class="scroll stack"><table>
@@ -141,6 +150,23 @@
 </ul>
 <p>Up to three tasks use the AI at the same time. To change this, open <strong>Controls</strong>, then <strong>Permissions</strong>, choose 1 to 8 under <strong>AI tasks at once</strong>, and choose <strong>Save</strong>. You can also say “Do up to five tasks at once”. More tasks at once use up a plan or credit faster.</p>
 
+<h3 id="long-jobs">Long jobs in the background</h3>
+<p>Say “in the background” with a big job, such as “In the background, go through these 200 files and write a summary of each”. It can take hours while you use your PC.</p>
+<ul>
+  <li>In apps, it uses windows behind yours, without your mouse and keyboard. It waits while you are in the same window.</li>
+  <li>Some apps and most games only listen to the real mouse. Then the job says that it needs the screen, and waits for its turn.</li>
+  <li>If you do not answer a question, it asks again later.</li>
+  <li>If your AI plan is used up or the internet is gone, it pauses and goes on by itself. It also goes on after WormDive or the PC was restarted.</li>
+</ul>
+
+<h2 id="offers">Offers and warnings</h2>
+<p>WormDive speaks up first when it can help:</p>
+<ul>
+  <li>It offers to take over what you ask for at about the same time of day, what you always ask for in the same order, and the apps you open after each start of the PC.</li>
+  <li>It warns you when an app is stuck, the drive is almost full, a disk reports a fault, or the battery runs low during a job.</li>
+</ul>
+<p>Offers come at most three times a day, and never during a game, a film on the full screen, or a meeting. Urgent warnings can come on top. What you turn down twice does not come back. To turn this off, open <strong>History</strong>, clear <strong>Offer help and warn me without being asked</strong>, and choose <strong>Save</strong>.</p>
+
 <h2 id="approvals">Approvals</h2>
 <p>Unless you <a href="#ask-every-time">choose otherwise</a>, WormDive asks before it presses something that looks like it will:</p>
 <ul>
@@ -157,7 +183,7 @@
   <li>uses a plugin tool that can change something</li>
   <li>moves, copies, sorts, or renames more than one file</li>
 </ul>
-<p>The AI is told to ask before other steps that cannot be undone.</p>
+<p>When nobody can take a step back later, such as sending or paying, the question says “This cannot be undone”. The AI is told to ask before other steps of that kind.</p>
 <aside class="note">
   <p>This check can miss things. It depends on what an app reports about its buttons and looks for English words such as “Send” or “Delete”. For a button without a name, it goes by the icon, such as a trash can. Watch sensitive tasks yourself.</p>
 </aside>
