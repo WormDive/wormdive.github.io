@@ -76,9 +76,10 @@
 <h2 id="which-games">Which games work</h2>
 <ul>
   <li>Games you play with the keyboard and that have a fairly steady picture, such as catching, dodging, or jumping.</li>
+  <li>Simple games you play with the mouse, alone or together with keys. This is new and was only tried in simulated games so far.</li>
   <li>Games with rounds that end. WormDive learns by lasting longer.</li>
 </ul>
-<p>It cannot learn games played with the mouse, or games seen through the eyes of your character.</p>
+<p>This kind of learning knows at most 32 different moves, so it is not made for precise aiming. For that, <a href="#objects">let your AI play</a>, which works without teaching.</p>
 
 <h2 id="get-the-plugin">Get the Game training plugin</h2>
 <p>You need it to teach and practice. Playing a trained game works without it.</p>
@@ -95,7 +96,7 @@
   <li>Switch to another window when you are done.</li>
   <li>If WormDive asks which picture shows the end of a round, click it. If none does, choose <strong>None of these</strong>.</li>
 </ol>
-<p>WormDive now copies how you play. To show it more, choose <strong>Watch me play more</strong>. It keeps up to the last 20 minutes.</p>
+<p>WormDive now copies how you play. To show it more, also with keys or mouse moves you did not use before, choose <strong>Watch me play more</strong>. What it learned stays. It keeps up to the last 20 minutes.</p>
 
 <h2 id="practice">Let it practice</h2>
 <p>Choose how long, from 2 to 60 minutes, and then <strong>Practice</strong>. WormDive plays round after round, learns from its losses, and keeps the version that did best. A few minutes are enough for simple games. A chart shows how long its rounds last.</p>
@@ -130,7 +131,8 @@
   <li>In a replay, a loading screen, or a menu it presses nothing. It goes on when the game does. When the round is over, or the wait takes longer than about ten seconds, it ends.</li>
   <li>When the view ends up at the sky, at the floor, or turned away, it looks around in one smooth turn until it finds something to go for again. If the targets always came up in one area, it goes back there and waits.</li>
   <li>For each game it tries and learns how far from the aim it takes targets, how softly it moves to them, and how long it waits before it looks around.</li>
-  <li>It leaves out health bars and other things that only belong to the screen.</li>
+  <li>It does not aim at the health bar of a figure, but it uses it: a bar that gets shorter means that it hits, and a bar alone shows where to look for the figure. If the bar itself is the target, say so.</li>
+  <li>It leaves out things that belong to the screen and not to the game.</li>
   <li>In games with jumps it learns how long a jump takes and when to begin it.</li>
   <li>When a round went well, it keeps how it was done and begins with that the next time. <strong>What worked in your games</strong>, under <strong>Games</strong>, lists this, and you can delete it there.</li>
 </ul>
@@ -143,7 +145,7 @@
   <li>In shooters it also tries tactics: stepping sideways, a better distance, backing off when the health is low, and reloading when nobody is there.</li>
   <li>About every 10 rounds, your AI can suggest one change to try. That is one AI call each time. Turn it off with <strong>Let your AI suggest tactics</strong>.</li>
   <li>When a round is over, it begins the next one by itself until you stop it. Say “play one round” if you want just one. If the screen does not show how to go on, begin the round once yourself, or let your AI do it. WormDive remembers how.</li>
-  <li>In games played with keys, it also trains a small player of its own on this PC. That one takes over once it plays better.</li>
+  <li>In games played with keys, it also trains a small player of its own on this PC. With the mouse it only tries that where its usual aim misses most of the time. The small player takes over once it clearly plays better.</li>
   <li>In games played with keys, it can find out what each key is good for. Your AI names the keys, and WormDive tries them and keeps what raises the points, fills the right bar, or makes a round last longer. This is new and starts out clumsy.</li>
   <li>The next time, also after a restart, it begins with the best way so far and with what it found out about the game, such as how far the mouse turns the view. It checks that again at once and replaces what no longer fits.</li>
 </ul>
@@ -152,7 +154,7 @@
 <h3>It plays while your AI thinks</h3>
 <p>An AI needs a few seconds for each decision, which is too slow for most games. So WormDive keeps playing by the rules on your PC the whole time. Your AI watches, sees small pictures of the last seconds, and improves the rules without stopping the game. When it is content, it stops looking, and WormDive plays on without using your plan or credit.</p>
 <ul>
-  <li>Say what to change while it plays: “Stay more to the left.” The game goes on meanwhile.</li>
+  <li>Say what to change while it plays: “Stay more to the left.” or “Go for the closest one first.” The game goes on meanwhile.</li>
   <li>When you use the mouse or keyboard, WormDive lets go. It goes on about a second after you stop.</li>
   <li>It ends when you say stop, when another window stays in front, or when nothing has happened for a while.</li>
 </ul>
