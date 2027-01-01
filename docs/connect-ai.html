@@ -180,6 +180,14 @@
 </table></div>
 <p>For Ollama, models that cannot use tools are left out of the list.</p>
 
+<h3 id="small-model">Let a small model help your AI</h3>
+<p>Turn on <strong>Let a small model on this PC decide plain steps</strong> under <strong>AI</strong>. For short requests such as “make the text thicker”, a small model in Ollama or LM Studio then picks the button, without waiting for your AI.</p>
+<ul>
+<li>It needs a model with 2 to 9 billion parameters.</li>
+<li>At first it only practices. It takes over when its guesses match what your AI does, and turns itself off when it does not save time.</li>
+<li>It gets only your words and the names in the window. It never sends, buys, or deletes anything.</li>
+</ul>
+
 <h3 id="other-server">Another address</h3>
 <p>Choose <strong>Another address…</strong> to use a different port or a server elsewhere. Enter the base address, such as <code>http://127.0.0.1:1234/v1</code>. The server must work like OpenAI’s: it needs <code>/chat/completions</code> with tools under that address, and <code>/models</code> if you want a list to choose from.</p>
 <ul>
