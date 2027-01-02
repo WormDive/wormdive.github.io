@@ -126,6 +126,15 @@
   <li>“Tell me when an enemy appears.”</li>
 </ul>
 <p>For aiming, hitting, following, collecting, steering, and dodging, your AI says once what to go for and which keys the game has. WormDive then follows every target at each new picture, aims a moment ahead of what moves, and shoots only when it is on target. It asks your AI again only when the round ends or something goes wrong, so it needs few requests.</p>
+<h3>It uses everything the game offers</h3>
+<p>WormDive moves, aims, attacks, dodges, and uses abilities at the same time. This is new and was only tried in simulated games so far.</p>
+<ul>
+  <li>It reads key hints from the screen, such as “Q Dash”. You can also tell it: “E heals”, or “right click is the heavy attack”.</li>
+  <li>It uses each ability when it helps: near, from far away, in danger, or with low health. It waits until the ability is ready again.</li>
+  <li>It keeps notes for each game and begins with them the next time. You can read and remove them under <strong>Games</strong>.</li>
+  <li>It can go through a level without a target, such as through an opening or over platforms.</li>
+  <li>It notices when its attacks change nothing or it only gets hit. Your AI then changes the plan while the round goes on.</li>
+</ul>
 <h3>It looks after the round by itself</h3>
 <ul>
   <li>In a replay, a loading screen, or a menu it presses nothing. It goes on when the game does. When the round is over, or the wait takes longer than about ten seconds, it ends.</li>
